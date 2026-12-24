@@ -16,7 +16,7 @@ Take a film from one sentence to a finished cut. Each step makes one thing, gets
 | 3 | Treatment | Scene by scene, plus the first continuity sheet | Every scene changes something |
 | 4 | Screenplay | Script as PDF and .md, with real length | Outside review, then the user's read |
 | 5 | Cast and looks | Real references, then portraits and clothes; 2 or 3 choices for each lead | The user chose the lead; every face has a logged lookalike check |
-| 6 | Locations | One or two master pictures per place, and a floor plan | Doors, windows and light agree between angles |
+| 6 | Locations | An empty master picture per place, other angles made from it, and a floor plan | It looks like the real place that year; buildings and light agree between angles |
 | 7 | Props | Pictures of every prop the story depends on | Each has an owner, a place, a state per scene and the right year |
 | 8 | Storyboard | One picture for every shot, in order, with the credit cost | It matches the script line by line; no continuity error |
 | 9 | Filming | Test shots first, then the rest | Every clip checked and logged |
@@ -103,6 +103,7 @@ They need Python with `opencv-python-headless`, `numpy` and `reportlab`, plus `f
 | Period research and period check, picture model, casting, lookalikes, editing pictures | `references/casting.md` |
 | Storyboard, filming, look, edit | `references/picture.md` |
 | Starting a film, or finishing one | `references/lessons.md`: read it first, add to it at the end |
+| The user asks to automate or train the checks | `references/training.md` |
 | Working in Google Flow | `references/google-flow.md` |
 | Planning a tricky scene, naming what is wrong with a clip, sound plan | `borrowed/README.md`, which points to one section of a good outside guide |
 

@@ -52,6 +52,15 @@ For each person: a neutral head-and-shoulders portrait, a three-quarter view and
 ## 6. Locations
 A master wide of each place, the reverse angle, and a small floor plan saying where the doors, windows and main light are. Pick places the people in the story could really get or afford. Reuse beats variety: one set redressed three ways is cheaper, and in a film about cheap films it is also a joke.
 
+Do this before any picture with people in it. Without a master, the model invents a new town behind every face.
+
+1. **Look at the real place first.** Photos of that place *in that year*, for the ground, rock and plants, the height and shape of houses, wall materials, roofs, wires, boats, vehicles. Note the source of each.
+2. **Draw the master wide, empty**, no people. Say what stands on the left and right, near to far.
+3. **Draw the other angles from the master**, not from words. Then walk round it: from the reverse angle left and right swap; from the side, near and far become left and right. Models get this wrong often, so check every building against the floor plan.
+4. **Check against the script.** Nothing may be there that the story says is gone, broken or not affordable.
+5. **Period check** (`casting.md`), zoomed in on edges, ground and horizon, where litter, plastic, pipes and modern vehicles hide.
+6. **Lay all pictures of one place side by side**: same hills, same ground colour, same buildings, same sun.
+
 ## 7. Props
 Run the period check in `casting.md` on props *and* costumes, also on things the model added. Then, only for props that matter to the story or appear in more than one shot: a clean picture, who owns it, where it lives, and its state in every scene (full, broken, wet, missing). Avoid readable words inside generated pictures; add signs, letters and posters in the edit.
 
