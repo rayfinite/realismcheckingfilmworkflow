@@ -8,6 +8,22 @@
 - Fix drift by starting the clip from a verified still, coming closer, shortening the clip or making the action smaller.
 - Women's and older faces get smoothed most. Ask for real skin and check again.
 
+## Everything in the frame tells the story
+Set, clothes, props, sound and the people behind. For each thing ask: does it tell us who someone is, what they want, or what just changed? If not, take it out or make it do so.
+
+| Decoration | Story |
+|---|---|
+| An old coat | A coat with somebody else's name sewn in the collar |
+| Plates on a table | Two plates, and only one has been used |
+| A guest at a party | A guest who still has her coat on |
+| Street noise | A neighbour's radio that stops when they start shouting |
+
+- One strong detail in each picture beats ten. Say it in the prompt as something someone is *doing* with the object.
+- Put the reaction in the same frame as the event, small and far away if need be.
+- Use the background: people there have their own problem.
+- Sound works the same way. Choose the one sound that would be missed.
+- Remove whatever the model adds by itself: plastic bottles, extra hats, extra crew.
+
 ## Expressions
 Write the body, not the feeling. Not "sad": "he starts to answer, stops, and presses his lips together".
 Give each shot a change: the face at the end is not the face at the start. Keep a list of expressions already used, and don't repeat one.
@@ -44,6 +60,8 @@ Titles may be as wild as the film. Draw them as graphics in the edit, never insi
 | Check | How |
 |---|---|
 | Same faces | `face_check.py` on the finished cut, plus your eyes |
+| Right year | Period check, zoomed in, on every new object |
+| Nobody famous | Lookalike check on one clear frame of each person |
 | Clothes, props, clock, weather | Against the continuity sheet, cut by cut |
 | Wrong cuts | Every cut at a quarter speed: no flash frames, jumps or frozen ends |
 | Motion | No slowed clips; same frame rate throughout |

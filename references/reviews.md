@@ -21,6 +21,8 @@ For loglines: ask it to rank them, to name the weakest assumption in each, and t
 - Reviewers like tidy, uplifting endings and explained motives. Often the film is better without them.
 - Stop after two or three rounds, or when new notes contradict old ones.
 
+- A good score doesn't mean a viewer will care. One story went through three reviews and the first real viewer still had nobody to root for. Ask the reviewer directly: "Who do we root for, and why, in one sentence? What is confusing on a first read? Which existing film is this too close to?"
+
 Tell the user the scores, the notes that mattered, and which you rejected and why. The user decides, not the reviewer.
 
 ## Working in the Gemini website

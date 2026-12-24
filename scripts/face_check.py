@@ -5,7 +5,9 @@
   python3 face_check.py --ref mara_front.jpg --ref mara_side.jpg --frames 16 --sheet faces.jpg clips/07.mp4
 
 Prints one line per file: median and lowest score of the best-matching face, and a verdict.
-  >= 0.50 same person    0.45-0.50 look closely    < 0.45 drifted, or a different person
+  >= 0.50 same person    0.45-0.50 look closely    0.30-0.45 drifted    < 0.30 not found
+"Not found" means only other faces were readable: this person is hidden, turned away, tiny, or was
+replaced completely. Look at the picture to see which.
 Scores fall on side views, tiny faces and deep shadow, so look at the sheet before rejecting.
 Compares a film's own invented characters. It is not for identifying real people.
 Needs: pip install opencv-python-headless numpy. Downloads two public OpenCV models (39 MB) once.
@@ -46,12 +48,12 @@ def main():
     def faces(im):
         s = min(1, 1280/im.shape[1]); im = cv2.resize(im, None, fx=s, fy=s) if s < 1 else im
         D.setInputSize((im.shape[1], im.shape[0])); _, f = D.detect(im)
-        return [] if f is None else [(R.alignCrop(im, x), x[2]) for x in f if x[2] > 38]
+        return [] if f is None else [(R.alignCrop(im, x), x[2] * x[14] ** 4) for x in f if x[2] > 38]  # a big doubtful box (a horse) loses to a sure face
     refs = []; tiles = []
     for r in a.ref:
         fs = [f for im in frames(r, 1) for f in faces(im)]
         if not fs: sys.exit(f"No face found in {r}")
-        if len(fs) > 1: print(f"note: {len(fs)} faces in {r}; using the largest")
+        if len(fs) > 1: print(f"note: {len(fs)} faces in {r}; using the clearest")
         c = max(fs, key=lambda x: x[1])[0]; refs.append(R.feature(c).copy()); tiles.append(("REF", c))
     rows = [tiles]; bad = 0
     for p in a.files:
@@ -61,7 +63,7 @@ def main():
             if sc: best.append(max(sc, key=lambda x: x[0]))
         if not best: print(f"{os.path.basename(p):32} no readable face"); continue
         s = [b[0] for b in best]; m = float(np.median(s))
-        v = "too few faces to judge" if len(s) < 3 and cv2.imread(p) is None else "same person" if m >= .5 else "look closely" if m >= .45 else "DRIFTED"; bad += v == "DRIFTED"
+        v = "too few faces to judge" if len(s) < 3 and cv2.imread(p) is None else "same person" if m >= .5 else "look closely" if m >= .45 else "DRIFTED" if m >= .3 else "NOT FOUND (hidden, tiny or someone else)"; bad += v.startswith(("DRIFTED", "NOT FOUND"))
         print(f"{os.path.basename(p):32} median {m:.2f}  lowest {min(s):.2f}  frames {len(s):2}  {v}")
         rows.append([(f"{x:.2f}", c) for x, c in best[:12]])
     if a.sheet:

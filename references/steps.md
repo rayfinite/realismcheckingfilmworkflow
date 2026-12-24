@@ -15,6 +15,11 @@ One page, in plain past or present tense, with the ending. Then a short list of 
 
 A story passes when no answer is "because the plot needs it". If two answers contradict each other, fix the story now, not in the script.
 
+Then three tests that reviews don't replace:
+1. **Who do we root for, and why?** One sentence, about a want anyone can feel: "she wants her brother to answer the phone before he moves away". If it needs the plot explained first, there is nobody to root for yet.
+2. **Retelling.** Write it the way you'd tell a friend in five sentences. If the friend would ask "wait, who?", simplify. Use everyday words.
+3. **Three-picture sample.** The main person wanting something, the funniest moment, the last image. Cheap stills, rough is fine. People can't judge a look or a character from prose, and a wrong direction found here costs cents. Pictures of people go through the lookalike check first.
+
 ## 3. Treatment
 Scene by scene: place, time, who is there, what changes, and the one image to remember. For each scene give an honest length in seconds.
 Start the continuity sheet here from `assets/continuity-sheet.md`: dates, ages, clothes, props, clocks, who knows what. Every later step is checked against it.
@@ -28,13 +33,19 @@ Write in Fountain (plain text). Read `writing.md` first. Then:
 4. Outside review (`reviews.md`), fix, and review again in a new chat.
 5. Send the PDF for reading and the .md for other tools. Say which lines you are least sure of.
 
+**If the user wants to hear it first** (many do, and they are right): make a read-through. Temporary voices over one still per scene or shot, captions, a picture number in the corner so notes are easy, simple sounds, and a line saying what is temporary. Ask three things only: did you follow it, who did you root for, where were you bored? Do this only when the story has passed step 2. It is a test of the script, not a repair for an unclear story.
+
+If the answer is "I didn't understand it", go back to step 2. Don't polish the script.
+
 After the user approves it, the script is frozen. Later changes are listed and shown, never slipped in through the storyboard.
 
 ## 5. Cast and looks
-For each person: a neutral head-and-shoulders portrait, a three-quarter view and a full-length picture in costume, on a plain background with even light. Show 2 or 3 candidates per lead and let the user choose.
+Read `casting.md` first. In this order: real references, picture model, the lead, everyone else, lookalike check.
+
+For each person: a neutral head-and-shoulders portrait, a three-quarter view and a full-length picture in costume, on a plain background with even light. Show 2 or 3 candidates per lead and let the user choose. Don't pre-pick, even when one seems obvious.
 - Pores, uneven skin, ordinary teeth, a face with a history. Beautiful and symmetrical reads as AI.
 - Make the cast easy to tell apart: age, build, hair, silhouette.
-- **Lookalike check before approval.** Search the portrait with a reverse image tool, or ask the user "does this remind you of anyone?". If a famous name comes up, change the face now.
+- **Lookalike check before the user sees anyone.** `lookalike_crops.py`, then a reverse image search, then the result in the project file. An empty cell there means the picture can't be shown yet. Ask the user as well.
 - One outfit per person per story day, written down exactly. The sheet is the wording you paste into prompts.
 - Keep a lead across films only if the user wants the same actor. Then use the *same picture file*, not a new one "like" it.
 
@@ -42,16 +53,18 @@ For each person: a neutral head-and-shoulders portrait, a three-quarter view and
 A master wide of each place, the reverse angle, and a small floor plan saying where the doors, windows and main light are. Pick places the people in the story could really get or afford. Reuse beats variety: one set redressed three ways is cheaper, and in a film about cheap films it is also a joke.
 
 ## 7. Props
-Only props that matter to the story or appear in more than one shot. For each: a clean picture, who owns it, where it lives, and its state in every scene (full, broken, wet, missing). Avoid readable words inside generated pictures; add signs, letters and posters in the edit.
+Run the period check in `casting.md` on props *and* costumes, also on things the model added. Then, only for props that matter to the story or appear in more than one shot: a clean picture, who owns it, where it lives, and its state in every scene (full, broken, wet, missing). Avoid readable words inside generated pictures; add signs, letters and posters in the edit.
 
 ## 8. Storyboard
 One still per shot, made with the approved portraits, places and props. Under each: shot number, script line, size, one action, one camera move, seconds, sound.
 Check it in this order:
 1. **Script.** Every line and action of the script has a shot, and no shot invents one.
 2. **Side by side.** For each cut: clothes, hair, hands, props, light, screen direction, clock.
-3. **Faces.** `face_check.py` on the stills. A weak still becomes a weaker clip.
-4. **Rhythm.** Add up the seconds. Look for the same size of shot three times in a row.
-5. **Expressions.** Lay all the faces next to each other. If two match, change one.
+3. **Faces.** `face_check.py` on the stills. A weak still becomes a weaker clip. Then the lookalike check on every clear face, because faces drift.
+4. **Period.** The check in `casting.md`, zoomed in, on each picture.
+5. **Story in the frame.** Cover the caption. Can you still tell who wants what? If not, change the picture (`picture.md`).
+6. **Rhythm.** Add up the seconds. Look for the same size of shot three times in a row.
+7. **Expressions.** Lay all the faces next to each other. If two match, change one.
 
 Send the full board with the total credits and wait. Never film from a still that is nearly right: motion makes its faults worse.
 

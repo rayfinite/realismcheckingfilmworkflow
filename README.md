@@ -12,6 +12,8 @@ It was written after making real AI trailers and hearing "it still feels like AI
 - clothes, props and clocks that don't match
 - slow cuts, and vintage looks buried in dirt
 - video credits spent before the story was right
+- heroes nobody roots for, and leads who look like a famous actor
+- costumes and props from the wrong year
 
 ## Install
 
@@ -25,12 +27,12 @@ Then ask for something like "I want to make a three-minute fake 1960s spy traile
 | Folder | What it holds |
 |---|---|
 | `SKILL.md` | The ten steps, how approvals work, and the rules on credits, real people and blocked prompts |
-| `references/` | Details for each step, writing, outside reviews, picture and Google Flow |
+| `references/` | Details for each step, writing, casting and lookalikes, outside reviews, picture, Google Flow, and what real films taught us |
 | `assets/` | Project file and continuity sheet to fill in |
-| `scripts/` | Script checker and PDF maker, face check, clean vintage lens look |
+| `scripts/` | Script checker and PDF maker, face crops for a lookalike search, face check, clean vintage lens look |
 | `borrowed/` | Guides from three other projects, unchanged, with their licences |
 
-The scripts need Python with `opencv-python-headless`, `numpy` and `reportlab`, plus `ffmpeg`. The face check downloads two public OpenCV models the first time. Use it to compare a film's own invented characters, not to identify real people.
+The scripts need Python with `opencv-python-headless`, `numpy` and `reportlab`, plus `ffmpeg`. The face check downloads two public OpenCV models the first time. Use both face tools on a film's own invented characters, not to identify real people.
 
 ## Credits
 

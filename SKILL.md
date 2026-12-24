@@ -1,6 +1,6 @@
 ---
 name: ai-film-workflow
-description: "Makes an AI film step by step with an approval at every gate: logline, story, treatment, screenplay, cast and looks, locations, props, storyboard, filming, edit. Use whenever the user wants to make, plan, write, storyboard, cast, film, fix or recut a short film, trailer, fake or period film, or a film with films inside it, with Google Flow, Veo, Kling or fal.ai. Use it even if they only name one step, such as loglines, casting pictures, a storyboard or a shot retake, and when they say faces drift, jokes sound like AI or the cut feels slow."
+description: "Makes an AI film step by step with an approval at every gate: logline, story, treatment, screenplay, cast and looks, locations, props, storyboard, filming, edit. Use whenever the user wants to make, plan, write, storyboard, cast, film, fix or recut a short film, trailer, fake or period film, or a film with films inside it, with Google Flow, Veo, Kling or fal.ai. Use it even if they only name one step, such as loglines, casting pictures, a storyboard or a shot retake, and when they say faces drift, a character looks like a real actor, props or costumes look wrong for the year, nobody is worth rooting for, jokes sound like AI or the cut feels slow."
 ---
 
 # AI film workflow
@@ -12,12 +12,12 @@ Take a film from one sentence to a finished cut. Each step makes one thing, gets
 | # | Step | What the user gets | It passes when |
 |---|---|---|---|
 | 1 | Loglines | 3 to 5 options, one sentence each, with your pick | The user picks one |
-| 2 | Story | One page, with the ending | Every "why would they do that?" has an answer |
+| 2 | Story | One page, with the ending, and three sample pictures | Every "why would they do that?" has an answer, and we know who to root for |
 | 3 | Treatment | Scene by scene, plus the first continuity sheet | Every scene changes something |
 | 4 | Screenplay | Script as PDF and .md, with real length | Outside review, then the user's read |
-| 5 | Cast and looks | Approved portraits and clothes for each person | No lookalikes; the user knows who is who |
+| 5 | Cast and looks | Real references, then portraits and clothes; 2 or 3 choices for each lead | The user chose the lead; every face has a logged lookalike check |
 | 6 | Locations | One or two master pictures per place, and a floor plan | Doors, windows and light agree between angles |
-| 7 | Props | Pictures of every prop the story depends on | Each has an owner, a place and a state per scene |
+| 7 | Props | Pictures of every prop the story depends on | Each has an owner, a place, a state per scene and the right year |
 | 8 | Storyboard | One picture for every shot, in order, with the credit cost | It matches the script line by line; no continuity error |
 | 9 | Filming | Test shots first, then the rest | Every clip checked and logged |
 | 10 | Edit | Rough cut, then the finished film | Watched end to end with sound |
@@ -30,7 +30,7 @@ Start at the step the user is on. Someone with a finished script starts at 5; so
 
 1. **Look back.** Read the project file (below) and everything already approved.
 2. **Make it.** One version you would stand behind. Offer options only at loglines, casting and titles, where choosing is the work.
-3. **Check it yourself** against the step's list and the continuity sheet, and fix what you find.
+3. **Check it yourself** against the step's list and the continuity sheet, and fix what you find. Tick the list off in the project file: the worst mistakes so far came from steps that were written here and skipped.
 4. **Get an outside review** for steps 1 to 4, and for the storyboard if it is long. See `references/reviews.md`.
 5. **Show the user** the thing itself, then in a few lines: your view, what the reviewer said, what you changed and what it costs next. Ask one clear question.
 6. **Wait for a yes.** "Looks good" on a storyboard is not a yes to spending: filming needs its own yes, with a number of credits in it.
@@ -41,6 +41,8 @@ If the user says "keep going" or is away, do the next free step and stop at the 
 ## Project file
 
 Keep one folder per film, with `project.md` made from `assets/project-template.md`. It holds the approved logline, decisions and reasons, the continuity sheet, approved pictures, the shot log and the credit ledger. A long film outlives any one chat, and this file is what stops the next one from guessing. If the user keeps notes elsewhere (Notion, Drive), save decisions there too. Never save passwords, keys or payment details anywhere.
+
+If the user rejects something, find the *earliest* step that is wrong and go back there. "I don't care about anyone" is a story problem, not a casting problem.
 
 When the user drops a story, mark it dropped and keep it out of the new one, characters included. What they taught you about taste carries over; the plot does not.
 
@@ -53,11 +55,14 @@ These come from real rounds of "it still feels like AI". `references/writing.md`
 - **Comedy from people who mean it.** Nobody in the scene knows it is funny. A setup followed by a three-word punchline, again and again, is the clearest sign of a machine.
 - **The picture carries it.** If a line explains what we can see, cut the line.
 - **An ending about the people**, not about success.
+- **Someone to root for**, for a reason you can say in one sentence.
 
 ## What makes the picture hold up
 
 `references/picture.md` has the detail.
 
+- **Everything in the frame tells the story**: set, clothes, props, sound, the people behind. If it doesn't, it goes.
+- **Real references before prompts, and a period check after**: zoom in and question every object and garment (`references/casting.md`). The picture model is chosen by a side-by-side test.
 - **Faces and hands first.** Every face readable, every expression in motion and different from the last, every hand doing something specific.
 - **Same person, same place, same things.** Use the approved portrait on every shot with that person. Then measure: `scripts/face_check.py`.
 - **One action and one camera move per shot**, at real speed. "Slow", "calm" and "gentle" give slow motion.
@@ -68,7 +73,7 @@ These come from real rounds of "it still feels like AI". `references/writing.md`
 
 - **Credits.** Agree a ceiling for the film and quote each batch before running it: shots, credits, what remains. Log what was really spent. Free or cheap stills come before any video. Never use another project's budget or buy more.
 - **Blocked prompts.** If a tool refuses a shot, stop that shot and tell the user. Don't reword it to slip past the filter, don't send it again and don't switch tools to dodge it. Change the *idea* with them, or leave it out.
-- **Real people.** Nobody in the film should look or sound like a real person who hasn't agreed. Don't put actor or director names in prompts; describe the look instead. If a face starts to resemble someone famous, recast it before filming, because by then it is in every shot.
+- **Real people.** Nobody in the film should look or sound like a real person who hasn't agreed. Don't put actor or director names in prompts; describe the look instead. Check every new face with a reverse image search before the user sees it (`references/casting.md`), and recast before filming, because by then it is in every shot.
 - **Borrowed worlds.** Being inspired by a film is fine. Using its title, characters, footage, music or poster is not, in the film or in its description.
 - **Voices.** Suggest a real human voice for anything with a lot of narration or comedy. Clone a voice only with that person's agreement.
 - **Publishing.** Upload, schedule or edit a post only when asked. Before a realistic AI film goes up, check the platform's current AI-label rule and tell the user what it asks for.
@@ -80,6 +85,7 @@ These come from real rounds of "it still feels like AI". `references/writing.md`
 ```
 python3 scripts/script_tools.py check film.fountain    # real length, repeated joke shapes, stock phrases
 python3 scripts/script_tools.py pdf film.fountain film.pdf --title "TITLE" --by "NAME"
+python3 scripts/lookalike_crops.py cast/*.png --out crops    # faces cut for a reverse image search
 python3 scripts/face_check.py --ref portrait.jpg clips/*.mp4 --sheet faces.jpg
 python3 scripts/vintage_look.py cut.mp4 test.jpg --at 12 --scope 0.4    # before and after
 python3 scripts/vintage_look.py cut.mp4 final.mp4 --scope 0.4
@@ -94,7 +100,9 @@ They need Python with `opencv-python-headless`, `numpy` and `reportlab`, plus `f
 | Doing any step | `references/steps.md`, that step only |
 | Writing or fixing story, dialogue, jokes | `references/writing.md` |
 | Getting a second opinion | `references/reviews.md` |
-| Casting, storyboard, filming, look, edit | `references/picture.md` |
+| Period research and period check, picture model, casting, lookalikes, editing pictures | `references/casting.md` |
+| Storyboard, filming, look, edit | `references/picture.md` |
+| Starting a film, or finishing one | `references/lessons.md`: read it first, add to it at the end |
 | Working in Google Flow | `references/google-flow.md` |
 | Planning a tricky scene, naming what is wrong with a clip, sound plan | `borrowed/README.md`, which points to one section of a good outside guide |
 

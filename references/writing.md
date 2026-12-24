@@ -15,6 +15,10 @@
 
 `script_tools.py check` counts some of these. The count shows where to look. The ear decides.
 
+## Plain first
+If the user says "robotic" or "I didn't understand it", the cause is usually not the jokes. Look for: too many people introduced at once, a clever setup that needs explaining, cultural references standing in for feeling, and a hero who reacts but doesn't want anything. Fix the want first, then the words.
+Give children and animals small, practical answers. A wise child is the quickest way to sound written.
+
 ## Where jokes come from
 A person wants something ordinary, very much, in a place that won't allow it, and carries on politely. Test each joke:
 1. Would it be funny with the sound off, or only as a line?

@@ -13,8 +13,14 @@
 ## What the user likes and dislikes
 
 ## Approved pictures
-| Person, place or prop | File | Approved on | Notes (lookalike check, clothes) |
-|---|---|---|---|
+| Person, place or prop | File | Lookalike check: date and result | Approved on | Clothes |
+|---|---|---|---|---|
+
+**Picture model:**  **Chosen on:**  **Price per picture:**
+
+## Facts used
+| Fact | Source | How we use it |
+|---|---|---|
 
 ## Shots
 | Shot | Script line | Size | Seconds | Board | Clip | Face score | Keep, trim or retake | Credits |
