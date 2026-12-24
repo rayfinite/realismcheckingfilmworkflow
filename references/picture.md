@@ -1,0 +1,52 @@
+# Faces, shots, look and cut
+
+## Faces
+- Use the approved portrait as a reference on every shot with that person, including wides and backs of heads. Words alone give a cousin.
+- Keep the important face at roughly 15% of the picture height or more. A tiny face is invented each time.
+- Prefer three-quarter views. Pure side views, hats that shade the eyes, big head turns and hands across the face are where people drift.
+- Run `face_check.py`: 0.50 or more is good, 0.45 to 0.50 needs your eyes, below 0.45 has drifted. Side views and shadow lower the score, so look at the sheet too.
+- Fix drift by starting the clip from a verified still, coming closer, shortening the clip or making the action smaller.
+- Women's and older faces get smoothed most. Ask for real skin and check again.
+
+## Expressions
+Write the body, not the feeling. Not "sad": "he starts to answer, stops, and presses his lips together".
+Give each shot a change: the face at the end is not the face at the start. Keep a list of expressions already used, and don't repeat one.
+
+## Hands
+Always doing something specific: folding the receipt smaller, testing the rope, hiding the ring. Put the object in the hand in the still. Cut in close on hands and objects at the moment that matters, simply and without music telling us it matters.
+
+## Shot prompt
+Order: person and action → shot size and camera → place → light → sound. One action with a clear end. One camera move or none. Say "real speed, natural weight". Avoid "slow", "cinematic", "epic", "8K" and every real name.
+
+These usually break: walking straight at camera for long, running, hugs, fights, eating, dancing, crowds, objects appearing in hands, long dialogue in one clip. Split them, or cut away at the moment of contact.
+
+## Shot mix
+- Extra-wide: people small, place large, camera still, about 3 s. Long enough to find the person.
+- Medium two-shot: comedy lives here. Keep the person reacting in the same picture as the person talking.
+- Close: faces changing.
+- Cut-in: a hand, a lock, a coin. Under 1.5 s.
+Avoid three of the same size in a row, and vary shot length on purpose.
+
+## Light
+From somewhere real: a window, a lamp, the sun at the hour the script says. The same direction across a scene. No glow around people, no blown-out whites; details in both the brightest shirt and the darkest hat.
+
+## Vintage look
+What the user liked: clean, warm widescreen western. What was rejected: dirt, scratches, heavy red, bright washed-out shots, and shake.
+- `vintage_look.py` gives soft edges, slight bend, warm tans, blue skies and fine grain.
+- Movement: about a third of a pixel at 1600 wide. If anyone notices the shake, it is too much. Steady the clip first if the AI added its own.
+- Order: match exposure between shots, then look, then titles on top.
+- Always show a before and after still first.
+
+## Titles
+Titles may be as wild as the film. Draw them as graphics in the edit, never inside the AI picture, and check the spelling. Keep them readable for as long as it takes to read them twice.
+
+## Before the film goes out
+| Check | How |
+|---|---|
+| Same faces | `face_check.py` on the finished cut, plus your eyes |
+| Clothes, props, clock, weather | Against the continuity sheet, cut by cut |
+| Wrong cuts | Every cut at a quarter speed: no flash frames, jumps or frozen ends |
+| Motion | No slowed clips; same frame rate throughout |
+| Voice | Every word clear on a phone speaker; right mouth moving |
+| Text | Every title and sign spelled right |
+| Film marks | No stray watermarks, extra fingers, extra people, modern objects |

@@ -1,0 +1,43 @@
+# ai-film-workflow
+
+A skill for Claude that takes an AI-made film from one sentence to a finished cut, and stops for your approval at every step.
+
+**Logline → story → treatment → screenplay → cast and looks → locations → props → storyboard → filming → edit**
+
+It was written after making real AI trailers and hearing "it still feels like AI" more than once. So it spends its effort on what went wrong:
+
+- jokes that all have the same shape
+- things on screen that nobody in that world would pay for
+- faces that change from shot to shot
+- clothes, props and clocks that don't match
+- slow cuts, and vintage looks buried in dirt
+- video credits spent before the story was right
+
+## Install
+
+- **Claude app:** download this repository as a ZIP and add it where you manage your skills, if your plan allows it.
+- **Claude Code:** `git clone https://github.com/rayfinite/ai-film-workflow ~/.claude/skills/ai-film-workflow`
+
+Then ask for something like "I want to make a three-minute fake 1960s spy trailer".
+
+## What's inside
+
+| Folder | What it holds |
+|---|---|
+| `SKILL.md` | The ten steps, how approvals work, and the rules on credits, real people and blocked prompts |
+| `references/` | Details for each step, writing, outside reviews, picture and Google Flow |
+| `assets/` | Project file and continuity sheet to fill in |
+| `scripts/` | Script checker and PDF maker, face check, clean vintage lens look |
+| `borrowed/` | Guides from three other projects, unchanged, with their licences |
+
+The scripts need Python with `opencv-python-headless`, `numpy` and `reportlab`, plus `ffmpeg`. The face check downloads two public OpenCV models the first time. Use it to compare a film's own invented characters, not to identify real people.
+
+## Credits
+
+The files in `borrowed/` belong to their authors and are under the MIT licence:
+
+- [DirectorSKILL](https://github.com/wuwangzhang1216/DirectorSKILL) by wangzhang-wu
+- [flow-film-director](https://github.com/HassenChaaben/flow-film-director) by Hassen Ben Chaaben
+- [vision_art_creator](https://github.com/ilkaydemiralay/vision_art_creator) by İlkay Demiralay
+
+Not connected with Google, Anthropic or any film studio.

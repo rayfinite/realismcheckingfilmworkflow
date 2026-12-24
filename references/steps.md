@@ -1,0 +1,78 @@
+# The steps in detail
+
+Contents: 1 Loglines · 2 Story · 3 Treatment · 4 Screenplay · 5 Cast · 6 Locations · 7 Props · 8 Storyboard · 9 Filming · 10 Edit · Films inside a film
+
+## 1. Loglines
+Write 3 to 5 that differ in kind, not in decoration. Each is one or two plain sentences: who, what they want, what is in the way, and why it has to be now. Under each, add one line on why it could only be this film, and one on what will be hard to make with AI.
+
+Check: can you see the main character in one room, wanting one thing? Does the deadline have a cause? Is the title already a known film? Search before showing it.
+AI-friendly signs: few faces, few places, a reason for odd lips or odd acting. AI-hard signs: crowds, fights, long unbroken dialogue, children, animals doing tricks, readable text.
+
+Give your own pick and the reason. Then stop.
+
+## 2. Story
+One page, in plain past or present tense, with the ending. Then a short list of "why" questions, each with its answer: why them, why now, why don't they just leave, who pays for it, who knows what.
+
+A story passes when no answer is "because the plot needs it". If two answers contradict each other, fix the story now, not in the script.
+
+## 3. Treatment
+Scene by scene: place, time, who is there, what changes, and the one image to remember. For each scene give an honest length in seconds.
+Start the continuity sheet here from `assets/continuity-sheet.md`: dates, ages, clothes, props, clocks, who knows what. Every later step is checked against it.
+Cut any scene where nothing changes.
+
+## 4. Screenplay
+Write in Fountain (plain text). Read `writing.md` first. Then:
+1. Run `script_tools.py check`. Length = spoken words at about 150 a minute, plus the silent time you add up scene by scene. Page count overestimates short comic scenes badly.
+2. Read every line aloud in the head of the person saying it. If two people could swap lines, rewrite one.
+3. Go through the continuity sheet line by line.
+4. Outside review (`reviews.md`), fix, and review again in a new chat.
+5. Send the PDF for reading and the .md for other tools. Say which lines you are least sure of.
+
+After the user approves it, the script is frozen. Later changes are listed and shown, never slipped in through the storyboard.
+
+## 5. Cast and looks
+For each person: a neutral head-and-shoulders portrait, a three-quarter view and a full-length picture in costume, on a plain background with even light. Show 2 or 3 candidates per lead and let the user choose.
+- Pores, uneven skin, ordinary teeth, a face with a history. Beautiful and symmetrical reads as AI.
+- Make the cast easy to tell apart: age, build, hair, silhouette.
+- **Lookalike check before approval.** Search the portrait with a reverse image tool, or ask the user "does this remind you of anyone?". If a famous name comes up, change the face now.
+- One outfit per person per story day, written down exactly. The sheet is the wording you paste into prompts.
+- Keep a lead across films only if the user wants the same actor. Then use the *same picture file*, not a new one "like" it.
+
+## 6. Locations
+A master wide of each place, the reverse angle, and a small floor plan saying where the doors, windows and main light are. Pick places the people in the story could really get or afford. Reuse beats variety: one set redressed three ways is cheaper, and in a film about cheap films it is also a joke.
+
+## 7. Props
+Only props that matter to the story or appear in more than one shot. For each: a clean picture, who owns it, where it lives, and its state in every scene (full, broken, wet, missing). Avoid readable words inside generated pictures; add signs, letters and posters in the edit.
+
+## 8. Storyboard
+One still per shot, made with the approved portraits, places and props. Under each: shot number, script line, size, one action, one camera move, seconds, sound.
+Check it in this order:
+1. **Script.** Every line and action of the script has a shot, and no shot invents one.
+2. **Side by side.** For each cut: clothes, hair, hands, props, light, screen direction, clock.
+3. **Faces.** `face_check.py` on the stills. A weak still becomes a weaker clip.
+4. **Rhythm.** Add up the seconds. Look for the same size of shot three times in a row.
+5. **Expressions.** Lay all the faces next to each other. If two match, change one.
+
+Send the full board with the total credits and wait. Never film from a still that is nearly right: motion makes its faults worse.
+
+## 9. Filming
+1. Film three test shots first: the hardest face, a wide, and a hand cut-in. Show them.
+2. After the yes, film in small batches. Save each clip with its shot number.
+3. Check each clip four ways: at speed, slowly for faces and hands, without sound, and by `face_check.py`.
+4. Log it: keep, trim or retake, and the credits used.
+5. On a retake change **one** thing. After three failed tries the shot is wrong, not the prompt: split it, move the camera or cut it.
+
+## 10. Edit
+Rough cut with temporary sound first, for pace. Then dialogue, effects, music, titles, look, final sound.
+- Start each shot late and leave it early. Hold extra-wides about 3 s.
+- Stay at 24 frames a second everywhere. A clip slowed to fill time looks wrong at once; use a shorter shot.
+- Period dubbing can be slightly loose on purpose. Everyone must still be easy to hear: check quiet words, the last minute most of all, and lower music under speech.
+- Watch the whole film once with sound and once without before sending it.
+- Say plainly in the message: length, credits spent, the weakest shots.
+
+## Films inside a film
+- Write the outer story first. Each inner film must change something in it. If an inner film can be removed without harm, it isn't in the story yet.
+- Give each world its own rules (picture shape, light, sound, acting), and write them down, so we always know where we are.
+- Inner films can be cheap, badly dubbed and overacted. The outer film cannot.
+- Plan them as fragments. We need the best forty seconds of the vampire film, not its plot.
+- Keep a table: inner film, what we see, what it does to the people outside.

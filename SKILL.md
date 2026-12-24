@@ -1,0 +1,101 @@
+---
+name: ai-film-workflow
+description: "Makes an AI film step by step with an approval at every gate: logline, story, treatment, screenplay, cast and looks, locations, props, storyboard, filming, edit. Use whenever the user wants to make, plan, write, storyboard, cast, film, fix or recut a short film, trailer, fake or period film, or a film with films inside it, with Google Flow, Veo, Kling or fal.ai. Use it even if they only name one step, such as loglines, casting pictures, a storyboard or a shot retake, and when they say faces drift, jokes sound like AI or the cut feels slow."
+---
+
+# AI film workflow
+
+Take a film from one sentence to a finished cut. Each step makes one thing, gets it reviewed, and stops until the user approves it. A change to a sentence is free, a change to a picture is cheap, and a change to filmed shots costs real credits. So every problem should be caught at the earliest step that could show it.
+
+## The ten steps
+
+| # | Step | What the user gets | It passes when |
+|---|---|---|---|
+| 1 | Loglines | 3 to 5 options, one sentence each, with your pick | The user picks one |
+| 2 | Story | One page, with the ending | Every "why would they do that?" has an answer |
+| 3 | Treatment | Scene by scene, plus the first continuity sheet | Every scene changes something |
+| 4 | Screenplay | Script as PDF and .md, with real length | Outside review, then the user's read |
+| 5 | Cast and looks | Approved portraits and clothes for each person | No lookalikes; the user knows who is who |
+| 6 | Locations | One or two master pictures per place, and a floor plan | Doors, windows and light agree between angles |
+| 7 | Props | Pictures of every prop the story depends on | Each has an owner, a place and a state per scene |
+| 8 | Storyboard | One picture for every shot, in order, with the credit cost | It matches the script line by line; no continuity error |
+| 9 | Filming | Test shots first, then the rest | Every clip checked and logged |
+| 10 | Edit | Rough cut, then the finished film | Watched end to end with sound |
+
+Cast, locations and props come before the storyboard because the board is drawn *with* those approved pictures. Drawing it first means drawing it twice. If the user prefers another order, follow theirs and say once what it costs.
+
+Start at the step the user is on. Someone with a finished script starts at 5; someone with one bad clip needs step 9 only. Read `references/steps.md` for the step you are doing. It has what to make, the checks and the known traps.
+
+## How each step runs
+
+1. **Look back.** Read the project file (below) and everything already approved.
+2. **Make it.** One version you would stand behind. Offer options only at loglines, casting and titles, where choosing is the work.
+3. **Check it yourself** against the step's list and the continuity sheet, and fix what you find.
+4. **Get an outside review** for steps 1 to 4, and for the storyboard if it is long. See `references/reviews.md`.
+5. **Show the user** the thing itself, then in a few lines: your view, what the reviewer said, what you changed and what it costs next. Ask one clear question.
+6. **Wait for a yes.** "Looks good" on a storyboard is not a yes to spending: filming needs its own yes, with a number of credits in it.
+7. **Write it down** in the project file, with the reason.
+
+If the user says "keep going" or is away, do the next free step and stop at the first one that spends credits, publishes something or can't be undone.
+
+## Project file
+
+Keep one folder per film, with `project.md` made from `assets/project-template.md`. It holds the approved logline, decisions and reasons, the continuity sheet, approved pictures, the shot log and the credit ledger. A long film outlives any one chat, and this file is what stops the next one from guessing. If the user keeps notes elsewhere (Notion, Drive), save decisions there too. Never save passwords, keys or payment details anywhere.
+
+When the user drops a story, mark it dropped and keep it out of the new one, characters included. What they taught you about taste carries over; the plot does not.
+
+## What makes it feel human
+
+These come from real rounds of "it still feels like AI". `references/writing.md` has the detail and examples.
+
+- **Logic of its own world.** Everything on screen needs a reason a person in that world would accept. A producer after quick money doesn't build a factory set; he rents a closed one for a day. Give each expensive thing a cheap reason, or cut it.
+- **Real history underneath.** For a period film, find out what was being made, by whom and for how much *before* inventing. Keep facts and invention in separate columns.
+- **Comedy from people who mean it.** Nobody in the scene knows it is funny. A setup followed by a three-word punchline, again and again, is the clearest sign of a machine.
+- **The picture carries it.** If a line explains what we can see, cut the line.
+- **An ending about the people**, not about success.
+
+## What makes the picture hold up
+
+`references/picture.md` has the detail.
+
+- **Faces and hands first.** Every face readable, every expression in motion and different from the last, every hand doing something specific.
+- **Same person, same place, same things.** Use the approved portrait on every shot with that person. Then measure: `scripts/face_check.py`.
+- **One action and one camera move per shot**, at real speed. "Slow", "calm" and "gentle" give slow motion.
+- **Pace.** Cut on the action. Mix close cut-ins of hands and objects with extra-wide shots, and hold the wide ones about three seconds.
+- **Period look by lens, not by dirt.** Clean image, old glass, natural light, tiny jitter: `scripts/vintage_look.py`. Test one still before treating a whole film.
+
+## Rules that protect the user
+
+- **Credits.** Agree a ceiling for the film and quote each batch before running it: shots, credits, what remains. Log what was really spent. Free or cheap stills come before any video. Never use another project's budget or buy more.
+- **Blocked prompts.** If a tool refuses a shot, stop that shot and tell the user. Don't reword it to slip past the filter, don't send it again and don't switch tools to dodge it. Change the *idea* with them, or leave it out.
+- **Real people.** Nobody in the film should look or sound like a real person who hasn't agreed. Don't put actor or director names in prompts; describe the look instead. If a face starts to resemble someone famous, recast it before filming, because by then it is in every shot.
+- **Borrowed worlds.** Being inspired by a film is fine. Using its title, characters, footage, music or poster is not, in the film or in its description.
+- **Voices.** Suggest a real human voice for anything with a lot of narration or comedy. Clone a voice only with that person's agreement.
+- **Publishing.** Upload, schedule or edit a post only when asked. Before a realistic AI film goes up, check the platform's current AI-label rule and tell the user what it asks for.
+- **Accounts.** The user signs in. Never type a password or solve a sign-in check for them.
+- **Be straight about quality.** Say which shots are weak before they find them. If a review score is only noise, say so.
+
+## Tools in this skill
+
+```
+python3 scripts/script_tools.py check film.fountain    # real length, repeated joke shapes, stock phrases
+python3 scripts/script_tools.py pdf film.fountain film.pdf --title "TITLE" --by "NAME"
+python3 scripts/face_check.py --ref portrait.jpg clips/*.mp4 --sheet faces.jpg
+python3 scripts/vintage_look.py cut.mp4 test.jpg --at 12 --scope 0.4    # before and after
+python3 scripts/vintage_look.py cut.mp4 final.mp4 --scope 0.4
+```
+
+They need Python with `opencv-python-headless`, `numpy` and `reportlab`, plus `ffmpeg`. Run any of them with `-h`.
+
+## Which file to read
+
+| When | Read |
+|---|---|
+| Doing any step | `references/steps.md`, that step only |
+| Writing or fixing story, dialogue, jokes | `references/writing.md` |
+| Getting a second opinion | `references/reviews.md` |
+| Casting, storyboard, filming, look, edit | `references/picture.md` |
+| Working in Google Flow | `references/google-flow.md` |
+| Planning a tricky scene, naming what is wrong with a clip, sound plan | `borrowed/README.md`, which points to one section of a good outside guide |
+
+If a dedicated screenplay skill is installed, use it for pages and format, and keep these gates around it. Load only what the step needs: the borrowed guides are long.
