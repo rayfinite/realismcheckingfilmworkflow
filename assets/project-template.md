@@ -23,7 +23,7 @@
 |---|---|---|
 
 ## Checks
-One line per fault found in a picture, also when the user finds it. Keep the bad picture next to the fixed one. This is what a checking model could learn from later (`references/training.md`).
+One line per fault found in a picture, also when the user finds it. Keep the bad picture next to the fixed one. It shows which faults keep coming back. It isn't training data by itself (`references/training.md`).
 | Bad picture | Fixed picture | Kind: face, lookalike, costume, prop, place, layout, story, light | What was wrong | Who saw it: check or user | Source |
 |---|---|---|---|---|---|
 
