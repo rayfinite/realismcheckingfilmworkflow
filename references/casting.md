@@ -54,6 +54,8 @@ A supporting part can be a wonderful odd face. A lead is somebody we want to loo
 - **Show two or three different men or women. Never choose the lead for the user.** Same clothes, light, size and action in each, so only the person changes.
 - Ask of each one: do I like them within three seconds? Can I read the eyes? Could this face be frightened, funny and proud? Does it fit how the story *ends*, not only how it begins?
 - If the first idea is gaunt, blank or grotesque, it is a background face. Keep it for the background.
+- **Draw five, check all, show three.** Put them through close-ups, the image search and the sheet first, and repair only the ones that survive. Say which ones were dropped and why.
+- One sentence about the past gives a face faster than ten features: "he was a boy star once and has kept a boy's face into middle age".
 - Run the lookalike check *before* showing them, or the user falls for a face you have to take away.
 
 ## Faces that aren't generic
@@ -73,7 +75,7 @@ Avoid sets of features that belong to one famous role (that hat, that scarf and 
 For every new face, before the user sees it. And again on the finished storyboard, because a face can drift towards somebody known.
 
 1. `python3 scripts/lookalike_crops.py cast/*.png --out crops`
-2. Put each crop through a reverse image search, such as Google Images. It means uploading the picture there, so tell the user once. Cut from the hairline to the chin, without collar or background: with a white shirt in the picture, the search returned white shirts. Many different names mean a type; the same name again and again means a likeness. No face search on children.
+2. Put each crop through a reverse image search, such as Google Images. It means uploading the picture there, so tell the user once. Cut from the hairline to the chin, without collar or background: with a white shirt in the picture, the search returned white shirts. Many different names mean a type; the same name again and again means a likeness. No face search on children. If the results are necks or jaws, cut again from the brow to just under the lip. A repeated name counts when it comes up in about a third of the first dozen results.
 3. Look at what the search says **and** at the photos under it.
 
 | Result | Meaning | Do |
