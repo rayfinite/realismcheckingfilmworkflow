@@ -37,11 +37,12 @@ This was right for those people. Do the same for yours.
 1. **List** each piece: cloth, colour, how it closes, how old, what is wrong with it, what is in the pockets. Include one thing that doesn't match, such as an odd button. It makes the outfit easy to check.
 2. **Draw a wardrobe photograph**: full length, standing square, arms hanging, plain wall, daylight. No action and no mood. Use the approved face as a reference.
 3. **Zoom in** on collar, closing, belt, pockets, hems and shoes. Correct *one or two* things, by asking for "the same photograph again, everything identical, change only...".
-4. **Get it approved** and lock it. Cut a second picture out of it, from head to hips and enlarged.
-5. **From then on every picture uses, in this order:** the full outfit, its close-up, the approved face, the eyes, the place. Say which picture is for what: "pictures 1 and 2 are the wardrobe record: copy every garment exactly, piece by piece".
-6. **Face references should show no other clothes.** Cut them at the neck, or old shirts creep back in.
-7. A changed state (wet, torn, sleeves down, the jacket off) is a new master made from the first, with the same check.
-8. **Lay the parts side by side:** `python3 scripts/match_sheet.py master.png shots/*.png --out match.jpg`. Go along each row and count.
+4. **Measure the sharpness, and soften before locking.** Every correction draws the cloth and skin a little crisper: in one case 1.8, 2.3, 2.7, where real photographs end at 2.0 (`realism_check.py measure`). Blur the last version slightly and make *that* the master.
+5. **Get it approved** and lock it. Cut a second picture out of it, from head to hips and enlarged.
+6. **From then on every picture uses, in this order:** the full outfit, its close-up, the approved face, the eyes, the place. Say which picture is for what: "pictures 1 and 2 are the wardrobe record: copy every garment exactly, piece by piece".
+7. **Face references should show no other clothes.** Cut them at the neck, or old shirts creep back in.
+8. A changed state (wet, torn, sleeves down, the jacket off) is a new master made from the first, with the same check.
+9. **Lay the parts side by side:** `python3 scripts/match_sheet.py master.png shots/*.png --out match.jpg`. Go along each row and count.
 
 ## Wording
 Name the garment, the cloth, how it closes and what use has done to it. Say what isn't there.
@@ -50,6 +51,8 @@ Name the garment, the cloth, how it closes and what use has done to it. Say what
 
 - "Frayed", "worn", "ragged" and "dirty" are taken literally and overdone. Say *where* and *how little*, or leave them out.
 - Say "limp" or "washed many times" for age.
+- **Sweat**: "the same cloth, only darker and greyer, like cloth dipped in clean water, not brown and not a stain". "Sweat patch" alone gives coffee stains. Under the arms and inside the collar; leave the front dry.
+- **Trousers before jeans**: "straight pockets in the side seams, no curved front pockets, no rivets". Otherwise working trousers get jeans pockets.
 - Give a costume that belongs to the story (the bandit's hat) as an exception: "all other clothes are the same as in pictures 1 and 2".
 - Hidden things come back as inventions. If the belt is behind the hat, say that nothing sticks out from behind it.
 

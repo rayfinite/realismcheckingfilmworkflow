@@ -11,6 +11,8 @@ Newest first. Each line: what went wrong, what we do now, where it lives. When a
 | "Frayed collar" gave a fringe, "one point curling up" gave two matching curls | Ask for little, say where, make left and right differ | `costumes.md` |
 | A place that already had approved pictures was invented again | The place is a reference too, and the wording says where the camera stands | `matching.md` |
 | With the street as a reference, the model still moved a house across the road | A floor plan first, then a master from every side that will be filmed | `matching.md` |
+| A costume was corrected four times, and each copy came out crisper than real photographs | Measure, soften, then lock. New states are drawn from the softened master, not from each other | `costumes.md` |
+| Sweat looked like spilled coffee; a 1960s boy got jeans pockets | Wording for both | `costumes.md` |
 | A belt end floated in the air behind a hat | Follow every strap from end to end | COS24 |
 | We built a meter for trembling, limbs and joint speed. Real old film scored the same as generated clips, or worse | Thrown away. A strip of frames shows more: it caught a hat changing shape | `motion_sheet.py` |
 | A checklist line had been changed in the readable copy, not in its source | Change `assets/checklist.txt`, then run `checklist.py md` | `checklist.py` |
