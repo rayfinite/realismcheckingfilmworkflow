@@ -2,7 +2,7 @@
 
 Made by `scripts/checklist.py md` from `assets/checklist.txt`. Change that file, not this one.
 
-37 departments. Level 1, the bare minimum: 410 lines. With level 2, more real: 481. With level 3, as real as possible: 488.
+37 departments. Level 1, the bare minimum: 412 lines. With level 2, more real: 483. With level 3, as real as possible: 490.
 
 ## How to use it
 
@@ -143,6 +143,8 @@ On a real set: Casting director.
 - **CAS15** Each face shows what the person has done for work `C`
 - **CAS16** The supporting faces are more unusual than the lead `C` *level 2*
 - **CAS17** The face is built from three or more unrelated descriptions, never from "a mix of" actors `C` *level 3*
+- **CAS18** The script was searched for every line about this person's face, hands, clothes and habits, and the picture agrees `CB`
+- **CAS19** The face was seen in at least six ways before it was approved: front, side, full length, laughing, in bad weather, in costume `C`
 
 ## Performance (ACT)
 

@@ -103,6 +103,8 @@ C|1|There is a clear front view, side view and full length of each main person
 C|1|Each face shows what the person has done for work
 C|2|The supporting faces are more unusual than the lead
 C|3|The face is built from three or more unrelated descriptions, never from "a mix of" actors
+CB|1|The script was searched for every line about this person's face, hands, clothes and habits, and the picture agrees
+C|1|The face was seen in at least six ways before it was approved: front, side, full length, laughing, in bad weather, in costume
 @ACT|Performance|Actors, movement and intimacy coaches
 BF|1|The eyes look at a definite thing
 BF|1|Both eyes look at the same thing

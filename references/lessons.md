@@ -2,6 +2,16 @@
 
 Newest first. Each line: what went wrong, what we do now, where it lives. When a film teaches something new, add a line here, change the step it belongs to, and offer the user the updated skill. If a lesson is already in the skill and was simply skipped, say so here too: that is a sign the step needs to be harder to skip.
 
+## Late December 2026: recasting the lead
+
+| What happened | Now | Where |
+|---|---|---|
+| The user felt the approved lead was "a mix of many actors". The search agreed: a dozen results were one star of the genre | Cast in everyday clothes first, costume later | `casting.md` |
+| Two searches looked at the shirt and not at the face | Crop hair to chin; a check that describes clothes doesn't count | `casting.md` |
+| Repairing one mark on a face almost removed something a line in the script talks about | Search the script for the person's name before drawing them | checklist, Casting |
+| One good portrait looked sad and closed; a small change of expression made him likeable | Judge a lead in at least six pictures | checklist, Casting |
+| 53 notes were not enough | A list by film department, with levels | `checklist.md` |
+
 ## Late December 2026: the first full read-through
 
 | What happened | Now | Where |

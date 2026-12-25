@@ -86,6 +86,12 @@ For every new face, before the user sees it. And again on the finished storyboar
 
 The search is noisy. On one film it named somebody in 12 of 22 checks of invented faces, and seldom the same person twice. So a name is a warning and no name isn't proof. Always ask the user too: "does anybody here remind you of someone?"
 
+**Search the head alone.** With a shirt or a background in the crop, the search looks at the shirt. If the overview talks about a collar, that check doesn't count: cut again from hair to chin.
+
+**The genre makes the lookalike.** Stubble, wild hair, a gapped grin and a costume from the genre add up to the star of that genre, whatever the bones are. Cast people in their own everyday clothes, at home or at work, and write "no film look" in the prompt. Put them in costume afterwards. Results that are mostly documentary portraits of unknown people are the best sign.
+
+**Editing a failed face keeps its marks.** A scar or a lock of hair carried over brings the same actor back. List what must go, not only what is new.
+
 When a face fails, change the bones and the build. New hair or glasses give you the next actor along. The least ordinary faces passed most easily.
 
 Don't do this with children: ask the user's eye instead. Never do it with a photo of a real private person.

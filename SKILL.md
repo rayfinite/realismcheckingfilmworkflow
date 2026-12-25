@@ -1,9 +1,9 @@
 ---
-name: ai-film-workflow
-description: "Makes an AI film step by step with an approval at every gate: logline, story, treatment, screenplay, cast and looks, locations, props, storyboard, filming, edit. Use whenever the user wants to make, plan, write, storyboard, cast, film, fix or recut a short film, trailer, fake or period film, or a film with films inside it, with Google Flow, Veo, Kling or fal.ai. Use it even if they only name one step, such as loglines, casting pictures, a storyboard or a shot retake, and when they say faces drift, a character looks like a real actor, props or costumes look wrong for the year, skin or places look too perfect, weather has no effect, nobody is worth rooting for, jokes sound like AI or the cut feels slow."
+name: realismcheckingfilmworkflow
+description: "Makes an AI film step by step, with an approval at every gate and a realism check of 412 points by film department: logline, story, treatment, screenplay, cast and looks, locations, props, storyboard, filming, edit. Use whenever the user wants to make, plan, write, storyboard, cast, film, fix or recut a short film, trailer, fake or period film, or a film with films inside it, with Google Flow, Veo, Kling or fal.ai. Use it even if they only name one step, such as loglines, casting pictures, a storyboard or a shot retake, and when they say faces drift, a character looks like a real actor, props or costumes look wrong for the year, skin or places look too perfect, weather has no effect, nobody is worth rooting for, jokes sound like AI or the cut feels slow."
 ---
 
-# AI film workflow
+# Realism-checking film workflow
 
 Take a film from one sentence to a finished cut. Each step makes one thing, gets it reviewed, and stops until the user approves it. A change to a sentence is free, a change to a picture is cheap, and a change to filmed shots costs real credits. So every problem should be caught at the earliest step that could show it.
 

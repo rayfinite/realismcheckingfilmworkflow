@@ -1,6 +1,8 @@
-# ai-film-workflow
+# realismcheckingfilmworkflow
 
-A skill for Claude that takes an AI-made film from one sentence to a finished cut, and stops for your approval at every step.
+A skill for Claude that takes an AI-made film from one sentence to a finished cut, checks it against real life, and stops for your approval at every step. The realism check has 412 points, sorted by the departments of a real film crew.
+
+It used to be called `ai-film-workflow`.
 
 **Logline → story → treatment → screenplay → cast and looks → locations → props → storyboard → filming → edit**
 
@@ -20,7 +22,7 @@ It was written after making real AI trailers and hearing "it still feels like AI
 ## Install
 
 - **Claude app:** download this repository as a ZIP and add it where you manage your skills, if your plan allows it.
-- **Claude Code:** `git clone https://github.com/rayfinite/ai-film-workflow ~/.claude/skills/ai-film-workflow`
+- **Claude Code:** `git clone https://github.com/rayfinite/realismcheckingfilmworkflow ~/.claude/skills/realismcheckingfilmworkflow`
 
 Then ask for something like "I want to make a three-minute fake 1960s spy trailer".
 
@@ -29,9 +31,9 @@ Then ask for something like "I want to make a three-minute fake 1960s spy traile
 | Folder | What it holds |
 |---|---|
 | `SKILL.md` | The ten steps, how approvals work, and the rules on credits, real people and blocked prompts |
-| `references/` | Details for each step, writing, the world layer (place, weather, atmosphere, feeling), casting and lookalikes, outside reviews, picture, Google Flow, a checklist of 410 points (488 at the highest level) in 37 film departments, the 53 director's notes behind it, and what real films taught us |
+| `references/` | Details for each step, writing, the world layer (place, weather, atmosphere, feeling), casting and lookalikes, outside reviews, picture, Google Flow, a checklist of 412 points (490 at the highest level) in 37 film departments, the 53 director's notes behind it, and what real films taught us |
 | `assets/` | Project file and continuity sheet to fill in |
-| `scripts/` | Script checker and PDF maker, face crops for a lookalike search, face check, clean vintage lens look |
+| `scripts/` | Checklist sheets per step, script checker and PDF maker, face crops for a lookalike search, face check, clean vintage lens look |
 | `borrowed/` | Guides from three other projects, unchanged, with their licences |
 
 The scripts need Python with `opencv-python-headless`, `numpy` and `reportlab`, plus `ffmpeg`. The face check downloads two public OpenCV models the first time. Use both face tools on a film's own invented characters, not to identify real people.
