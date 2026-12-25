@@ -12,6 +12,7 @@ Newest first. Each line: what went wrong, what we do now, where it lives. When a
 | Twenty paid pictures went into one supporting part, because drawing came before research | Research and free tools first. One test picture. Say the number and the price before each order | PRD lines |
 | An order that broke off was called "not charged". It had been | Read the service's whole record, not a filtered one | PRD lines |
 | The image search named one actor twice. It was written in the file and not said. The user picked that face, then saw the likeness himself | Any name that comes up twice is told to the user in the message | CAS lines |
+| Trousers came out clean and ironed, whatever the words said | A cut-out of real trousers from an archive slide goes in as a reference | `costumes.md` |
 
 ## End of December 2026: the clothes, the matching and the movement
 

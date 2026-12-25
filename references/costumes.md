@@ -66,12 +66,18 @@ Costume workshops age clothes from the inside of the life outwards:
 - **weight**: pockets that sag from what is always in them
 Ask of every mark: what did this, and when? Two people never wear out the same clothes in the same way.
 
+## Show the model real cloth
+Words such as "baggy" and "worn" gave neat trousers with an ironed crease. A cut-out from a real photograph gave real ones. Cut out the garment alone, without the face, put two or three side by side, and say which one to copy and how that cloth behaves. Then name the wear and its cause: pale thighs, a darn on the knee he kneels on, dust from the ground up.
+The first picture may still have a pressed crease and clean turn-ups. Ask for those two in one correction, then measure that the face hasn't moved.
+
 ## Checks
 Departments COS and BRK in the checklist, CON for matching. Fill them in while looking at the zoomed-in clothes, and note the number of buttons.
 
 ## Sources
 - Netherlands National Archives, Anefo collection, press photographs of Spain 1960 and 1965 (public domain or CC0): nationaalarchief.nl
 - Library of Congress, FSA/OWI colour photographs 1939 to 1944: loc.gov/collections/fsa-owi-color-photographs
+  Search it without a browser: `https://www.loc.gov/collections/fsa-owi-color-photographs/?q=court+day&fo=json&c=40`. Each result has an `image_url`. In that address, change `service` to `master` and the ending `v.jpg` to `u.tif` for the full scan, about 5,000 pixels wide.
+  Words that find whole people standing about in ordinary clothes: court day, auction, commodities, fair. Portraits stop at the chest and don't show how trousers hang.
 - A guide to spotting generated pictures, with clothing details and atypical garments: arXiv 2406.08651. A taxonomy of such faults: arXiv 2502.11989
 - Left and right that don't agree, impossible seams, cloth unlike any known fabric: arXiv 2610.23144
 - Where costumes are worn first: *Costume Craftwork on a Budget*, chapter 24; notes by costume makers at alleycatscratch.com
