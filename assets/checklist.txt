@@ -377,6 +377,7 @@ CB|1|There is a thin wet line on the lower lid and a pink, moist inner corner
 CB|1|The two eyes aren't copies: one lid, brow or fold is a little different
 CB|1|Lashes are short and uneven, unless somebody painted them
 BF|1|Each close-up has one sentence that says what the eyes tell us, and a person who hasn't read the script guesses it from the eyes alone
+B|2|A second opinion (`emotion_read.py`, or a person who hasn't read the script) named the same feeling as the plan
 BF|1|How far the lids are open fits the thought: wide for fear, wonder and interest, narrow for suspicion, contempt and close looking
 BF|1|The gaze has a target the audience can name, or is clearly turned inward
 BF|1|Real happiness lifts the lower lids and cheeks; a polite smile leaves the eyes alone
@@ -388,6 +389,7 @@ F|1|People blink like people: often while talking, seldom while reading, aiming 
 F|1|Blinks come with a change of thought, a turn of the head or the end of a sentence, not on a beat
 F|1|Someone who listens watches more than someone who talks; the speaker looks away to think and back at the end
 F|2|A long slow blink is used only on purpose: enough, I understand, I give up
+F|1|Every clip with a readable face went through `eye_meter.py`, and anything odd was looked at frame by frame
 F|2|Eyes at rest are never frozen: tiny corrections, not a shake
 E|1|No cut lands in the middle of a blink; most cuts come just before one
 E|2|Close-ups of eyes are held until the thought has changed

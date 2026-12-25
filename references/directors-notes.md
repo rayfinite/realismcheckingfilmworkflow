@@ -89,7 +89,7 @@ A working filmmaker gave these notes while rejecting and approving AI films. Eac
 | # | Note | Test | On the checklist |
 |---|---|---|---|
 | 54 | Almost good, but something still makes him look generated | Lay him beside real photographs and measure. `realism.md` | MUA01, MUA09 |
-| 55 | The eyes are what convey the message in humans | One thought per close-up, guessed from the eyes alone. `eyes.md` | EYE10, EYE11, EYE12 |
-| 56 | Ears move a little too, but not as much as eyes | They ride along with a smile or a hard look, and change colour | EYE30, EYE31 |
+| 55 | The eyes are what convey the message in humans | One thought per close-up, guessed from the eyes alone. `eyes.md` | EYE10, EYE11, EYE13 |
+| 56 | Ears move a little too, but not as much as eyes | They ride along with a smile or a hard look, and change colour | EYE32, EYE33 |
 | 57 | Tiredness shows in the eyes, like dark circles | One cause, one or two signs | LIF04, LIF05 |
 | 58 | Is he hungry, stressed, ageing, drinking, sleeping well? | A life card for every main person, a line per story day | LIF01, LIF02 |

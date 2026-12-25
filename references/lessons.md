@@ -11,6 +11,8 @@ Newest first. Each line: what went wrong, what we do now, where it lives. When a
 | The soft reference fixed the skin and blurred the eyes and ears | One approved close-up of the eyes and one of the ear per person | `eyes.md` |
 | Looking real was not enough: eyes have to say something | One thought per close-up; four to six silent moments drawn before a lead is locked | `eyes.md`, step 5 |
 | First try at tiredness was too polite, the second looked like an infection | One or two signs, softly, and say what he is not | `eyes.md` |
+| The best face model for video on paper turned out to exclude the user's own country in its licence | Read the licence itself, not the label, before any test | `models.md` |
+| A new blink counter reported blinks on the backs of heads | Check every new measuring tool by eye on real film before trusting it | `eye_meter.py` |
 | Nobody had written down how people slept, ate and lived | Life card, and a state line per story day | `eyes.md`, continuity sheet |
 
 ## Late December 2026: recasting the lead

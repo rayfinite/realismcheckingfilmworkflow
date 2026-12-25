@@ -1,6 +1,6 @@
 # realismcheckingfilmworkflow
 
-A skill for Claude that takes an AI-made film from one sentence to a finished cut, checks it against real life, and stops for your approval at every step. The realism check has 454 points, sorted by the departments of a real film crew.
+A skill for Claude that takes an AI-made film from one sentence to a finished cut, checks it against real life, and stops for your approval at every step. The realism check has 455 points, sorted by the departments of a real film crew.
 
 It used to be called `ai-film-workflow`.
 
@@ -31,7 +31,7 @@ Then ask for something like "I want to make a three-minute fake 1960s spy traile
 | Folder | What it holds |
 |---|---|
 | `SKILL.md` | The ten steps, how approvals work, and the rules on credits, real people and blocked prompts |
-| `references/` | Details for each step, writing, the world layer (place, weather, atmosphere, feeling), casting and lookalikes, making faces look photographed, eyes, ears and the signs of how a person lives, outside reviews, picture, Google Flow, a checklist of 454 points (541 at the highest level) in 39 film departments, the 58 director's notes behind it, and what real films taught us |
+| `references/` | Details for each step, writing, the world layer (place, weather, atmosphere, feeling), casting and lookalikes, making faces look photographed, eyes, ears and the signs of how a person lives, face models and studies with their licences, outside reviews, picture, Google Flow, a checklist of 455 points (543 at the highest level) in 39 film departments, the 58 director's notes behind it, and what real films taught us |
 | `assets/` | Project file and continuity sheet to fill in |
 | `scripts/` | Checklist sheets per step, script checker and PDF maker, face crops for a lookalike search, face check, clean vintage lens look |
 | `borrowed/` | Guides from three other projects, unchanged, with their licences |

@@ -1,6 +1,6 @@
 ---
 name: realismcheckingfilmworkflow
-description: "Makes an AI film step by step, with an approval at every gate and a realism check of 454 points by film department: logline, story, treatment, screenplay, cast and looks, locations, props, storyboard, filming, edit. Use whenever the user wants to make, plan, write, storyboard, cast, film, fix or recut a short film, trailer, fake or period film, or a film with films inside it, with Google Flow, Veo, Kling or fal.ai. Use it even if they only name one step, such as loglines, casting pictures, a storyboard or a shot retake, and when they say faces drift, a character looks like a real actor, props or costumes look wrong for the year, a face still looks generated, eyes look dead, skin or places look too perfect, weather has no effect, nobody is worth rooting for, jokes sound like AI or the cut feels slow."
+description: "Makes an AI film step by step, with an approval at every gate and a realism check of 455 points by film department: logline, story, treatment, screenplay, cast and looks, locations, props, storyboard, filming, edit. Use whenever the user wants to make, plan, write, storyboard, cast, film, fix or recut a short film, trailer, fake or period film, or a film with films inside it, with Google Flow, Veo, Kling or fal.ai. Use it even if they only name one step, such as loglines, casting pictures, a storyboard or a shot retake, and when they say faces drift, a character looks like a real actor, props or costumes look wrong for the year, a face still looks generated, eyes look dead, skin or places look too perfect, weather has no effect, nobody is worth rooting for, jokes sound like AI or the cut feels slow."
 ---
 
 # Realism-checking film workflow
@@ -97,6 +97,8 @@ python3 scripts/script_tools.py pdf film.fountain film.pdf --title "TITLE" --by 
 python3 scripts/lookalike_crops.py cast/*.png --out crops    # faces cut for a reverse image search
 python3 scripts/realism_check.py measure --real archive/*.jpg --new cast/*.webp    # too carved, too smooth, flat light
 python3 scripts/realism_check.py eyes cast/*.webp --out eyes.jpg    # also: ears, sheet, soften
+python3 scripts/eye_meter.py clips/*.mp4    # blinks, glances, frozen eyes
+python3 scripts/emotion_read.py stills/*.webp    # second opinion on what the face says (5 GB download)
 python3 scripts/face_check.py --ref portrait.jpg clips/*.mp4 --sheet faces.jpg
 python3 scripts/vintage_look.py cut.mp4 test.jpg --at 12 --scope 0.4    # before and after
 python3 scripts/vintage_look.py cut.mp4 final.mp4 --scope 0.4
@@ -119,6 +121,7 @@ They need Python with `opencv-python-headless`, `numpy` and `reportlab`, plus `f
 | Starting a film, or finishing one | `references/lessons.md`: read it first, add to it at the end |
 | The user asks to automate or train the checks | `references/training.md` |
 | A face looks generated, or before locking any face | `references/realism.md` |
+| Choosing or testing another model for faces, eyes or expressions | `references/models.md` |
 | Eyes, ears, close-ups, tiredness, hunger, age, drink | `references/eyes.md` |
 | Working in Google Flow | `references/google-flow.md` |
 | Planning a tricky scene, naming what is wrong with a clip, sound plan | `borrowed/README.md`, which points to one section of a good outside guide |

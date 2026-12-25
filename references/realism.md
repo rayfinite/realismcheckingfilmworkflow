@@ -17,6 +17,7 @@ Compared with 1940s colour slides of working people, same face height:
 
 - **Asking for texture makes it worse.** "Visible pores, veins, deep lines" gives carved skin. A camera three metres away doesn't see pores.
 - **Every edit sharpens.** 3.5 became 4.1, then 4.4. An edited picture is never the source for the next one.
+- **Too average.** Generated faces are prettier and easier to forget than real ones. Keep what is odd about a face.
 - **Too good.** Perfect framing, everybody lit, every object in focus.
 
 ## The method

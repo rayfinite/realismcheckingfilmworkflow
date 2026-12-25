@@ -3,7 +3,7 @@
 Contents: Why eyes come first · How a real eye looks · What eyes say · How eyes move · Eyes on set and in the cut · Ears · The life card · Signs by cause · Prompts · Sources
 
 ## Why eyes come first
-People read a mind from the eyes before the mouth, and it works even when the rest of the face says something else. For each close-up write one sentence, "his eyes tell us that ...", before drawing it. If nobody can guess it from the finished eyes alone, the picture isn't done, however real it looks.
+People read a mind from the eyes before the mouth, and it works even when the rest of the face says something else. For each close-up write one sentence, "his eyes tell us that ...", before drawing it. If nobody can guess it from the finished eyes alone, the picture isn't done, however real it looks. `scripts/emotion_read.py` gives a second opinion. In a study, faces were called human more often when they seemed alive in the eyes (`models.md`).
 
 ## How a real eye looks
 - **The wet surface is a mirror.** Both eyes see the same place, so both reflect the same thing at the same spot: sky over a dark horizon, a window, a lamp, a lit film screen. Name what is in front of the person. Different reflections in the two eyes are one of the best-known signs of a generated face.
@@ -41,7 +41,7 @@ Plan it as a table, one row per close-up, and never the same row twice in a scen
 - **Talking**: the listener looks more than the speaker. The speaker looks away to think and comes back at the end of the sentence. Looks between two people last a couple of seconds, not a whole scene.
 - Resting eyes make corrections far too small to see as movement (about a tenth of a degree). Ask for "still, alive", not for trembling.
 
-In a video prompt give one eye action with a cause: "he glances up at the hill, comes straight back, and blinks once". Then watch the clip frame by frame: do both eyes land together, do the lids follow, does the reflection stay in place?
+In a video prompt give one eye action with a cause: "he glances up at the hill, comes straight back, and blinks once". Then run `scripts/eye_meter.py` on the clip and watch it frame by frame: do both eyes land together, do the lids follow, does the reflection stay in place?
 
 ## Eyes on set and in the cut
 - Light the eyes on purpose, with something that belongs in the place.

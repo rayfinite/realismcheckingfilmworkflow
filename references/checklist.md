@@ -2,7 +2,7 @@
 
 Made by `scripts/checklist.py md` from `assets/checklist.txt`. Change that file, not this one.
 
-39 departments. Level 1, the bare minimum: 454 lines. With level 2, more real: 533. With level 3, as real as possible: 541.
+39 departments. Level 1, the bare minimum: 455 lines. With level 2, more real: 535. With level 3, as real as possible: 543.
 
 ## How to use it
 
@@ -489,28 +489,30 @@ On a real set: Actor, director of photography and make-up artist together.
 - **EYE08** The two eyes aren't copies: one lid, brow or fold is a little different `CB`
 - **EYE09** Lashes are short and uneven, unless somebody painted them `CB`
 - **EYE10** Each close-up has one sentence that says what the eyes tell us, and a person who hasn't read the script guesses it from the eyes alone `BF`
-- **EYE11** How far the lids are open fits the thought: wide for fear, wonder and interest, narrow for suspicion, contempt and close looking `BF`
-- **EYE12** The gaze has a target the audience can name, or is clearly turned inward `BF`
-- **EYE13** Real happiness lifts the lower lids and cheeks; a polite smile leaves the eyes alone `BF`
-- **EYE14** The same eye look isn't used twice in one scene `BF`
-- **EYE15** Eyes jump from point to point and rest; they never glide, unless they follow something that moves `F`
-- **EYE16** The eyes go first and the head follows, and small looks move the eyes only `F`
-- **EYE17** Upper lids travel with the eyes when they look up and down `F`
-- **EYE18** People blink like people: often while talking, seldom while reading, aiming or threatening, and about a fifth of a second long `F`
-- **EYE19** Blinks come with a change of thought, a turn of the head or the end of a sentence, not on a beat `F`
-- **EYE20** Someone who listens watches more than someone who talks; the speaker looks away to think and back at the end `F`
-- **EYE21** A long slow blink is used only on purpose: enough, I understand, I give up `F` *level 2*
-- **EYE22** Eyes at rest are never frozen: tiny corrections, not a shake `F` *level 2*
-- **EYE23** No cut lands in the middle of a blink; most cuts come just before one `E`
-- **EYE24** Close-ups of eyes are held until the thought has changed `E` *level 2*
-- **EYE25** The ear has a thin rolled rim, a second raised fold that splits in two at the top, a small flap before the hole, a deep bowl and a soft lobe `CB`
-- **EYE26** Seen from the front, ears are narrow; they don't stand out like handles, unless the person is known for it `CB`
-- **EYE27** The two ears are alike but not equal, and the same in every picture of this person `CB`
-- **EYE28** Ears are redder and thinner than the cheek, glow a little against strong light, and are weathered on the top edge if the person works outside `CB`
-- **EYE29** An older person's lobes are longer and creased `CB`
-- **EYE30** Ears join in, but hardly: they lift and go back a millimetre or two with a big smile, a clenched jaw or a look hard to one side `BF` *level 2*
-- **EYE31** Shame, cold, drink and effort show in the colour of the ears before the face `BF` *level 2*
-- **EYE32** Ears never wave, stretch or change shape when the head turns or the person talks `F`
+- **EYE11** A second opinion (`emotion_read.py`, or a person who hasn't read the script) named the same feeling as the plan `B` *level 2*
+- **EYE12** How far the lids are open fits the thought: wide for fear, wonder and interest, narrow for suspicion, contempt and close looking `BF`
+- **EYE13** The gaze has a target the audience can name, or is clearly turned inward `BF`
+- **EYE14** Real happiness lifts the lower lids and cheeks; a polite smile leaves the eyes alone `BF`
+- **EYE15** The same eye look isn't used twice in one scene `BF`
+- **EYE16** Eyes jump from point to point and rest; they never glide, unless they follow something that moves `F`
+- **EYE17** The eyes go first and the head follows, and small looks move the eyes only `F`
+- **EYE18** Upper lids travel with the eyes when they look up and down `F`
+- **EYE19** People blink like people: often while talking, seldom while reading, aiming or threatening, and about a fifth of a second long `F`
+- **EYE20** Blinks come with a change of thought, a turn of the head or the end of a sentence, not on a beat `F`
+- **EYE21** Someone who listens watches more than someone who talks; the speaker looks away to think and back at the end `F`
+- **EYE22** A long slow blink is used only on purpose: enough, I understand, I give up `F` *level 2*
+- **EYE23** Every clip with a readable face went through `eye_meter.py`, and anything odd was looked at frame by frame `F`
+- **EYE24** Eyes at rest are never frozen: tiny corrections, not a shake `F` *level 2*
+- **EYE25** No cut lands in the middle of a blink; most cuts come just before one `E`
+- **EYE26** Close-ups of eyes are held until the thought has changed `E` *level 2*
+- **EYE27** The ear has a thin rolled rim, a second raised fold that splits in two at the top, a small flap before the hole, a deep bowl and a soft lobe `CB`
+- **EYE28** Seen from the front, ears are narrow; they don't stand out like handles, unless the person is known for it `CB`
+- **EYE29** The two ears are alike but not equal, and the same in every picture of this person `CB`
+- **EYE30** Ears are redder and thinner than the cheek, glow a little against strong light, and are weathered on the top edge if the person works outside `CB`
+- **EYE31** An older person's lobes are longer and creased `CB`
+- **EYE32** Ears join in, but hardly: they lift and go back a millimetre or two with a big smile, a clenched jaw or a look hard to one side `BF` *level 2*
+- **EYE33** Shame, cold, drink and effort show in the colour of the ears before the face `BF` *level 2*
+- **EYE34** Ears never wave, stretch or change shape when the head turns or the person talks `F`
 
 ## Life on the face (LIF)
 
