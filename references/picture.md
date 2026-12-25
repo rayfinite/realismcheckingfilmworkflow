@@ -24,6 +24,24 @@ Set, clothes, props, sound and the people behind. For each thing ask: does it te
 - Sound works the same way. Choose the one sound that would be missed.
 - Remove whatever the model adds by itself: plastic bottles, extra hats, extra crew.
 
+## Too perfect is the first thing people see
+Go over each picture for these before anything else. A yes to any of them means an edit.
+- **Skin like wax**: no pores, one even colour, no shine or sweat.
+- **Clothes from a costume shop**: evenly aged, no creases at elbow and knee, decorative patches, every button present.
+- **Clean ground line**: boots, hems and wheels without dust.
+- **Postcard places**: straight roofs, fresh paint, everything the same age. The most beautiful picture of the batch is often the least believable.
+- **Comfortable actors**: nobody hot, cold, tired or squinting. `world.md`.
+- **Everything centred and tidy**: let something be cut off by the edge, let someone be looking the wrong way.
+The film itself stays clean. The dirt is in the world, not on the lens.
+
+## Crowds: no two the same
+Models fill a crowd with copies. Cars, chairs, houses, hats, windows, extras, trees.
+- Look up the real mix first. In 1969 the average American car was about [five and a half years old](https://www.curbsideclassic.com/analysis/cc-automotive-yearbook-1969-what-cars-and-trucks-did-americans-buy-that-year), so a full car park has mostly recent cars, a few old ones and some trucks, not two hundred of the same finned sedan.
+- Name six to ten *different* things in the prompt, with colour, age and condition: "a mud-splashed pickup with a mattress in the back, a white station wagon with a dented door, a small round import, a ten-year-old sedan with one odd-coloured wing".
+- Put the most different ones nearest the camera, and parked slightly crooked.
+- Zoom in and count repeats. Two identical neighbours in the front rows is a fail.
+- Same for people: different ages, one asleep, one looking away.
+
 ## Expressions
 Write the body, not the feeling. Not "sad": "he starts to answer, stops, and presses his lips together".
 Give each shot a change: the face at the end is not the face at the start. Keep a list of expressions already used, and don't repeat one.

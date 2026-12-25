@@ -18,6 +18,14 @@
 
 **Picture model:**  **Chosen on:**  **Price per picture:**
 
+## Real references
+At least two per place, also for invented and very short ones.
+| Place, costume or thing | Photograph and where it is from | Year | What we take from it |
+|---|---|---|---|
+
+## Director's notes
+Copy the tables for this step from `references/directors-notes.md` and mark every line.
+
 ## Facts used
 | Fact | Source | How we use it |
 |---|---|---|

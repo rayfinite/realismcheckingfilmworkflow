@@ -14,6 +14,14 @@ Every line, picture and clip is checked against this before the user sees it.
 | Person | Scene or story day | Wearing | Marks, damage, hair |
 |---|---|---|---|
 
+## World: place, weather, atmosphere, feeling
+| Scene | Place: what is broken or mended | Weather and hour | In the air, on the ground, in the ears | What it does to each person | What we should feel |
+|---|---|---|---|---|---|
+
+## Set up and pay off
+| Object, line or habit | Why is it there at all | First seen | Used again | What it means the last time |
+|---|---|---|---|---|
+
 ## Props
 | Prop | Owner | Scene: where it is and its state |
 |---|---|---|

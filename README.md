@@ -14,6 +14,8 @@ It was written after making real AI trailers and hearing "it still feels like AI
 - video credits spent before the story was right
 - heroes nobody roots for, and leads who look like a famous actor
 - costumes and props from the wrong year
+- weather nobody feels, skin like wax, streets like postcards
+- objects the camera shows and the story forgets
 
 ## Install
 
@@ -27,7 +29,7 @@ Then ask for something like "I want to make a three-minute fake 1960s spy traile
 | Folder | What it holds |
 |---|---|
 | `SKILL.md` | The ten steps, how approvals work, and the rules on credits, real people and blocked prompts |
-| `references/` | Details for each step, writing, casting and lookalikes, outside reviews, picture, Google Flow, and what real films taught us |
+| `references/` | Details for each step, writing, the world layer (place, weather, atmosphere, feeling), casting and lookalikes, outside reviews, picture, Google Flow, a 53-point checklist of director's notes, and what real films taught us |
 | `assets/` | Project file and continuity sheet to fill in |
 | `scripts/` | Script checker and PDF maker, face crops for a lookalike search, face check, clean vintage lens look |
 | `borrowed/` | Guides from three other projects, unchanged, with their licences |

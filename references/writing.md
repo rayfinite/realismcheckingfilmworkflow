@@ -39,8 +39,34 @@ Ask for each place, prop and event:
 - What did they do before this scene started?
 - Who would object, and where are they?
 - What would a sensible person do instead? Why can't they?
+- What is the weather doing to them, and to the plan? (`world.md`)
 
 Cheap reasons that work on screen: it was left over, it was closed for the season, somebody's cousin, it had to be returned by six.
+
+## Set up and pay off
+An object the camera notices is a promise. If a gun hangs on the wall, it goes off; if a woman carries a birdcage through scene one, the birdcage had better matter.
+
+Fill in this table at the treatment and again after every draft (`assets/continuity-sheet.md`):
+
+| Object, line or habit | First seen | Used again | Changes meaning? |
+|---|---|---|---|
+| A spare key under a pot | Scene 1, he lets himself in | Last scene, he puts it back and rings the bell | Taking becomes asking |
+
+- **One use is decoration.** Give it a second use or cut it. The best objects are used three times and mean something different the third time.
+- **Works backwards too.** Whatever saves or ruins somebody at the end must have been seen early, doing something ordinary.
+- **Join them up.** Before inventing a new prop, ask whether one already in the film can do the job: the string from the parcel can also be the washing line and the dog's lead. Fewer objects, each working harder.
+- **Give it a reason to be there** that has nothing to do with its payoff. A viewer who asks "why does he carry that?" has left the film.
+- **Local customs need a glance of explanation.** If something was true to life but looks odd today, show why in one second, or choose something that needs no explaining.
+- Not everything pays off. A cup may be a cup, as long as the camera doesn't stop on it.
+- An outside reviewer will list props that "never matter". Check each one: some they missed, some they're right about.
+
+## Imperfection
+Machines write people who succeed at what they start. Let things go slightly wrong, for ordinary reasons, and let nobody comment on it:
+- Work: the shelf he puts up is level with the floor, and the floor isn't level.
+- Speech: a word he can't find, an answer to the question before.
+- Bodies: a sleeve in the soup, a shoe that squeaks at the wrong moment.
+- Plans: the borrowed ladder is one rung short and is used anyway.
+A slip is good when it comes from the place, the weather or the person's nature. Random clumsiness is just another gag.
 
 ## Real history
 Before inventing a period film, look up: what kinds of films were being made that year, what had just gone out of fashion, how they were paid for and sold, how sound was recorded, what names people used. Keep a small table with three columns: fact, source, how we use it. Check that food, products, cars, songs and slang existed. Say it when something is a guess. `borrowed/vision-art-creator/historical-evidence-table.md` is a fuller version.

@@ -2,6 +2,21 @@
 
 Newest first. Each line: what went wrong, what we do now, where it lives. When a film teaches something new, add a line here, change the step it belongs to, and offer the user the updated skill. If a lesson is already in the skill and was simply skipped, say so here too: that is a sign the step needs to be harder to skip.
 
+## Late December 2026: the first full read-through
+
+| What happened | Now | Where |
+|---|---|---|
+| The weather did nothing: heat without sweat, night without cold | A layer of its own, decided per scene before writing, and used in the plot | `world.md`, steps 3, 4, 8 |
+| Several clear objects were never used again, and one real local custom only confused people | Set-up and pay-off table | `writing.md`, step 3 |
+| Skin like wax, costumes like a costume shop, a village like a postcard, no dust | "Too perfect" list, checked first | `picture.md`, `world.md` |
+| Hundreds of nearly identical cars | Look up the real mix, name different ones, count repeats | `picture.md` |
+| A short scene was drawn without looking at a real place first. **The skill already said to** | Two references per place, with a table to fill in | step 6, project template |
+| A boy's "sticking-out ears" came back pointed | Plain words, then anatomy at full size | `casting.md` |
+| One man looked 25 at night and 70 in the sun, and a woman in disguise became somebody else | Row test for the whole cast after every batch | `casting.md` |
+| A real country and year brought more trouble than they were worth | Invented place with real parents | `world.md` |
+| The user kept correcting pictures from lived experience, one at a time | Ask for that experience before drawing | `world.md`, step 6 |
+| Notes were kept but not looked at again | One numbered list, marked line by line | `directors-notes.md` |
+
 ## December 2026: a comedy with films inside it
 
 | What happened | Now | Where |

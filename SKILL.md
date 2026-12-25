@@ -1,6 +1,6 @@
 ---
 name: ai-film-workflow
-description: "Makes an AI film step by step with an approval at every gate: logline, story, treatment, screenplay, cast and looks, locations, props, storyboard, filming, edit. Use whenever the user wants to make, plan, write, storyboard, cast, film, fix or recut a short film, trailer, fake or period film, or a film with films inside it, with Google Flow, Veo, Kling or fal.ai. Use it even if they only name one step, such as loglines, casting pictures, a storyboard or a shot retake, and when they say faces drift, a character looks like a real actor, props or costumes look wrong for the year, nobody is worth rooting for, jokes sound like AI or the cut feels slow."
+description: "Makes an AI film step by step with an approval at every gate: logline, story, treatment, screenplay, cast and looks, locations, props, storyboard, filming, edit. Use whenever the user wants to make, plan, write, storyboard, cast, film, fix or recut a short film, trailer, fake or period film, or a film with films inside it, with Google Flow, Veo, Kling or fal.ai. Use it even if they only name one step, such as loglines, casting pictures, a storyboard or a shot retake, and when they say faces drift, a character looks like a real actor, props or costumes look wrong for the year, skin or places look too perfect, weather has no effect, nobody is worth rooting for, jokes sound like AI or the cut feels slow."
 ---
 
 # AI film workflow
@@ -30,7 +30,7 @@ Start at the step the user is on. Someone with a finished script starts at 5; so
 
 1. **Look back.** Read the project file (below) and everything already approved.
 2. **Make it.** One version you would stand behind. Offer options only at loglines, casting and titles, where choosing is the work.
-3. **Check it yourself** against the step's list and the continuity sheet, and fix what you find. Tick the list off in the project file: the worst mistakes so far came from steps that were written here and skipped.
+3. **Check it yourself** against the step's list and the continuity sheet, and fix what you find. Go through `references/directors-notes.md` too. Tick both off in the project file: the worst mistakes so far came from steps that were written here and skipped.
 4. **Get an outside review** for steps 1 to 4, and for the storyboard if it is long. See `references/reviews.md`.
 5. **Show the user** the thing itself, then in a few lines: your view, what the reviewer said, what you changed and what it costs next. Ask one clear question.
 6. **Wait for a yes.** "Looks good" on a storyboard is not a yes to spending: filming needs its own yes, with a number of credits in it.
@@ -55,6 +55,9 @@ These come from real rounds of "it still feels like AI". `references/writing.md`
 - **Comedy from people who mean it.** Nobody in the scene knows it is funny. A setup followed by a three-word punchline, again and again, is the clearest sign of a machine.
 - **The picture carries it.** If a line explains what we can see, cut the line.
 - **An ending about the people**, not about success.
+- **Every noticeable object pays off.** Set-up and pay-off table; one use is decoration.
+- **Weather that people feel.** Place, weather, atmosphere and feeling are decided for each scene, and they change what people do (`references/world.md`).
+- **Imperfection.** Things half work, for ordinary reasons, and nobody remarks on it.
 - **Someone to root for**, for a reason you can say in one sentence.
 
 ## What makes the picture hold up
@@ -62,7 +65,9 @@ These come from real rounds of "it still feels like AI". `references/writing.md`
 `references/picture.md` has the detail.
 
 - **Everything in the frame tells the story**: set, clothes, props, sound, the people behind. If it doesn't, it goes.
+- **The user's own memory is the first reference.** Ask small physical questions about places and people like these before drawing (`references/world.md`).
 - **Real references before prompts, and a period check after**: zoom in and question every object and garment (`references/casting.md`). The picture model is chosen by a side-by-side test.
+- **Not too perfect.** Pores, sweat, dust, mended clothes, crooked roofs, and no two cars alike. The film stays clean; the world doesn't.
 - **Faces and hands first.** Every face readable, every expression in motion and different from the last, every hand doing something specific.
 - **Same person, same place, same things.** Use the approved portrait on every shot with that person. Then measure: `scripts/face_check.py`.
 - **One action and one camera move per shot**, at real speed. "Slow", "calm" and "gentle" give slow motion.
@@ -98,6 +103,8 @@ They need Python with `opencv-python-headless`, `numpy` and `reportlab`, plus `f
 | When | Read |
 |---|---|
 | Doing any step | `references/steps.md`, that step only |
+| Before showing the user *anything* | `references/directors-notes.md`: mark every line for that step |
+| Treatment, script, places, costumes, any picture outdoors | `references/world.md` |
 | Writing or fixing story, dialogue, jokes | `references/writing.md` |
 | Getting a second opinion | `references/reviews.md` |
 | Period research and period check, picture model, casting, lookalikes, editing pictures | `references/casting.md` |
