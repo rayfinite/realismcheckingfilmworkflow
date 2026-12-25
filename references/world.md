@@ -23,7 +23,7 @@ Actors drawn by a model are always comfortable. Real ones never are.
 
 | Weather | On the skin and hair | On clothes | What people do |
 |---|---|---|---|
-| Dry heat | Beads on the lip and hairline, shine on nose and cheekbones, red ears and neck, cracked lips, a white line where the hat was | Dark patches under arms, down the back, under a hat band; salt rings on dark cloth | Squint, move from shade to shade, drink, stop finishing sentences, won't touch metal |
+| Dry heat | Beads on the lip and hairline, shine on nose and cheekbones, red ears and neck, cracked lips | Dark patches under arms, down the back, under a hat band; salt rings on dark cloth | Squint, move from shade to shade, drink, stop finishing sentences, won't touch metal |
 | Damp heat | Hair stuck down, skin wet all over | Shirt stuck to the back | Fan, pull cloth off the skin, wipe glass |
 | Cold | Red nose and knuckles, pale or blue lips, visible breath, watery eyes | Everything done up, hands inside sleeves, somebody in the wrong clothes | Shiver, stamp, stand too close, talk through teeth |
 | Wind | Hair across the face, eyes narrowed | Cloth pressed to one side of the body, *the same side on everyone* | Hold hats, turn their backs, shout |

@@ -55,6 +55,7 @@ Use your own real photographs, because lenses, film and age change the numbers. 
 - "Pink rims" and "red" turn into blood. Write "dull, not red".
 - "A pale rectangle in both eyes" gave a hard white tick. Write "soft-edged patch".
 - A very wide-eyed prompt gives madness. "Only a little more open than usual, the upper lids still touch the irises."
+- **The pale band where a hat sat** is true to life, but it comes out as a hard stripe that looks like a mistake. Leave it out unless the user wants it, and write "the forehead has the same even colour as the face, no tan line". Saying nothing isn't enough once the mark is on a reference.
 - "One small bump on the ear" gave a wart. Leave rare details out.
 - A night picture on film stock looks like a film still, and the lookalike search answers with actors. Test faces in daylight.
 

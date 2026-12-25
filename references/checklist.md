@@ -461,7 +461,7 @@ On a real set: Make-up artist, prosthetics.
 - **MUA01** Skin texture fits the distance: pores only on the nose and inner cheeks, and only very near; no tiny wrinkles all over, like leather `CB`
 - **MUA02** Skin colour is uneven: nose, ears, neck, eyelids, knuckles `CB`
 - **MUA03** There are moles, veins, spots, small scars, dry lips `CB`
-- **MUA04** The tan stops where the clothes and hat were `CB`
+- **MUA04** The tan stops where the clothes were (a line from the hat only if the user wants it) `CB`
 - **MUA05** Lines follow the way this face moves `CB`
 - **MUA06** Older skin is loose where it would be: eyelids, neck, hands `CB`
 - **MUA07** Hands and neck are the same age and life as the face `CB`
@@ -527,7 +527,7 @@ On a real set: Make-up artist with the script supervisor.
 - **LIF07** Drinks a lot: puffy under the eyes, broken veins on cheeks and nose, glassy or red eyes, flatter cheeks `CB`
 - **LIF08** Smokes a lot: lines around the lips, thin lips, hollow under the eyes, stained fingers `CB`
 - **LIF09** Worried: the brow muscles hold on even at rest, jaw tight, badly shaved, bitten lips or nails; the eyes stop on nothing `CB`
-- **LIF10** Sun for years: brown spots darker than the skin on temples, cheekbones and backs of hands, deep folds in the neck, pale where the hat and collar sit `CB`
+- **LIF10** Sun for years: brown spots darker than the skin on temples, cheekbones and backs of hands, deep folds in the neck, a pale line from hat or collar only if the user wants it `CB`
 - **LIF11** Age spots, veins and moles are few, uneven, on the parts that saw the sun, and stay in the same place in every picture `CB`
 - **LIF12** Age shows in the whole head: ears, lobes, neck, hands, lids and hairline are as old as the wrinkles `CB`
 - **LIF13** A person who is well looks well: clear eyes, lifted lids, colour in the lips; not everybody poor is ruined `CB`

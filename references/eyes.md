@@ -79,7 +79,7 @@ Choose **one or two visible signs per picture**. The rest is for you. And let so
 | **Hungry for weeks** | Set deeper, dark hollow, loose skin around them | Hollow temples and cheeks, bones show, dull thin hair, cracks at the corners of the mouth | Dirt instead of hunger |
 | **Drinking heavily** | Puffy below, glassy | Broken veins on the cheeks, flatter middle of the face, more forehead lines | The comic red nose alone |
 | **Smoking for years** | Folds at the corners, puffy or hollow below | Lines around the lips, thinner lips, lines beside the mouth | |
-| **Sun and wind for years** | Deep folds from narrowing them | Uneven colour, brown spots *darker* than the skin, coarse folds, leathery neck, pale where the hat sat | Evenly spread freckles |
+| **Sun and wind for years** | Deep folds from narrowing them | Uneven colour, brown spots *darker* than the skin, coarse folds, leathery neck, pale where the hat sat only if the user wants it | Evenly spread freckles |
 | **Worry** * | Stop on nothing, brows never quite let go | Tight jaw, bitten lip, badly shaved | Frowning all the time |
 | **Age** | Lids hang, opening gets narrower, lower lid sags | Longer lobes, thinner lips, loose neck | Only wrinkles added to a young skull |
 | **Well** * | Clear, lids lifted | Colour in the lips | Everybody poor looking ill |
