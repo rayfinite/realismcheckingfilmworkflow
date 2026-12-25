@@ -15,6 +15,7 @@ Newest first. Each line: what went wrong, what we do now, where it lives. When a
 | One man looked 25 at night and 70 in the sun, and a woman in disguise became somebody else | Row test for the whole cast after every batch | `casting.md` |
 | A real country and year brought more trouble than they were worth | Invented place with real parents | `world.md` |
 | The user kept correcting pictures from lived experience, one at a time | Ask for that experience before drawing | `world.md`, step 6 |
+| A search for real photographs of a place returned AI fakes among them | Only references with a known source | `casting.md` |
 | Notes were kept but not looked at again | One numbered list, marked line by line | `directors-notes.md` |
 
 ## December 2026: a comedy with films inside it

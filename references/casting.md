@@ -6,6 +6,7 @@ Contents: Look before you draw · Period check · Choosing the picture model · 
 For any film set in a real time or place, look at real pictures *before* the first prompt. Otherwise every costume is a costume shop.
 
 1. **Photographs of the time**: archives, museums, local newspapers, family blogs, the work of photographers who were there. They show how clothes closed, how they were held up, what was worn out and what people did with their hands.
+   **Beware of fake old photographs.** An ordinary image search now returns many AI pictures labelled "1965". Signs: no photographer, archive or date behind it, a social-media page as the source, rows of the same car, everyone neat and evenly lit. Use a picture as a reference only when it comes from an archive, museum, library, newspaper or known photographer, or from somebody's own album. A fake reference brings back exactly the look you are trying to lose.
 2. **Stills from films of that kind** (IMDb, still libraries): colour, light, how close the camera is. Take the light. Never take a face, a costume or a composition.
 3. **People's own accounts**: what they were paid, what they ate, what went wrong. The best jokes and props are in here, because nobody would invent them.
 
