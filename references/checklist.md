@@ -2,7 +2,7 @@
 
 Made by `scripts/checklist.py md` from `assets/checklist.txt`. Change that file, not this one.
 
-37 departments. Level 1, the bare minimum: 412 lines. With level 2, more real: 483. With level 3, as real as possible: 490.
+39 departments. Level 1, the bare minimum: 454 lines. With level 2, more real: 533. With level 3, as real as possible: 541.
 
 ## How to use it
 
@@ -458,7 +458,7 @@ On a real set: Hair designer, barber.
 
 On a real set: Make-up artist, prosthetics.
 
-- **MUA01** Skin has pores, seen in every close-up `CB`
+- **MUA01** Skin texture fits the distance: pores only on the nose and inner cheeks, and only very near; no tiny wrinkles all over, like leather `CB`
 - **MUA02** Skin colour is uneven: nose, ears, neck, eyelids, knuckles `CB`
 - **MUA03** There are moles, veins, spots, small scars, dry lips `CB`
 - **MUA04** The tan stops where the clothes and hat were `CB`
@@ -466,7 +466,7 @@ On a real set: Make-up artist, prosthetics.
 - **MUA06** Older skin is loose where it would be: eyelids, neck, hands `CB`
 - **MUA07** Hands and neck are the same age and life as the face `CB`
 - **MUA08** Teeth are the teeth of that time and income `CB`
-- **MUA09** Eyes have small veins, wet edges and one clear light in them `CB`
+- **MUA09** Fine skin detail was measured beside real photographs and lies in their range (`realism_check.py`) `CB`
 - **MUA10** Fingernails are used, broken or dirty where the work is `CB`
 - **MUA11** Nobody wears make-up the person wouldn't wear `CB`
 - **MUA12** Shine is sweat or grease in the right places, not plastic all over `CB`
@@ -475,13 +475,74 @@ On a real set: Make-up artist, prosthetics.
 - **MUA15** Skin changes during the story: burn, dirt, dryness `CB` *level 2*
 - **MUA16** Skin still holds when the face is enlarged to fill the screen `CB` *level 3*
 
+## Eyes and ears (EYE)
+
+On a real set: Actor, director of photography and make-up artist together.
+
+- **EYE01** A close-up of this person's eyes and one of the ear were made and approved, and every later picture uses them as a reference `CB`
+- **EYE02** Both eyes reflect the same thing, in the same place and shape, and it is something that is really there: sky, window, lamp, fire `CBF`
+- **EYE03** Reflections have soft edges and stay on the wet dark part of the eye, not a hard white square or a dot in the middle `CB`
+- **EYE04** Eyes in deep shade or under a hat may have no light in them, but somebody can still tell where they look `CB`
+- **EYE05** The upper lid covers the top of the iris and throws a shadow on the eyeball `CB`
+- **EYE06** The whites are cream or grey, not brighter than the lit skin, with a few red threads near the corners `CB`
+- **EYE07** There is a thin wet line on the lower lid and a pink, moist inner corner `CB`
+- **EYE08** The two eyes aren't copies: one lid, brow or fold is a little different `CB`
+- **EYE09** Lashes are short and uneven, unless somebody painted them `CB`
+- **EYE10** Each close-up has one sentence that says what the eyes tell us, and a person who hasn't read the script guesses it from the eyes alone `BF`
+- **EYE11** How far the lids are open fits the thought: wide for fear, wonder and interest, narrow for suspicion, contempt and close looking `BF`
+- **EYE12** The gaze has a target the audience can name, or is clearly turned inward `BF`
+- **EYE13** Real happiness lifts the lower lids and cheeks; a polite smile leaves the eyes alone `BF`
+- **EYE14** The same eye look isn't used twice in one scene `BF`
+- **EYE15** Eyes jump from point to point and rest; they never glide, unless they follow something that moves `F`
+- **EYE16** The eyes go first and the head follows, and small looks move the eyes only `F`
+- **EYE17** Upper lids travel with the eyes when they look up and down `F`
+- **EYE18** People blink like people: often while talking, seldom while reading, aiming or threatening, and about a fifth of a second long `F`
+- **EYE19** Blinks come with a change of thought, a turn of the head or the end of a sentence, not on a beat `F`
+- **EYE20** Someone who listens watches more than someone who talks; the speaker looks away to think and back at the end `F`
+- **EYE21** A long slow blink is used only on purpose: enough, I understand, I give up `F` *level 2*
+- **EYE22** Eyes at rest are never frozen: tiny corrections, not a shake `F` *level 2*
+- **EYE23** No cut lands in the middle of a blink; most cuts come just before one `E`
+- **EYE24** Close-ups of eyes are held until the thought has changed `E` *level 2*
+- **EYE25** The ear has a thin rolled rim, a second raised fold that splits in two at the top, a small flap before the hole, a deep bowl and a soft lobe `CB`
+- **EYE26** Seen from the front, ears are narrow; they don't stand out like handles, unless the person is known for it `CB`
+- **EYE27** The two ears are alike but not equal, and the same in every picture of this person `CB`
+- **EYE28** Ears are redder and thinner than the cheek, glow a little against strong light, and are weathered on the top edge if the person works outside `CB`
+- **EYE29** An older person's lobes are longer and creased `CB`
+- **EYE30** Ears join in, but hardly: they lift and go back a millimetre or two with a big smile, a clenched jaw or a look hard to one side `BF` *level 2*
+- **EYE31** Shame, cold, drink and effort show in the colour of the ears before the face `BF` *level 2*
+- **EYE32** Ears never wave, stretch or change shape when the head turns or the person talks `F`
+
+## Life on the face (LIF)
+
+On a real set: Make-up artist with the script supervisor.
+
+- **LIF01** Every main person has a life card: sleep, food, drink, tobacco, sun, work, worry, illness and real age `S`
+- **LIF02** For each story day the continuity sheet says how the person slept and ate and what they are worried about, and the face agrees `SCB`
+- **LIF03** Signs come in families, from one cause, not as decoration: you can say which night, which job or which bottle did it `CB`
+- **LIF04** Tired: heavier and swollen upper lids, dull and slightly red eyes, darker half-moons, paler skin, corners of the mouth pulled down `CB`
+- **LIF05** Dark circles are of one kind: blue from no sleep, brown from birth or sun, or a shadow in a hollow that changes with the light `CB`
+- **LIF06** Hungry for weeks: hollow temples, sunken cheeks, deep eyes with loose skin, sharp jaw and collarbones, dull hair, clothes too big `CB`
+- **LIF07** Drinks a lot: puffy under the eyes, broken veins on cheeks and nose, glassy or red eyes, flatter cheeks `CB`
+- **LIF08** Smokes a lot: lines around the lips, thin lips, hollow under the eyes, stained fingers `CB`
+- **LIF09** Worried: the brow muscles hold on even at rest, jaw tight, badly shaved, bitten lips or nails; the eyes stop on nothing `CB`
+- **LIF10** Sun for years: brown spots darker than the skin on temples, cheekbones and backs of hands, deep folds in the neck, pale where the hat and collar sit `CB`
+- **LIF11** Age spots, veins and moles are few, uneven, on the parts that saw the sun, and stay in the same place in every picture `CB`
+- **LIF12** Age shows in the whole head: ears, lobes, neck, hands, lids and hairline are as old as the wrinkles `CB`
+- **LIF13** A person who is well looks well: clear eyes, lifted lids, colour in the lips; not everybody poor is ruined `CB`
+- **LIF14** Ill or hungry people aren't made pretty, and aren't made monsters either `CB`
+- **LIF15** The state changes in steps: worse after the bad night, better after food and sleep, never back and forth between two shots `CBF`
+- **LIF16** One side has seen more weather or work than the other `CB` *level 2*
+- **LIF17** The body tells the same story: posture, hands, how the clothes hang, how fast they sit down `CB` *level 2*
+- **LIF18** Other people in the scene react to how this person looks `SB` *level 2*
+- **LIF19** Someone who hasn't read the script can say from one picture how this person slept, ate and lives `CB` *level 3*
+
 ## Anatomy (BOD)
 
 On a real set: Nobody on a real set needs this. AI does.
 
 - **BOD01** Each hand has five fingers of the right length, bending the right way `CBF`
-- **BOD02** Ears are round at the top, level with eyes and nose, and match each other `CBF`
-- **BOD03** Pupils are round, equal, and look the same way `CBF`
+- **BOD02** The top of the ear is level with the brow and the lobe with the bottom of the nose; it is about half as wide as it is long and leans back a little `CBF`
+- **BOD03** Pupils and irises are round, the same size in both eyes, and turn to the same point `CBF`
 - **BOD04** Teeth are separate, in rows, and the right number `CBF`
 - **BOD05** Arms and legs belong to somebody and are the right length `CBF`
 - **BOD06** Necks, shoulders and heads are in proportion `CBF`

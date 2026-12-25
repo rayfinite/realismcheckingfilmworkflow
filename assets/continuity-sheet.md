@@ -10,6 +10,11 @@ Every line, picture and clip is checked against this before the user sees it.
 | Who | Age in each period | Always looks like this | Never |
 |---|---|---|---|
 
+## State: how each person is that day
+Life card and signs: `references/eyes.md`. One line per person and story day.
+| Person | Story day | Slept | Ate, drank | Worry or good news | What we see: eyes, face, body | Who notices |
+|---|---|---|---|---|---|---|
+
 ## Clothes
 | Person | Scene or story day | Wearing | Marks, damage, hair |
 |---|---|---|---|

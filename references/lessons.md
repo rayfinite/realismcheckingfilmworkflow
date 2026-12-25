@@ -2,6 +2,17 @@
 
 Newest first. Each line: what went wrong, what we do now, where it lives. When a film teaches something new, add a line here, change the step it belongs to, and offer the user the updated skill. If a lesson is already in the skill and was simply skipped, say so here too: that is a sign the step needs to be harder to skip.
 
+## End of December 2026: a face that passed every check and still looked generated
+
+| What happened | Now | Where |
+|---|---|---|
+| The new lead passed the six-view check, and the user said something was still artificial | Faces are laid beside real photographs at one size and measured | `realism.md`, `realism_check.py`, step 5 |
+| **This skill caused it**: it told us to ask for pores and veins, and to repair pictures by editing them | Ask for what a camera sees at that distance; draw again from one soft reference, never edit an edit | `realism.md`, `casting.md` |
+| The soft reference fixed the skin and blurred the eyes and ears | One approved close-up of the eyes and one of the ear per person | `eyes.md` |
+| Looking real was not enough: eyes have to say something | One thought per close-up; four to six silent moments drawn before a lead is locked | `eyes.md`, step 5 |
+| First try at tiredness was too polite, the second looked like an infection | One or two signs, softly, and say what he is not | `eyes.md` |
+| Nobody had written down how people slept, ate and lived | Life card, and a state line per story day | `eyes.md`, continuity sheet |
+
 ## Late December 2026: recasting the lead
 
 | What happened | Now | Where |

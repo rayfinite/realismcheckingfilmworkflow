@@ -44,7 +44,10 @@ After the user approves it, the script is frozen. Later changes are listed and s
 Read `casting.md` first. In this order: real references, picture model, the lead, everyone else, lookalike check.
 
 For each person: a neutral head-and-shoulders portrait, a three-quarter view and a full-length picture in costume, on a plain background with even light. Show 2 or 3 candidates per lead and let the user choose. Don't pre-pick, even when one seems obvious.
-- Pores, uneven skin, ordinary teeth, a face with a history. Beautiful and symmetrical reads as AI.
+- Uneven skin, ordinary teeth, a face with a history. Beautiful and symmetrical reads as AI, and so does carved, over-detailed skin.
+- **Real beside new.** Lay every face next to real photographs of such people at the same size, and measure it: `realism.md`, `scripts/realism_check.py`. Show the user that sheet.
+- **Eyes and ears**: one approved close-up of each per person, then used as references everywhere. Fill in the life card (`eyes.md`).
+- **Can the eyes act?** For each lead draw four to six moments from the script without dialogue, each with another look. If someone who hasn't read the script can't guess the thought, choose other words or another face.
 - Make the cast easy to tell apart: age, build, hair, silhouette.
 - **Lookalike check before the user sees anyone.** `lookalike_crops.py`, then a reverse image search, then the result in the project file. An empty cell there means the picture can't be shown yet. Ask the user as well.
 - One outfit per person per story day, written down exactly, *with its wear*: what is faded, mended, stained and by what. The sheet is the wording you paste into prompts.

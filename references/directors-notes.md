@@ -1,4 +1,4 @@
-# Director's notes: 53 things a filmmaker had to say out loud
+# Director's notes: 58 things a filmmaker had to say out loud
 
 A working filmmaker gave these notes while rejecting and approving AI films. Each one was said because something on screen was wrong. Read them before starting a film: they show what a trained eye sees first. The user of this skill may have other tastes. Where they say something different, follow them and write it in the project file.
 
@@ -30,8 +30,8 @@ A working filmmaker gave these notes while rejecting and approving AI films. Eac
 | 13 | They all look generic and AI-made | A background, a trade and a history for each. `casting.md` | ACT09, CAS15 |
 | 14 | The lead doesn't suit being a lead | Two or three choices, the user picks | CAS01, CAS02 |
 | 15 | He looks like an actor | Lookalike check before showing, on everyone, small parts too | CAS04, CAS05 |
-| 16 | The ears don't look human | Anatomy check at full size: ears, teeth, eyes, fingers, hairline | BOD02, BOD01, BOD04 |
-| 17 | The skin is too perfect and smooth | Pores, veins, blotches, moles, uneven tan, stubble that grows in patches | MUA01, MUA02, HAI05 |
+| 16 | The ears don't look human | Anatomy check at full size: ears, teeth, eyes, fingers, hairline. Ears: `eyes.md` | BOD02, BOD01, BOD04 |
+| 17 | The skin is too perfect and smooth | Blotches, a mole, uneven tan, stubble that grows in patches. But see note 54: asking for pores everywhere goes wrong the other way | MUA01, MUA02, HAI05 |
 | 18 | Same face, same age, in every shot | Lay every shot of one person in a row. In disguise too: same bones and brows | BOD09, BOD10, BOD11 |
 | 19 | Faces must be clear, and hands matter as much | Every important face readable, every hand doing something | CAM12, ACT05 |
 | 20 | Expressions alive, never repeated | List of expressions used | ACT03, ACT04 |
@@ -84,3 +84,12 @@ A working filmmaker gave these notes while rejecting and approving AI films. Eac
 | 51 | Check everything, not only what I pointed at | When one fault is found, look for the same fault in every other picture | VFX09 |
 | 52 | Make it authentic: how would it *actually* look? | Ask for lived detail first: `world.md`, "Ask the person who has been there" | RES01 |
 | 53 | Add what we learn to the skill | `lessons.md`, at the end of each round | PRD15 |
+
+## Eyes and the state of a person
+| # | Note | Test | On the checklist |
+|---|---|---|---|
+| 54 | Almost good, but something still makes him look generated | Lay him beside real photographs and measure. `realism.md` | MUA01, MUA09 |
+| 55 | The eyes are what convey the message in humans | One thought per close-up, guessed from the eyes alone. `eyes.md` | EYE10, EYE11, EYE12 |
+| 56 | Ears move a little too, but not as much as eyes | They ride along with a smile or a hard look, and change colour | EYE30, EYE31 |
+| 57 | Tiredness shows in the eyes, like dark circles | One cause, one or two signs | LIF04, LIF05 |
+| 58 | Is he hungry, stressed, ageing, drinking, sleeping well? | A life card for every main person, a line per story day | LIF01, LIF02 |

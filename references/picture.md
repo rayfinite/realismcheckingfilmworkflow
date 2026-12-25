@@ -6,7 +6,8 @@
 - Prefer three-quarter views. Pure side views, hats that shade the eyes, big head turns and hands across the face are where people drift.
 - Run `face_check.py`: 0.50 or more is good, 0.45 to 0.50 needs your eyes, below 0.45 has drifted. Side views and shadow lower the score, so look at the sheet too.
 - Fix drift by starting the clip from a verified still, coming closer, shortening the clip or making the action smaller.
-- Women's and older faces get smoothed most. Ask for real skin and check again.
+- Women's and older faces get smoothed most. Check them against real photographs (`realism.md`).
+- **Eyes carry the scene.** One sentence per close-up, one eye action with a cause, light that reaches the eyes, no cut inside a blink (`eyes.md`).
 
 ## Everything in the frame tells the story
 Set, clothes, props, sound and the people behind. For each thing ask: does it tell us who someone is, what they want, or what just changed? If not, take it out or make it do so.
@@ -26,7 +27,7 @@ Set, clothes, props, sound and the people behind. For each thing ask: does it te
 
 ## Too perfect is the first thing people see
 Go over each picture for these before anything else. A yes to any of them means an edit.
-- **Skin like wax**: no pores, one even colour, no shine or sweat.
+- **Skin like wax**: one even colour, no shine or sweat. **Or like carved leather**: tiny wrinkles everywhere. Both are wrong (`realism.md`).
 - **Clothes from a costume shop**: evenly aged, no creases at elbow and knee, decorative patches, every button present.
 - **Clean ground line**: boots, hems and wheels without dust.
 - **Postcard places**: straight roofs, fresh paint, everything the same age. The most beautiful picture of the batch is often the least believable.

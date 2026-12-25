@@ -62,7 +62,8 @@ A supporting part can be a wonderful odd face. A lead is somebody we want to loo
 - **One thing life did**: a burn, a missing tooth, a wedding ring that no longer comes off.
 - **One thing they are doing about a problem right now**, with their hands.
 - **One exact age.** Models draw people about ten years too young. Ask for the signs of age, not only the number.
-- **Skin.** Ask for it, or you get wax: "visible pores, uneven tan, a few broken veins by the nose, one mole, stubble growing in patches". Then weather on top (`world.md`). If a picture still comes back smooth, say what to add in one edit rather than starting again.
+- **Skin.** Between wax and leather. Ask for what the camera would see at that distance: uneven tan, one mole, stubble in patches, "only the folds that belong to him". Asking for pores and wrinkles gives carved skin (`realism.md`). Then weather on top (`world.md`).
+- **A life card**: how this person sleeps, eats, drinks, works and worries, and which one or two signs of it we see (`eyes.md`).
 - **Hair greys unevenly**: temples and chin first.
 - **Exaggerated words give monsters.** "Sticking-out ears" came back pointed, like an elf's. Say "ordinary ears, a little large" and look at them.
 - Everyday colour. Words like "sunburnt" or "red-faced" come out as paint. Say "light natural tan".
@@ -99,13 +100,13 @@ Don't do this with children: ask the user's eye instead. Never do it with a phot
 ## Recheck the whole cast after every batch
 A good portrait doesn't protect the tenth picture. After each batch, before showing it:
 1. **Row test.** Crop every appearance of one person at the same size and lay them in a row. Same bones, same *age*, same hair. Models make people younger at night and older in sun.
-2. **Anatomy at full size:** ears (round at the top, level with the eyes and nose), teeth, pupils looking the same way, hairline, neck, number and length of fingers.
+2. **Anatomy at full size:** ears (`eyes.md`: place, folds, narrow from the front), teeth, both eyes looking at one point with the same reflection, hairline, neck, number and length of fingers.
 3. **Disguises.** A plain person dressed up as someone glamorous usually comes back as a different, prettier person. Keep the brows, nose, jaw and build; let the wig sit badly.
 4. **Lookalikes again**, small parts too. A child who reminds the user of an actor is redrawn; don't search a child's face.
 5. When the user finds one fault, look for the same fault on everyone else before answering.
 
 ## Keeping the look while editing
-Editing a picture again and again changes it a little each time.
+Editing a picture again and again changes it a little each time, and sharpens the skin every time until the face looks carved. **For faces, don't edit an edit**: draw again from the soft reference and the eye close-up (`realism.md`). For everything else:
 - Colours grow stronger and skin gets redder. After about three edits go back to the master, or calm the colour at the end (`eq=saturation=0.8` in ffmpeg).
 - A small change can swap the whole face. Check the face again after every edit, even one that only changed a hat.
 - Say what stays before what changes: "Keep the picture, both people and the street. Change only…"

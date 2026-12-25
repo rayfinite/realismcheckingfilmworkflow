@@ -1,6 +1,6 @@
 ---
 name: realismcheckingfilmworkflow
-description: "Makes an AI film step by step, with an approval at every gate and a realism check of 412 points by film department: logline, story, treatment, screenplay, cast and looks, locations, props, storyboard, filming, edit. Use whenever the user wants to make, plan, write, storyboard, cast, film, fix or recut a short film, trailer, fake or period film, or a film with films inside it, with Google Flow, Veo, Kling or fal.ai. Use it even if they only name one step, such as loglines, casting pictures, a storyboard or a shot retake, and when they say faces drift, a character looks like a real actor, props or costumes look wrong for the year, skin or places look too perfect, weather has no effect, nobody is worth rooting for, jokes sound like AI or the cut feels slow."
+description: "Makes an AI film step by step, with an approval at every gate and a realism check of 454 points by film department: logline, story, treatment, screenplay, cast and looks, locations, props, storyboard, filming, edit. Use whenever the user wants to make, plan, write, storyboard, cast, film, fix or recut a short film, trailer, fake or period film, or a film with films inside it, with Google Flow, Veo, Kling or fal.ai. Use it even if they only name one step, such as loglines, casting pictures, a storyboard or a shot retake, and when they say faces drift, a character looks like a real actor, props or costumes look wrong for the year, a face still looks generated, eyes look dead, skin or places look too perfect, weather has no effect, nobody is worth rooting for, jokes sound like AI or the cut feels slow."
 ---
 
 # Realism-checking film workflow
@@ -67,7 +67,9 @@ These come from real rounds of "it still feels like AI". `references/writing.md`
 - **Everything in the frame tells the story**: set, clothes, props, sound, the people behind. If it doesn't, it goes.
 - **The user's own memory is the first reference.** Ask small physical questions about places and people like these before drawing (`references/world.md`).
 - **Real references before prompts, and a period check after**: zoom in and question every object and garment (`references/casting.md`). The picture model is chosen by a side-by-side test.
-- **Not too perfect.** Pores, sweat, dust, mended clothes, crooked roofs, and no two cars alike. The film stays clean; the world doesn't.
+- **Real beside new.** Faces are laid next to real photographs at the same size and measured (`references/realism.md`). Less detail, one real light, never an edit of an edit.
+- **Eyes carry the message.** Each close-up has one thought that can be read from the eyes alone. Eyes, ears and the signs of how somebody sleeps, eats, drinks and worries are in `references/eyes.md`.
+- **Not too perfect.** Uneven skin, sweat, dust, mended clothes, crooked roofs, and no two cars alike. The film stays clean; the world doesn't.
 - **Faces and hands first.** Every face readable, every expression in motion and different from the last, every hand doing something specific.
 - **Same person, same place, same things.** Use the approved portrait on every shot with that person. Then measure: `scripts/face_check.py`.
 - **One action and one camera move per shot**, at real speed. "Slow", "calm" and "gentle" give slow motion.
@@ -93,6 +95,8 @@ python3 scripts/checklist.py read cast-check.md    # what failed, what nobody ma
 python3 scripts/script_tools.py check film.fountain    # real length, repeated joke shapes, stock phrases
 python3 scripts/script_tools.py pdf film.fountain film.pdf --title "TITLE" --by "NAME"
 python3 scripts/lookalike_crops.py cast/*.png --out crops    # faces cut for a reverse image search
+python3 scripts/realism_check.py measure --real archive/*.jpg --new cast/*.webp    # too carved, too smooth, flat light
+python3 scripts/realism_check.py eyes cast/*.webp --out eyes.jpg    # also: ears, sheet, soften
 python3 scripts/face_check.py --ref portrait.jpg clips/*.mp4 --sheet faces.jpg
 python3 scripts/vintage_look.py cut.mp4 test.jpg --at 12 --scope 0.4    # before and after
 python3 scripts/vintage_look.py cut.mp4 final.mp4 --scope 0.4
@@ -114,6 +118,8 @@ They need Python with `opencv-python-headless`, `numpy` and `reportlab`, plus `f
 | Storyboard, filming, look, edit | `references/picture.md` |
 | Starting a film, or finishing one | `references/lessons.md`: read it first, add to it at the end |
 | The user asks to automate or train the checks | `references/training.md` |
+| A face looks generated, or before locking any face | `references/realism.md` |
+| Eyes, ears, close-ups, tiredness, hunger, age, drink | `references/eyes.md` |
 | Working in Google Flow | `references/google-flow.md` |
 | Planning a tricky scene, naming what is wrong with a clip, sound plan | `borrowed/README.md`, which points to one section of a good outside guide |
 
