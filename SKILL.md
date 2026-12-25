@@ -99,6 +99,7 @@ python3 scripts/realism_check.py measure --real archive/*.jpg --new cast/*.webp 
 python3 scripts/realism_check.py eyes cast/*.webp --out eyes.jpg    # also: ears, sheet, soften
 python3 scripts/eye_meter.py clips/*.mp4    # blinks, glances, frozen eyes
 python3 scripts/emotion_read.py stills/*.webp    # second opinion on what the face says (5 GB download)
+python3 scripts/scan_faces.py --base archive --out faces.csv --sheet best.jpg photos=folder    # large real faces in an archive
 python3 scripts/face_check.py --ref portrait.jpg clips/*.mp4 --sheet faces.jpg
 python3 scripts/vintage_look.py cut.mp4 test.jpg --at 12 --scope 0.4    # before and after
 python3 scripts/vintage_look.py cut.mp4 final.mp4 --scope 0.4
@@ -119,7 +120,7 @@ They need Python with `opencv-python-headless`, `numpy` and `reportlab`, plus `f
 | Period research and period check, picture model, casting, lookalikes, editing pictures | `references/casting.md` |
 | Storyboard, filming, look, edit | `references/picture.md` |
 | Starting a film, or finishing one | `references/lessons.md`: read it first, add to it at the end |
-| The user asks to automate or train the checks | `references/training.md` |
+| The user asks to automate or train the checks, or wants their own model for faces | `references/training.md` |
 | A face looks generated, or before locking any face | `references/realism.md` |
 | Choosing or testing another model for faces, eyes or expressions | `references/models.md` |
 | Eyes, ears, close-ups, tiredness, hunger, age, drink | `references/eyes.md` |

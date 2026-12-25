@@ -15,7 +15,6 @@ Quote the price and ask the user first.
 
 | Model | What for | Licence | Notes |
 |---|---|---|---|
-| PixelSmile, on Qwen-Image-Edit-2511 | Turning one expression up or down in steps, same person | Apache 2.0, both | The best fit for "a little less smile". It edits, so start from a clean picture, never from an edit. Needs a rented GPU |
 | Z-Image-Turbo or Qwen-Image with a realism add-on (LoRA) | Another picture model for skin | Apache 2.0 for both bases and the two most used add-ons | Add-ons are tuned to add pores: measure with `realism_check.py`, or you get leather |
 | Wan 2.2, with FantasyPortrait for expressions | Moving faces, open model | Apache 2.0 | Needs a large GPU |
 | Gaze-LLE | Finds *what* in the picture somebody looks at | MIT | For scenes with several people: do they look at each other? |
@@ -25,6 +24,7 @@ Quote the price and ask the user first.
 | Model | Why |
 |---|---|
 | MiniMax H3 and its face add-ons (Realism People, Facial Realism CloseUp) | The best match on paper for close-ups in video. But the community licence **excludes the United States, the European Union, the United Kingdom and South Korea**, also for showing the results. A hosting service may have its own agreement: get that in writing first |
+| PixelSmile (turns one expression up or down in steps) | The repository says Apache 2.0, but its paper says it is meant for noncommercial academic research, and it learned from about 60,000 pictures made with Nano Banana Pro and scored by Gemini. Read the paper, not only the licence badge. Ask the authors before using it in a published film, and don't build on it |
 | LivePortrait | The code is MIT, but the face detector it ships with is for non-commercial research. Only with another detector |
 | MagicFace | Apache on the label, but built on the same research-only detector family. Check first |
 | OpenFace 2 and 3 | Noncommercial research only |
@@ -41,4 +41,6 @@ Quote the price and ask the user first.
 - **Li and others, 2018** (arXiv 1806.02877): early face fakes were caught because they didn't blink.
 
 ## Gaps
+How to train a small add-on of your own: `training.md`, second half.
+
 No open model was found that is made for eyes or ears alone, for dark circles and hunger, or for ageing one invented person over a story. A few skin classifiers exist (one lists dark circles and puffy eyes, and reports 57% accuracy). These still need the life card, painted marks on the reference picture and a person's eye.
