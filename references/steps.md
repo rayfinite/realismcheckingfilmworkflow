@@ -51,6 +51,8 @@ For each person: a neutral head-and-shoulders portrait, a three-quarter view and
 - Make the cast easy to tell apart: age, build, hair, silhouette.
 - **Lookalike check before the user sees anyone.** `lookalike_crops.py`, then a reverse image search, then the result in the project file. An empty cell there means the picture can't be shown yet. Ask the user as well.
 - One outfit per person per story day, written down exactly, *with its wear*: what is faded, mended, stained and by what. The sheet is the wording you paste into prompts.
+- **Then one locked picture of that outfit**, full length, built from dated photographs. Every later picture uses it: `costumes.md`. Prove it with `match_sheet.py` before you show the cast.
+- One line on how each person walks and one habit of the hands: `movement.md`.
 - After every batch, recheck the whole cast (`casting.md`).
 - Keep a lead across films only if the user wants the same actor. Then use the *same picture file*, not a new one "like" it.
 
@@ -91,9 +93,10 @@ Send the full board with the total credits and wait. Never film from a still tha
 ## 9. Filming
 1. Film three test shots first: the hardest face, a wide, and a hand cut-in. Show them.
 2. After the yes, film in small batches. Save each clip with its shot number.
-3. Check each clip four ways: at speed, slowly for faces and hands, without sound, and by `face_check.py`.
-4. Log it: keep, trim or retake, and the credits used.
-5. On a retake change **one** thing. After three failed tries the shot is wrong, not the prompt: split it, move the camera or cut it.
+3. Before filming, write weight, order, speed and what settles for each moving shot (`movement.md`).
+4. Check each clip five ways: at speed, slowly for faces and hands, once only for the feet, without sound, and as a strip with `motion_sheet.py`. Then `face_check.py`.
+5. Log it: keep, trim or retake, and the credits used.
+6. On a retake change **one** thing. After three failed tries the shot is wrong, not the prompt: split it, move the camera or cut it.
 
 ## 10. Edit
 Rough cut with temporary sound first, for pace. Then dialogue, effects, music, titles, look, final sound.

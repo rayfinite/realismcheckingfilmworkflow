@@ -1,4 +1,4 @@
-# Director's notes: 58 things a filmmaker had to say out loud
+# Director's notes: 61 things a filmmaker had to say out loud
 
 A working filmmaker gave these notes while rejecting and approving AI films. Each one was said because something on screen was wrong. Read them before starting a film: they show what a trained eye sees first. The user of this skill may have other tastes. Where they say something different, follow them and write it in the project file.
 
@@ -93,3 +93,6 @@ A working filmmaker gave these notes while rejecting and approving AI films. Eac
 | 56 | Ears move a little too, but not as much as eyes | They ride along with a smile or a hard look, and change colour | EYE32, EYE33 |
 | 57 | Tiredness shows in the eyes, like dark circles | One cause, one or two signs | LIF04, LIF05 |
 | 58 | Is he hungry, stressed, ageing, drinking, sleeping well? | A life card for every main person, a line per story day | LIF01, LIF02 |
+| 59 | The costumes look fake, and I don't see the skill applied to the picture | Clothes from dated photographs, one locked outfit; no picture without a filled-in sheet. `costumes.md` | COS19 to COS24, BRK17, BRK18 |
+| 60 | We have to study how people move, the same way | Weight, order, speed, what settles; strips of frames. `movement.md` | MOV01 to MOV29 |
+| 61 | All pictures must match and not distort from frame to frame | Everything drawn from locked masters, parts laid side by side. `matching.md` | CON24 to CON26, VFX12 to VFX15 |

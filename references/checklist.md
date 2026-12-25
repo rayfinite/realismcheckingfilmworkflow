@@ -2,7 +2,7 @@
 
 Made by `scripts/checklist.py md` from `assets/checklist.txt`. Change that file, not this one.
 
-39 departments. Level 1, the bare minimum: 455 lines. With level 2, more real: 535. With level 3, as real as possible: 543.
+40 departments. Level 1, the bare minimum: 493 lines. With level 2, more real: 577. With level 3, as real as possible: 587.
 
 ## How to use it
 
@@ -167,6 +167,40 @@ On a real set: Actors, movement and intimacy coaches.
 - **ACT15** Tiredness grows during the day of the story `BF` *level 2*
 - **ACT16** Two people in a scene are never at the same energy `BF` *level 2*
 
+## Movement (MOV)
+
+On a real set: Movement coach, choreographer, stunt coordinator.
+
+- **MOV01** Every movement has a reason that somebody watching could name `BF`
+- **MOV02** The picture is caught in the middle of a movement: weight on one leg, a hand not there yet `BF`
+- **MOV03** We can say which foot, chair or wall carries the weight `BF`
+- **MOV04** A big movement gets ready first: the weight shifts, a breath, a foot is placed `F`
+- **MOV05** The eyes usually go first, then the head, then the body; a fright breaks the order on purpose `F`
+- **MOV06** A reach starts gently, is fastest near the middle and slows down to land `F`
+- **MOV07** The hand opens to the size of the thing before it arrives `F`
+- **MOV08** A foot that stands stays where it is and doesn't slide `F`
+- **MOV09** In a walk one foot is always on the ground, and arm and opposite leg swing together `F`
+- **MOV10** Steps fit the ground: slope, sand, stairs, mud, bad shoes `F`
+- **MOV11** Heavy things bend the body, change the grip and are slow to stop `F`
+- **MOV12** Elbows, knees, wrists and necks bend only as far, and only the way, they can `F`
+- **MOV13** Arms, legs, necks and fingers keep their length and number `F`
+- **MOV14** Nothing goes through anything: hand and pocket, arm and coat, leg and chair `F`
+- **MOV15** Cloth, hair, hat and bag follow the body a moment later and come to rest `F`
+- **MOV16** The strong part of a gesture comes with the stressed word or just before it, never after `F`
+- **MOV17** No movement runs at one even speed or starts and stops like a machine `F`
+- **MOV18** People who stand still breathe, sway a little and shift their weight `F`
+- **MOV19** People in one picture don't move in step, unless they march or dance `F`
+- **MOV20** The walk tells age, work, shoes, tiredness and mood, and belongs to this person only `F`
+- **MOV21** Each action is finished: the cup is put down, the door shuts, the hand lets go `F`
+- **MOV22** The clip was watched once for the feet, once for each hand, and once as a strip of frames `F`
+- **MOV23** A moving camera isn't hiding a fault in the body `F`
+- **MOV24** Something goes slightly wrong and is kept: a missed button, a second try, a half turn `F` *level 2*
+- **MOV25** Work has the rhythm of somebody who has done it ten thousand times `F` *level 2*
+- **MOV26** Old people keep both feet down longer and turn in several steps `F` *level 2*
+- **MOV27** The body shows a feeling before the face does `F` *level 2*
+- **MOV28** The action was acted out or found in real film, timed, and compared with the clip `F` *level 3*
+- **MOV29** Two people passing something over adjust to each other before the hands meet `F` *level 3*
+
 ## Voice and speech (VOI)
 
 On a real set: Dialect coach, voice cast, dialogue replacement.
@@ -255,6 +289,9 @@ On a real set: Script supervisor.
 - **CON21** What someone picked up in one scene is still in the pocket in the next `B` *level 2*
 - **CON22** Every shot has a log line: scene, day, people, clothes, props, side, light, lens, file `BF`
 - **CON23** Every line and action in the script was filmed, or its loss was agreed `E`
+- **CON24** Face, collar, buttons, waist and feet were laid next to the master, and every difference has a reason `B`
+- **CON25** Houses, doors and big things stand where the plan says, seen from where this camera is `B`
+- **CON26** Skin, cloth and sky keep their colour between shots taken in the same light `BF`
 
 ## Production design and building (DES)
 
@@ -416,6 +453,12 @@ On a real set: Costume designer, costume standby.
 - **COS16** Something is borrowed, inherited or too big `P` *level 2*
 - **COS17** One person cares about clothes and one doesn't `P` *level 2*
 - **COS18** Each costume could be put on, piece by piece, by a real person `P` *level 3*
+- **COS19** The outfit was built from at least three dated photographs of people with this work and place, not from other films `P`
+- **COS20** One full-length picture of the outfit is approved, and every later picture is drawn from it `PB`
+- **COS21** Everything that closes could close: as many buttonholes as buttons, on opposite edges, at the same heights `PB`
+- **COS22** Each cloth can be told from the others by its weave and how it hangs: cotton, wool, corduroy, felt, leather `PB`
+- **COS23** The pieces aren't all the same brown: each has its own colour and age `PB`
+- **COS24** Every belt, strap, chain and seam can be followed from one end to the other `PB`
 
 ## Costume wear and dirt (BRK)
 
@@ -437,6 +480,8 @@ On a real set: Breakdown artist.
 - **BRK14** Yesterday's meal, paint or grease is still there `PB` *level 2*
 - **BRK15** Wear seen in a close-up has been worked out in more detail than wear seen in a crowd `PB`
 - **BRK16** Shoes, belts, bags and hats are as worn as the clothes `PB`
+- **BRK17** Tears, holes and loose threads are rare: most wear is cloth gone thin, pale, soft or shiny `PB`
+- **BRK18** Dirt changes the tone of a whole area and isn't painted on in streaks `PB`
 
 ## Hair (HAI)
 
@@ -647,6 +692,10 @@ On a real set: Visual effects supervisor.
 - **VFX09** A fault found once was looked for in every other picture `BF`
 - **VFX10** The first and last frame of each clip are clean `F`
 - **VFX11** Added things have the grain, blur and colour of the rest `F` *level 2*
+- **VFX12** First, middle and last frame were laid side by side: same face, hat, buttons and number of things `F`
+- **VFX13** What goes behind something, or out of the picture, comes back the same `F`
+- **VFX14** Nothing shimmers, boils or breathes on parts that should be still `F`
+- **VFX15** Fast hands, turns and crossings were watched one frame at a time `F`
 
 ## Editing (EDT)
 

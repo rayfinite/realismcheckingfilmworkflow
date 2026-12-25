@@ -10,7 +10,7 @@ For any film set in a real time or place, look at real pictures *before* the fir
 2. **Stills from films of that kind** (IMDb, still libraries): colour, light, how close the camera is. Take the light. Never take a face, a costume or a composition.
 3. **People's own accounts**: what they were paid, what they ate, what went wrong. The best jokes and props are in here, because nobody would invent them.
 
-Write each find as fact, source, how we use it (`borrowed/vision-art-creator/historical-evidence-table.md`). In prompts name the garment and the material, never "period clothes": "collarless off-white cotton shirt, button-fly wool trousers held by braces". Also name what must not appear: zips, belt loops, plastic bottles, digital watches, modern teeth.
+Write each find as fact, source, how we use it (`borrowed/vision-art-creator/historical-evidence-table.md`). In prompts name the garment and the material, never "period clothes": "off-white cotton shirt with a soft collar, buttoned down the front, wide wool trousers held by braces". Also name what must not appear: zips, belt loops, plastic bottles, digital watches, modern teeth.
 
 Watch for two times in one picture. A 1969 crew filming 1870 needs a rule for who wears which year.
 

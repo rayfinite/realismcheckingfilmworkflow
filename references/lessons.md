@@ -2,6 +2,19 @@
 
 Newest first. Each line: what went wrong, what we do now, where it lives. When a film teaches something new, add a line here, change the step it belongs to, and offer the user the updated skill. If a lesson is already in the skill and was simply skipped, say so here too: that is a sign the step needs to be harder to skip.
 
+## End of December 2026: the clothes, the matching and the movement
+
+| What happened | Now | Where |
+|---|---|---|
+| Pictures were shown after a face match and a skin measurement only. The user asked why the skill didn't show in the image | No sheet, no picture. The result goes along in one line | `SKILL.md` |
+| Waistcoat with holes and no buttons, cloth like suede, rips without a cause, everything brown, another outfit in every picture | Dated photographs, a list of pieces, one locked wardrobe photograph | `costumes.md` |
+| "Frayed collar" gave a fringe, "one point curling up" gave two matching curls | Ask for little, say where, make left and right differ | `costumes.md` |
+| A place that already had approved pictures was invented again | The place is a reference too, and the wording says where the camera stands | `matching.md` |
+| With the street as a reference, the model still moved a house across the road | A floor plan first, then a master from every side that will be filmed | `matching.md` |
+| A belt end floated in the air behind a hat | Follow every strap from end to end | COS24 |
+| We built a meter for trembling, limbs and joint speed. Real old film scored the same as generated clips, or worse | Thrown away. A strip of frames shows more: it caught a hat changing shape | `motion_sheet.py` |
+| A checklist line had been changed in the readable copy, not in its source | Change `assets/checklist.txt`, then run `checklist.py md` | `checklist.py` |
+
 ## End of December 2026: a face that passed every check and still looked generated
 
 | What happened | Now | Where |

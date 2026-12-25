@@ -122,6 +122,36 @@ BF|2|Each person has one habit nobody mentions
 BF|2|People start a movement, change their mind and do something else
 BF|2|Tiredness grows during the day of the story
 BF|2|Two people in a scene are never at the same energy
+@MOV|Movement|Movement coach, choreographer, stunt coordinator
+BF|1|Every movement has a reason that somebody watching could name
+BF|1|The picture is caught in the middle of a movement: weight on one leg, a hand not there yet
+BF|1|We can say which foot, chair or wall carries the weight
+F|1|A big movement gets ready first: the weight shifts, a breath, a foot is placed
+F|1|The eyes usually go first, then the head, then the body; a fright breaks the order on purpose
+F|1|A reach starts gently, is fastest near the middle and slows down to land
+F|1|The hand opens to the size of the thing before it arrives
+F|1|A foot that stands stays where it is and doesn't slide
+F|1|In a walk one foot is always on the ground, and arm and opposite leg swing together
+F|1|Steps fit the ground: slope, sand, stairs, mud, bad shoes
+F|1|Heavy things bend the body, change the grip and are slow to stop
+F|1|Elbows, knees, wrists and necks bend only as far, and only the way, they can
+F|1|Arms, legs, necks and fingers keep their length and number
+F|1|Nothing goes through anything: hand and pocket, arm and coat, leg and chair
+F|1|Cloth, hair, hat and bag follow the body a moment later and come to rest
+F|1|The strong part of a gesture comes with the stressed word or just before it, never after
+F|1|No movement runs at one even speed or starts and stops like a machine
+F|1|People who stand still breathe, sway a little and shift their weight
+F|1|People in one picture don't move in step, unless they march or dance
+F|1|The walk tells age, work, shoes, tiredness and mood, and belongs to this person only
+F|1|Each action is finished: the cup is put down, the door shuts, the hand lets go
+F|1|The clip was watched once for the feet, once for each hand, and once as a strip of frames
+F|1|A moving camera isn't hiding a fault in the body
+F|2|Something goes slightly wrong and is kept: a missed button, a second try, a half turn
+F|2|Work has the rhythm of somebody who has done it ten thousand times
+F|2|Old people keep both feet down longer and turn in several steps
+F|2|The body shows a feeling before the face does
+F|3|The action was acted out or found in real film, timed, and compared with the clip
+F|3|Two people passing something over adjust to each other before the hands meet
 @VOI|Voice and speech|Dialect coach, voice cast, dialogue replacement
 SE|1|Every voice can be told from the others with eyes closed
 E|1|Every word can be understood on a phone speaker
@@ -195,6 +225,9 @@ B|2|Injuries, tiredness and tan last as long as they would
 B|2|What someone picked up in one scene is still in the pocket in the next
 BF|1|Every shot has a log line: scene, day, people, clothes, props, side, light, lens, file
 E|1|Every line and action in the script was filmed, or its loss was agreed
+B|1|Face, collar, buttons, waist and feet were laid next to the master, and every difference has a reason
+B|1|Houses, doors and big things stand where the plan says, seen from where this camera is
+BF|1|Skin, cloth and sky keep their colour between shots taken in the same light
 @DES|Production design and building|Production designer, art director, construction, scenic painters
 L|1|Each place has its own small range of colours
 L|1|Walls, floors and ceilings are made of something we could name
@@ -320,6 +353,12 @@ PB|1|Nothing modern: zips, elastic, logos, bright white cotton, synthetic shine
 P|2|Something is borrowed, inherited or too big
 P|2|One person cares about clothes and one doesn't
 P|3|Each costume could be put on, piece by piece, by a real person
+P|1|The outfit was built from at least three dated photographs of people with this work and place, not from other films
+PB|1|One full-length picture of the outfit is approved, and every later picture is drawn from it
+PB|1|Everything that closes could close: as many buttonholes as buttons, on opposite edges, at the same heights
+PB|1|Each cloth can be told from the others by its weave and how it hangs: cotton, wool, corduroy, felt, leather
+PB|1|The pieces aren't all the same brown: each has its own colour and age
+PB|1|Every belt, strap, chain and seam can be followed from one end to the other
 @BRK|Costume wear and dirt|Breakdown artist
 PB|1|Elbows, knees, seat and cuffs are worn more than the rest
 PB|1|Cloth is faded on shoulders and hat, and darker in seams and under collars
@@ -337,6 +376,8 @@ PB|2|You can tell which hand they use from the wear
 PB|2|Yesterday's meal, paint or grease is still there
 PB|1|Wear seen in a close-up has been worked out in more detail than wear seen in a crowd
 PB|1|Shoes, belts, bags and hats are as worn as the clothes
+PB|1|Tears, holes and loose threads are rare: most wear is cloth gone thin, pale, soft or shiny
+PB|1|Dirt changes the tone of a whole area and isn't painted on in streaks
 @HAI|Hair|Hair designer, barber
 CB|1|The haircut existed then, and this person could have got it where they live
 CB|1|Hair looks as if it was cut some weeks ago
@@ -353,7 +394,7 @@ CB|2|People in one village have been to the same barber
 CB|1|Skin texture fits the distance: pores only on the nose and inner cheeks, and only very near; no tiny wrinkles all over, like leather
 CB|1|Skin colour is uneven: nose, ears, neck, eyelids, knuckles
 CB|1|There are moles, veins, spots, small scars, dry lips
-CB|1|The tan stops where the clothes and hat were
+CB|1|The tan stops where the clothes were (a line from the hat only if the user wants it)
 CB|1|Lines follow the way this face moves
 CB|1|Older skin is loose where it would be: eyelids, neck, hands
 CB|1|Hands and neck are the same age and life as the face
@@ -411,7 +452,7 @@ CB|1|Hungry for weeks: hollow temples, sunken cheeks, deep eyes with loose skin,
 CB|1|Drinks a lot: puffy under the eyes, broken veins on cheeks and nose, glassy or red eyes, flatter cheeks
 CB|1|Smokes a lot: lines around the lips, thin lips, hollow under the eyes, stained fingers
 CB|1|Worried: the brow muscles hold on even at rest, jaw tight, badly shaved, bitten lips or nails; the eyes stop on nothing
-CB|1|Sun for years: brown spots darker than the skin on temples, cheekbones and backs of hands, deep folds in the neck, pale where the hat and collar sit
+CB|1|Sun for years: brown spots darker than the skin on temples, cheekbones and backs of hands, deep folds in the neck, a pale line from hat or collar only if the user wants it
 CB|1|Age spots, veins and moles are few, uneven, on the parts that saw the sun, and stay in the same place in every picture
 CB|1|Age shows in the whole head: ears, lobes, neck, hands, lids and hairline are as old as the wrinkles
 CB|1|A person who is well looks well: clear eyes, lifted lids, colour in the lips; not everybody poor is ruined
@@ -503,6 +544,10 @@ BF|1|Every picture was checked at full size, in quarters, before it was shown
 BF|1|A fault found once was looked for in every other picture
 F|1|The first and last frame of each clip are clean
 F|2|Added things have the grain, blur and colour of the rest
+F|1|First, middle and last frame were laid side by side: same face, hat, buttons and number of things
+F|1|What goes behind something, or out of the picture, comes back the same
+F|1|Nothing shimmers, boils or breathes on parts that should be still
+F|1|Fast hands, turns and crossings were watched one frame at a time
 @EDT|Editing|Editor, assistant editor
 E|1|Each cut gives something new: a fact, a face, a place, a feeling
 E|1|We cut on movement or on a look, not at the end of a sentence every time

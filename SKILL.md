@@ -1,6 +1,6 @@
 ---
 name: realismcheckingfilmworkflow
-description: "Makes an AI film step by step, with an approval at every gate and a realism check of 455 points by film department: logline, story, treatment, screenplay, cast and looks, locations, props, storyboard, filming, edit. Use whenever the user wants to make, plan, write, storyboard, cast, film, fix or recut a short film, trailer, fake or period film, or a film with films inside it, with Google Flow, Veo, Kling or fal.ai. Use it even if they only name one step, such as loglines, casting pictures, a storyboard or a shot retake, and when they say faces drift, a character looks like a real actor, props or costumes look wrong for the year, a face still looks generated, eyes look dead, skin or places look too perfect, weather has no effect, nobody is worth rooting for, jokes sound like AI or the cut feels slow."
+description: "Makes an AI film step by step, with an approval at every gate and a realism check of 493 points by film department: logline, story, treatment, screenplay, cast and looks, locations, props, storyboard, filming, edit. Use whenever the user wants to make, plan, write, storyboard, cast, film, fix or recut a short film, trailer, fake or period film, or a film with films inside it, with Google Flow, Veo, Kling or fal.ai. Use it even if they only name one step, such as loglines, casting pictures, a storyboard or a shot retake, and when they say faces drift, a character looks like a real actor, props or costumes look wrong for the year, a face still looks generated, eyes look dead, clothes look fake or change from picture to picture, bodies move wrong, feet slide, skin or places look too perfect, weather has no effect, nobody is worth rooting for, jokes sound like AI or the cut feels slow."
 ---
 
 # Realism-checking film workflow
@@ -30,7 +30,7 @@ Start at the step the user is on. Someone with a finished script starts at 5; so
 
 1. **Look back.** Read the project file (below) and everything already approved.
 2. **Make it.** One version you would stand behind. Offer options only at loglines, casting and titles, where choosing is the work.
-3. **Check it yourself** against the step's list and the continuity sheet, and fix what you find. Then make the department checklist for this step, `python3 scripts/checklist.py sheet --step B --out check.md`, look at the work at full size, and mark every line. `checklist.py read check.md` must find no "no" and nothing unmarked before the user sees the work. The worst mistakes so far came from checks that were written here and skipped.
+3. **Check it yourself** against the step's list and the continuity sheet, and fix what you find. Then make the department checklist for this step, `python3 scripts/checklist.py sheet --step B --out check.md`, look at the work at full size, and mark every line. `checklist.py read check.md` must find no "no" and nothing unmarked before the user sees the work. Show the result with the work, in one line: how many yes, and what is still wrong. **No sheet, no picture.** A face match or a skin measurement isn't the checklist: a user once had to ask "I don't see the skill applied to the image?", and he was right.
 4. **Get an outside review** for steps 1 to 4, and for the storyboard if it is long. See `references/reviews.md`.
 5. **Show the user** the thing itself, then in a few lines: your view, what the reviewer said, what you changed and what it costs next. Ask one clear question.
 6. **Wait for a yes.** "Looks good" on a storyboard is not a yes to spending: filming needs its own yes, with a number of credits in it.
@@ -71,7 +71,9 @@ These come from real rounds of "it still feels like AI". `references/writing.md`
 - **Eyes carry the message.** Each close-up has one thought that can be read from the eyes alone. Eyes, ears and the signs of how somebody sleeps, eats, drinks and worries are in `references/eyes.md`.
 - **Not too perfect.** Uneven skin, sweat, dust, mended clothes, crooked roofs, and no two cars alike. The film stays clean; the world doesn't.
 - **Faces and hands first.** Every face readable, every expression in motion and different from the last, every hand doing something specific.
-- **Same person, same place, same things.** Use the approved portrait on every shot with that person. Then measure: `scripts/face_check.py`.
+- **Same person, same clothes, same place, same things.** Lock one approved picture of each and draw every shot from those, never from the last shot. Then lay the parts side by side (`scripts/match_sheet.py`) and measure the face (`scripts/face_check.py`). `references/matching.md`.
+- **Clothes come from dated photographs**, are listed piece by piece, and have as many buttonholes as buttons (`references/costumes.md`).
+- **Bodies have weight.** Feet that stand don't slide, the eyes go first, a hand slows down before it lands. Plan weight, order, speed and what settles for every moving shot (`references/movement.md`).
 - **One action and one camera move per shot**, at real speed. "Slow", "calm" and "gentle" give slow motion.
 - **Pace.** Cut on the action. Mix close cut-ins of hands and objects with extra-wide shots, and hold the wide ones about three seconds.
 - **Period look by lens, not by dirt.** Clean image, old glass, natural light, tiny jitter: `scripts/vintage_look.py`. Test one still before treating a whole film.
@@ -101,11 +103,13 @@ python3 scripts/eye_meter.py clips/*.mp4    # blinks, glances, frozen eyes
 python3 scripts/emotion_read.py stills/*.webp    # second opinion on what the face says (5 GB download)
 python3 scripts/scan_faces.py --base archive --out faces.csv --sheet best.jpg photos=folder    # large real faces in an archive
 python3 scripts/face_check.py --ref portrait.jpg clips/*.mp4 --sheet faces.jpg
+python3 scripts/match_sheet.py master.png shots/*.png --out match.jpg    # head, chest, waist and feet side by side
+python3 scripts/motion_sheet.py clip.mp4 sheet.jpg    # the body as a strip, and a trace of the feet
 python3 scripts/vintage_look.py cut.mp4 test.jpg --at 12 --scope 0.4    # before and after
 python3 scripts/vintage_look.py cut.mp4 final.mp4 --scope 0.4
 ```
 
-They need Python with `opencv-python-headless`, `numpy` and `reportlab`, plus `ffmpeg`. Run any of them with `-h`.
+They need Python with `opencv-python-headless`, `numpy` and `reportlab`, plus `ffmpeg`. The eye, matching and movement tools also need `mediapipe`. Run any of them with `-h`.
 
 ## Which file to read
 
@@ -124,6 +128,9 @@ They need Python with `opencv-python-headless`, `numpy` and `reportlab`, plus `f
 | A face looks generated, or before locking any face | `references/realism.md` |
 | Choosing or testing another model for faces, eyes or expressions | `references/models.md` |
 | Eyes, ears, close-ups, tiredness, hunger, age, drink | `references/eyes.md` |
+| Costumes, or clothes that look fake | `references/costumes.md` |
+| Any shot in which somebody moves, or a clip that feels wrong | `references/movement.md` |
+| Pictures that don't match, or things that change inside a clip | `references/matching.md` |
 | Working in Google Flow | `references/google-flow.md` |
 | Planning a tricky scene, naming what is wrong with a clip, sound plan | `borrowed/README.md`, which points to one section of a good outside guide |
 
