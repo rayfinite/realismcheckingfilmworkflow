@@ -22,7 +22,7 @@ It was written after making real AI trailers and hearing "it still feels like AI
 ## Install
 
 - **Claude app:** download this repository as a ZIP and add it where you manage your skills, if your plan allows it.
-- **Claude Code:** `git clone https://github.com/rayfinite/realismcheckingfilmworkflow ~/.claude/skills/realismcheckingfilmworkflow`
+- **Claude Code:** `git clone https://github.com/rayfinite/ai-film-workflow ~/.claude/skills/realismcheckingfilmworkflow`
 
 Then ask for something like "I want to make a three-minute fake 1960s spy trailer".
 
