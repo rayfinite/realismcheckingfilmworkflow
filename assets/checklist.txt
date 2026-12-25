@@ -1,0 +1,527 @@
+# code|department|who does this on a real set
+# steps|level|line.  Steps: S story and script, C cast, L places, P props and costume, B board and pictures, F filming, E edit, X release.  Level 1 bare minimum, 2 more real, 3 as real as possible.
+@SCR|Script|Writer, script editor
+S|1|The story can be told to a friend in five sentences without "wait, who?"
+S|1|We can say in one sentence who we root for and what they want
+S|1|What they want is something we could film: a thing, a person, a place, a time
+S|1|Something specific is lost if they fail, and we have seen it
+S|1|There is a reason it must happen now and not next week
+S|1|The main person makes the choice that decides the ending
+S|1|Every scene ends in a different situation from the one it began in
+S|1|No scene can be removed without another one breaking
+S|1|Each scene starts as late and ends as early as it can
+S|1|No two people could swap lines without anyone noticing
+S|1|Nobody explains something the other person already knows
+S|1|Nobody says what they feel when they could do something instead
+S|1|No two jokes in a row have the same shape
+S|1|Every joke comes from someone who means it seriously
+S|1|Every noticeable object is used at least twice
+S|1|Whatever saves or ruins someone at the end was seen early, doing something ordinary
+S|1|Each question a viewer would ask ("why don't they just leave?") has an answer on screen
+S|1|Something goes slightly wrong in every scene, for an ordinary reason
+S|1|The last scene answers the first
+S|1|Every line has been read aloud
+S|2|Each main person has a subject they keep coming back to
+S|2|At least one important thing is never said, only seen
+S|2|A person seen once still seems to have come from somewhere
+S|2|The funniest and the saddest moments are close together
+S|3|Someone who knows this work or place has read it and corrected it
+@PRD|Production|Producer, line producer, production accountant
+S|1|Each place, crowd and object has a cost, and somebody in the story could have paid it
+SB|1|The spending limit is written down with who agreed it and when
+BF|1|The cost of the next batch was told to the user before it was run
+BF|1|What was really spent is logged after every batch
+SCLPBFEX|1|The step before this one has a clear yes from the user
+CB|1|The hardest shot has been tested before the easy ones are made
+SB|1|The number of places, faces and night scenes fits what the tools can hold
+SCLPB|1|One file says what is approved, dropped and still open
+BF|1|Files are named by scene and shot, and the newest version is obvious
+F|2|There is a cheaper version of every expensive shot
+CB|1|Today's picture or video model was picked by the user from a side-by-side test
+CLPBF|1|A small sample was shown before the whole batch was made
+S|1|The user heard the whole script read aloud, with pictures, before saying yes to it
+S|1|An outside review was read, and each point was checked instead of obeyed
+EX|1|What this film taught us was written into the skill
+@RES|Research|Researcher, art department assistant, adviser
+SLP|1|The user was asked what they remember of places and people like these
+SLP|1|Every place has at least two real photographs behind it, also places seen for seconds
+P|1|Every main costume has a real photograph of a working person behind it
+SLPB|1|Each reference has a source: archive, museum, newspaper, photographer or family album
+SLPB|1|No reference is an AI picture passed off as an old photograph
+SL|1|We know what people there earned, ate, sat on and complained about
+S|1|The way the job in the story is done was checked with someone who did it, or their account
+SLP|1|Facts, guesses and inventions are kept in separate columns
+SLP|1|For an invented place, its real parents (region and decade) are written down
+LP|1|References show ordinary days, not festivals, postcards or fashion
+SLP|2|At least one detail comes from a first-hand account and surprised us
+P|2|References include backs, feet, hands and the insides of things
+L|2|References show the same place in bad weather and at night
+SLP|3|Three independent sources agree on each detail seen in close-up
+S|1|We looked up what was really being made, sold or done there then, by whom and for how much
+@DIR|Directing|Director
+SB|1|Each scene has one thing the audience must feel, written down
+B|1|Each shot has one job, and we can say it
+B|1|Without sound, we can still tell who wants what
+B|1|The important person is the first thing the eye finds
+B|1|The reaction is on screen, not only the event
+BF|1|Every person in the frame is doing something, also at the edges
+B|1|The scene has a shape: where it is far, where it is close, and why it changes
+B|1|The most important moment has the simplest shot
+BF|1|We know where everybody stands before we go close
+B|1|Someone in the frame knows less than the audience, or more
+B|2|One shot in each scene is held a little longer than is comfortable
+B|2|Something important happens partly out of frame
+B|2|A shot from early in the film comes back changed
+B|1|Every good supporting part is seen more than once
+@ADB|Crowd and timing|Assistant directors, crowd coordinator
+BF|1|No two people in a crowd have the same face, clothes or pose
+BF|1|A crowd has different ages and builds, with children and old people where they would be
+BF|1|People in the background have their own errands and don't watch the main action unless they would
+BF|1|The number of people fits the place, hour and weather
+BF|1|The crowd is dressed for the same day and weather as the leads
+BF|1|People stand in uneven groups, not in rows or an even spread
+F|1|Background people move at real walking speed and arrive somewhere
+B|1|A named number in the script (twelve people, forty seats) is roughly what we see
+BF|1|The same extras don't appear in two places that can't be connected
+B|2|One person in every crowd is bored, one is late, one looks the wrong way
+B|2|People who know each other stand closer than people who don't
+@CAS|Casting|Casting director
+C|1|The user chose each lead from two or three real choices
+C|1|The lead is somebody we want to look at for the whole film
+C|1|The face could play the first scene and the last
+C|1|Each face has a lookalike check with date and result in the project file
+C|1|Small parts and crowd faces near the camera were checked too
+C|1|No face mixes features that belong to one famous role
+C|1|The user was asked whether anyone reminds them of somebody
+C|1|Everyone can be told apart as a black shape: height, build, hair, hat
+C|1|People from one place look as if they come from there, and not all alike
+C|1|Families share something: ears, jaw, colouring, a way of standing
+C|1|Everyone looks their written age, not ten years younger
+C|1|Faces have something uneven: a nose, an eyebrow, a tooth, a scar
+C|1|Nobody is prettier than their life would allow
+C|1|There is a clear front view, side view and full length of each main person
+C|1|Each face shows what the person has done for work
+C|2|The supporting faces are more unusual than the lead
+C|3|The face is built from three or more unrelated descriptions, never from "a mix of" actors
+@ACT|Performance|Actors, movement and intimacy coaches
+BF|1|The eyes look at a definite thing
+BF|1|Both eyes look at the same thing
+BF|1|The expression at the end of the shot isn't the one at the start
+BF|1|No expression is used twice by the same person in one scene
+BF|1|Hands are doing something specific, with a real grip and weight
+BF|1|The body agrees with the face: shoulders, feet and breath
+BF|1|Nobody poses or looks at the camera, unless the script says so
+BF|1|People listening are as alive as people talking
+BF|1|People touch their work and their tools like someone who does it every day
+BF|1|Strong feeling is held back until it can't be
+BF|1|People lean, scratch, shift their weight and swallow
+BF|1|Children behave like children, not small wise adults
+BF|2|Each person has one habit nobody mentions
+BF|2|People start a movement, change their mind and do something else
+BF|2|Tiredness grows during the day of the story
+BF|2|Two people in a scene are never at the same energy
+@VOI|Voice and speech|Dialect coach, voice cast, dialogue replacement
+SE|1|Every voice can be told from the others with eyes closed
+E|1|Every word can be understood on a phone speaker
+E|1|Accents fit the person and are never the joke
+E|1|People speak at different speeds and don't wait politely for each other
+E|1|Breaths, hesitation and swallowed words are kept
+E|1|Lips match, or the dubbing is clearly on purpose
+E|1|The voice sounds as near as the face looks
+E|1|Someone outdoors in wind or far away speaks up
+E|1|A borrowed or copied voice has its owner's agreement
+E|1|Names of people and places are said the same way every time
+E|2|Voices change with cold, heat, dust, running and crying
+E|2|A real person has recorded the lines that matter most
+SE|1|A narrator, if there is one, was cast like a part, from three voices
+@LOC|Locations|Location manager, scout
+L|1|We know what this place is for when no film is being made
+L|1|We know who built it, from what, and who mends it
+L|1|There is an empty master picture of each place, approved
+L|1|There is a floor plan with doors, windows, sun and left and right
+L|1|Every other angle was made from the master and agrees with the plan
+L|1|The way in and out used by the actors exists
+LB|1|What lies beyond the edge of the frame is known and is the same each time
+L|1|The hills, sea or skyline behind the place never move
+L|1|The size of doors, steps and streets fits real people
+L|1|Something shows the place is used today: a bucket out, washing, a gate left open
+L|1|Nothing in the place contradicts the story
+L|1|The place isn't a postcard: three pretty things were removed
+L|2|A place we return to has changed a little
+L|2|There are signs of people who aren't in the story
+L|2|The place has a bad side, and we see it once
+@WEA|Weather and atmosphere|Everybody; on set the first assistant director, special effects, costume and make-up
+SB|1|Every scene has weather, temperature and an hour written down
+SB|1|With the background covered, we can still tell the weather from the people
+BF|1|In heat people sweat, squint, slow down and look for shade
+BF|1|Sweat sits where it really comes: lip, hairline, temples, back, under arms, under a hat band
+BF|1|In cold people hunch, redden, hide their hands and show breath
+BF|1|Wind blows hair, cloth, smoke, dust and plants the same way
+BF|1|Wet things stay wet for a believable time
+BF|1|Not everybody is affected equally
+BF|1|Shadows fit the hour in the script
+BF|1|Shadows fall the same way in one scene
+SB|1|The weather changes something in the story at least once
+BF|1|There is something in the air where there would be: dust, flies, smoke, steam, spray
+BF|1|The sky fits the light on the faces
+SE|1|The weather can be heard
+B|2|The weather today shows what it was yesterday: puddles, cracked mud, burnt necks
+B|2|People have prepared for the weather badly
+B|2|The feeling of the scene and the weather sometimes disagree
+B|3|Temperature is visible in animals, food, paint, metal and glass too
+@CON|Continuity|Script supervisor
+S|1|Each scene has a story day, a time and what happened just before
+B|1|The same hand holds the same thing across a cut
+B|1|Drinks, food, candles, cigarettes and ice go down, never up
+B|1|People look the right way at each other across a cut
+B|1|People and vehicles keep their direction across cuts, or we see them turn
+B|1|The camera stays on one side of two people talking, or crosses on purpose
+B|1|Hats, collars, sleeves, buttons and hair match across a cut
+B|1|Dirt, sweat, wounds and tears match across a cut and only get worse with a reason
+B|1|Clocks, dials, sun and shadows agree with the story time
+B|1|Objects on tables stay where they were put
+B|1|Doors, windows and curtains stay open or shut
+B|1|Nobody knows something before they learn it
+B|1|People who are in the scene are still in the scene, somewhere
+B|1|Weather and wind match across a cut
+B|1|A person's position in the wide shot is the same in the close shot
+B|1|The number of things we can count stays the same
+SB|1|Numbers said aloud agree with each other and with the picture
+B|1|Every shot has been laid next to the one before and the one after
+E|1|The energy and speed of people match across a cut
+B|2|Injuries, tiredness and tan last as long as they would
+B|2|What someone picked up in one scene is still in the pocket in the next
+BF|1|Every shot has a log line: scene, day, people, clothes, props, side, light, lens, file
+E|1|Every line and action in the script was filmed, or its loss was agreed
+@DES|Production design and building|Production designer, art director, construction, scenic painters
+L|1|Each place has its own small range of colours
+L|1|Walls, floors and ceilings are made of something we could name
+L|1|Buildings are uneven: roof lines sag, corners aren't square
+L|1|Plaster is missing where it would be: at the foot of walls, under windows, by the door
+L|1|Repairs are visible and in a colour that nearly matches
+L|1|Neighbouring buildings differ in height, age, windows and care
+L|1|Paint is worn where hands, feet, carts and rain touch it
+L|1|Wires, pipes, gutters, nails and hooks are there, as cheap as they would be
+L|1|Walls have thickness, seen at doors and windows
+L|1|Nothing repeats: planks, bricks, windows and tiles aren't copies
+L|1|Something half finished or broken has been left that way for years
+L|1|A film set inside a film looks like planks from behind and good only from the front
+L|1|Inside and outside of one building fit each other
+L|2|Rooms show what they were before
+L|2|The poorest thing in the room is near the richest
+L|2|Dirt has layers: old and dark in corners, new and pale where people walk
+L|3|Each wall can tell what happened to it over twenty years
+LB|1|Paint and ageing were judged in the picture, at the size it will be seen, not from the prompt
+@DEC|Set decoration|Set decorator, dressers, buyer
+LB|1|Furniture was bought at different times by people with little or much money
+LB|1|The things in a room tell us who lives there before they come in
+LB|1|Things are where people would put them, not where they look nice
+LB|1|There is an ordinary mess that belongs to this job or family
+LB|1|Curtains, cloth and carpets are faded on the side of the sun
+LB|1|Lamps that are lit have a cable, oil or gas
+LB|1|Pictures and calendars on walls fit the time, faith and money of the owner
+LB|1|Benches and chairs differ and are worn at the edges
+LB|1|Food is what people there eat, in the amount they can afford
+LB|1|Nothing has been put in only to fill a gap
+LB|2|Something in the room belonged to someone who is gone
+LB|2|Tidy people and untidy people share a room, and it shows
+LB|2|There is rubbish, and it is the right rubbish for the year
+LB|1|There is an approved picture of the finished room without people, used for every shot in it
+@PRO|Props|Props master, standby props
+P|1|Every prop is on the set-up and pay-off table
+P|1|Each prop has an owner and a reason to be there apart from the plot
+P|1|It existed then, in that shape and material
+P|1|This person could afford it, or we know how they got it
+P|1|It is worn where hands hold it
+P|1|It has the right size next to a hand
+P|1|It has weight: arms, wrists and pockets show it
+PB|1|It works as we see it work
+PB|1|It is the same object in every shot: size, colour, damage
+PB|1|Its state in each scene is written down: full, wet, broken, missing
+PB|1|People hold it the way someone holds it who owns one
+PB|1|No extra objects were added by the model
+PB|1|Money, papers and coins are right for the place, and not real notes from elsewhere
+P|2|It has been mended once
+P|2|Two people use the same kind of thing differently
+P|2|The cheap version is used where the poor person would have the cheap version
+B|1|Between two takes or versions of a shot, everything is back where it started
+PB|1|Broken, eaten or spilled things have a picture for each state
+@GRA|Signs, letters and printed things|Graphic designer
+PB|1|Every readable word is spelled right and in the right language
+PB|1|Signs look painted or printed by the methods of the time
+PB|1|A sign written by hand has uneven letters, planned badly
+PB|1|Posters are stuck over older posters, with torn corners
+PB|1|Handwriting fits the person, and is the same each time
+PB|1|No real brand, logo or company name appears by accident
+PB|1|Letters and forms have folds, stains and the right dates or none
+PB|1|Nonsense lettering made by the model has been painted out
+PB|1|Titles and signs inside the story are drawn in the edit or by hand, not left to the model
+P|2|Someone has scribbled on something
+P|2|Sun and rain have reached the signs that hang outside
+@VEH|Vehicles|Picture vehicles coordinator
+PB|1|Every vehicle existed by that year, in that country
+PB|1|The mix of ages is right: some new, most a few years old, a few ancient
+PB|1|No two vehicles near the camera are the same model and colour
+PB|1|Types are mixed: vans, carts, lorries, motorbikes, bicycles, small and large cars
+PB|1|They are dirty in the right places: sills, wheels, back window
+PB|1|They have dents, odd panels, missing trim, loads and people's things in them
+PB|1|They are parked by people: crooked, too close, doors open
+PB|1|Number plates belong to the place, or can't be read
+PB|1|Wheels, mirrors, lamps and doors are complete and on the right side
+F|1|Wheels turn at the speed of the car, and dust or spray comes from them
+P|2|The car fits the owner's job, family and vanity
+@GRE|Ground and plants|Greens department
+LB|1|Plants grow in that region and season
+LB|1|The ground has the right colour and grain, the same in every shot
+LB|1|There are footprints, wheel marks and droppings where there would be
+LB|1|Grass and weeds grow where nobody walks, not where everybody does
+LB|1|Dry places look dry and wet places wet, down to the plants
+LB|1|Soil is thrown up on the lowest part of walls, posts and shoes
+LB|1|Stones and tufts aren't copies of each other
+LB|2|The ground tells which way people usually go
+LB|2|Something is growing out of a wall
+@ANI|Animals|Animal wranglers
+CPB|1|Every animal has the right number of legs, joints and ears, bending the right way
+CPB|1|The same animal has the same colour, marks and size in every shot
+CPB|1|Harness, saddle, bridle and halter are right, complete and only there when the story says
+BF|1|Animals do what animals do: shift, flick, chew, ignore people
+BF|1|People handle the animal like someone who knows it, or is afraid of it
+BF|1|The animal reacts to noise, heat and strangers
+B|1|Working animals look worked: dusty coat, rubbed patches, uneven mane
+BF|1|Nobody stands where a real animal would kick them, unless the scene is about that
+BF|2|There are strays, birds and insects that nobody invited
+BF|2|The animal has moods across the film
+@ARM|Weapons|Armourer
+P|1|The weapon is right for the year, the country and the person's money
+PB|1|It is the same weapon, held the same way, in every shot
+PB|1|Grip, trigger finger and stance are what this person would know
+F|1|A shot has smoke, noise and a push of the hand, in believable amounts
+FE|1|People nearby react to the bang at the right moment, and animals too
+P|1|A toy or stage weapon in the story looks like one
+SBX|1|Violence is no closer or bloodier than the film needs, and fits where it will be shown
+@COS|Costume|Costume designer, costume standby
+P|1|Each person has one outfit per story day, written down piece by piece
+P|1|Each garment has a name, a cloth and a way it closes, from the right years
+P|1|Clothes fit the way they did then, and as badly as this person's would
+P|1|The clothes suit the work: aprons, rolled sleeves, tied trousers, covered heads
+P|1|The poor wear few clothes often, and the rich many
+P|1|People of different ages wear clothes from different years
+P|1|Shoes are right, worn down, and suitable for the ground
+P|1|There is something underneath: vests, braces, slips, and their lines show
+P|1|Pockets have things in them
+P|1|Hats have been on that head for years
+P|1|Colours are what dye, sun and washing would leave
+P|1|A costume inside the story looks home-made if somebody made it at home
+P|1|Clothes tell people apart at a distance
+PB|1|What the script says is taken off, put on or wet is so in the picture
+PB|1|Nothing modern: zips, elastic, logos, bright white cotton, synthetic shine
+P|2|Something is borrowed, inherited or too big
+P|2|One person cares about clothes and one doesn't
+P|3|Each costume could be put on, piece by piece, by a real person
+@BRK|Costume wear and dirt|Breakdown artist
+PB|1|Elbows, knees, seat and cuffs are worn more than the rest
+PB|1|Cloth is faded on shoulders and hat, and darker in seams and under collars
+PB|1|Collars and hat bands are stained by skin
+PB|1|Dust goes from the ground up, thickest at the hem
+PB|1|Creases sit at the elbow, behind the knee and where the person sits
+PB|1|Damage has a cause we could name
+PB|1|Mending is by hand, with the thread they had, and not decorative
+PB|1|At least one button, lace or hem is missing or doesn't match
+PB|1|Wear isn't the same on both sides
+PB|1|Two people's clothes are never worn in the same way
+PB|1|Sweat and wet marks have edges, and dry with a line
+PB|1|The clothes get dirtier through the story, unless someone washes them
+PB|2|You can tell which hand they use from the wear
+PB|2|Yesterday's meal, paint or grease is still there
+PB|1|Wear seen in a close-up has been worked out in more detail than wear seen in a crowd
+PB|1|Shoes, belts, bags and hats are as worn as the clothes
+@HAI|Hair|Hair designer, barber
+CB|1|The haircut existed then, and this person could have got it where they live
+CB|1|Hair looks as if it was cut some weeks ago
+CB|1|Hair has been slept on, sweated in, blown about or worn under a hat
+CB|1|Grey comes at the temples, beard and chin first, and unevenly
+CB|1|Beards have patches, whorls and a rough edge
+CB|1|The hairline is real: thin places, baby hairs, a bald spot
+CB|1|Hair colour, length and parting match in every shot
+CB|1|Hair reacts to water and wind
+CB|1|A wig in the story looks like the wig they could afford
+CB|2|Eyebrows, ears, nostrils and arms have hair too
+CB|2|People in one village have been to the same barber
+@MUA|Skin and make-up|Make-up artist, prosthetics
+CB|1|Skin has pores, seen in every close-up
+CB|1|Skin colour is uneven: nose, ears, neck, eyelids, knuckles
+CB|1|There are moles, veins, spots, small scars, dry lips
+CB|1|The tan stops where the clothes and hat were
+CB|1|Lines follow the way this face moves
+CB|1|Older skin is loose where it would be: eyelids, neck, hands
+CB|1|Hands and neck are the same age and life as the face
+CB|1|Teeth are the teeth of that time and income
+CB|1|Eyes have small veins, wet edges and one clear light in them
+CB|1|Fingernails are used, broken or dirty where the work is
+CB|1|Nobody wears make-up the person wouldn't wear
+CB|1|Shine is sweat or grease in the right places, not plastic all over
+CB|1|Women, children and older people are checked twice for smoothing
+CB|2|You can see how the person slept
+CB|2|Skin changes during the story: burn, dirt, dryness
+CB|3|Skin still holds when the face is enlarged to fill the screen
+@BOD|Anatomy|Nobody on a real set needs this. AI does
+CBF|1|Each hand has five fingers of the right length, bending the right way
+CBF|1|Ears are round at the top, level with eyes and nose, and match each other
+CBF|1|Pupils are round, equal, and look the same way
+CBF|1|Teeth are separate, in rows, and the right number
+CBF|1|Arms and legs belong to somebody and are the right length
+CBF|1|Necks, shoulders and heads are in proportion
+CBF|1|Nobody appears twice in one picture
+CBF|1|Feet stand on the ground and carry weight
+CBF|1|The same bones in every picture: skull, jaw, nose, eye distance
+CBF|1|The same age in every picture, in every light
+CBF|1|Dressed up or disguised, it is still clearly the same person
+CBF|1|People's sizes compared with each other stay the same
+CBF|1|Things that touch really touch: hand and cup, back and chair
+F|1|Nothing melts, merges, appears or disappears while it moves
+@CAM|Camera|Director of photography, operator, focus puller
+B|1|The picture shape is the same all through, or changes for a reason
+B|1|Each shot could be taken by a real camera standing somewhere real
+B|1|The lens fits the film's time, and is the same kind through a scene
+B|1|What is sharp is what matters
+B|1|Background blur is believable for the distance, also at hair and hat edges
+B|1|There are wide, middle and close shots, never three of one size in a row
+B|1|Extra-wide shots are there, with people small in the place
+B|1|Close cut-ins of hands and objects are plain and well chosen
+B|1|Heads have the right space above and in front
+B|1|Lines that should be upright are upright, or lean on purpose
+B|1|Something is sometimes in the way, or cut off by the edge
+B|1|Faces are large enough to read on a phone
+B|1|The horizon is where it was in the last shot
+B|2|A few frames are a little wrong, as if caught in time
+B|2|There is something close, something middle and something far
+B|2|The height of the camera means something
+BF|1|Camera height, distance and lens are written down, so the reverse shot can match
+@GRI|Camera movement|Grips
+F|1|One movement per shot, or none
+F|1|It starts and stops for a reason in the scene
+F|1|It moves as a thing with weight would
+F|1|Shake is so small nobody mentions it
+F|1|Near and far things move past each other correctly
+F|1|Movement is at real speed
+F|2|Some scenes have no movement at all
+@LIG|Light|Gaffer, electricians
+B|1|Every light in the picture comes from something real we could point at
+B|1|The light comes from the same side all through a scene
+B|1|Hard sun gives hard shadows, cloud gives soft ones
+B|1|Everything that stands has a shadow that touches it
+B|1|Hats, noses and porches throw shadows on faces, and faces can still be read
+B|1|There is detail in the whitest shirt and the darkest corner
+B|1|Night is dark, with a reason for each bright place
+B|1|Lamps light what is near them and leave the rest
+B|1|No glow around people without a reason
+B|1|Colour of light fits its source: sun, oil lamp, bulb, screen
+B|1|Eyes have one believable reflection
+B|2|Light changes a little during a long scene
+B|2|Someone is badly lit, because of where they stand
+@SPF|Physical effects|Special effects
+BF|1|Smoke, steam, dust, water and fire move with the wind and gravity
+BF|1|They leave something behind: wet, ash, a mark
+BF|1|Dust rises where something touched the ground, and settles
+BF|1|Breath, rain and spray are the right size next to people
+BF|1|Things that break do so where they were weak
+BF|2|The effect is a little smaller than expected
+@STU|Stunts and safety|Stunt coordinator, safety officer
+SBF|1|Falls, fights and rides could be done by a real person of that age
+F|1|Bodies fall with weight, and land before they stop
+F|1|People get up slowly, dusty and a bit surprised
+SB|1|Danger is prepared: we see the height, the distance or the speed first
+SBX|1|Nothing shows a viewer how to hurt themselves or others
+SCBX|1|Children are never shown in a way that is unsafe or unsuitable
+F|2|A stunt inside the story looks rehearsed, and a real fall doesn't
+@VFX|Computer faults|Visual effects supervisor
+BF|1|No text, watermark or sign of the tool is in the picture
+BF|1|Edges of hair, hats, wires and spokes are clean and complete
+BF|1|Patterns on cloth, brick and leaves don't swim or repeat
+BF|1|Reflections and shadows show the same scene
+BF|1|Straight things go on straight behind a person
+BF|1|Far faces and hands are at least people
+BF|1|No part has the smooth, evenly sharp look of a computer picture
+BF|1|Every picture was checked at full size, in quarters, before it was shown
+BF|1|A fault found once was looked for in every other picture
+F|1|The first and last frame of each clip are clean
+F|2|Added things have the grain, blur and colour of the rest
+@EDT|Editing|Editor, assistant editor
+E|1|Each cut gives something new: a fact, a face, a place, a feeling
+E|1|We cut on movement or on a look, not at the end of a sentence every time
+E|1|No shot stays after its job is done
+E|1|Extra-wide shots stay about three seconds, long enough to find the person
+E|1|Nothing is slowed down to fill time
+E|1|One frame rate from start to finish
+E|1|The joke gets its pause, and no more
+E|1|There are no flash frames, jumps, black gaps or frozen ends
+E|1|We always know where and when we are within two seconds
+E|1|Every scene in the script is in the film, or was cut on purpose
+E|1|The film was watched once from start to end without stopping
+E|1|Someone who hasn't read the script told us the story back
+E|2|The film was watched once without sound, and once with eyes closed
+E|2|The best shot was cut because it slowed the film, or we can say why not
+@SND|Sound|Sound designer, foley, mixer
+E|1|Everything we see touch something makes a sound
+E|1|Each place has a constant background of its own
+E|1|There is one sound only this place has
+E|1|Footsteps fit the shoe, the ground and the person's weight
+E|1|Clothes, tools and harness are heard in close-ups
+E|1|Distance and room size can be heard
+E|1|Sounds from outside the frame make the place bigger
+E|1|Loud things are loud and quiet things quiet, but nothing hurts
+E|1|Speech is always clearer than what is under it
+E|1|The last minute is as clear as the first
+E|1|No sound stops dead at a cut unless we mean it
+E|1|Old films inside the film sound like old films
+E|2|There is real silence once
+E|2|A sound tells us something before the picture does
+E|2|Sounds were recorded or chosen for this film, not the usual library ones
+E|1|Under every line of speech there is the quiet sound of that room or street, without holes
+E|1|Clicks, hums, hiss and machine sounds nobody meant are gone
+E|1|Sound and picture are in time at the start, in the middle and at the end
+@MUS|Music|Composer, music supervisor
+E|1|We can say what the music does in each scene
+E|1|Scenes that work without music have none
+E|1|It fits the time, place and money of the story
+E|1|It doesn't tell us what to feel before the scene does
+E|1|It starts and ends at a moment, not at a scene border
+E|1|It has a tune or sound we could recognise again
+E|1|We have the right to use it, in writing
+E|2|Music heard by the people in the scene comes from something we see
+E|2|The theme comes back changed
+@COL|Colour and finish|Colourist
+E|1|Shots in one scene match in brightness and colour
+E|1|Skin looks like skin in every shot
+E|1|The look is the same strength all through
+E|1|The film is clean: no added dirt, scratches or heavy grain
+E|1|It isn't redder, yellower or bluer than the user approved
+E|1|Dark scenes can be seen on a phone in daylight
+E|1|It was compared with a real film or photograph of the time
+E|2|Each world or day in the story has its own slight difference
+@TIT|Titles|Title designer
+E|1|Every title has an idea of its own that belongs to this film
+E|1|It can be read twice in the time it stays
+E|1|Spelling, names and accents are right
+E|1|Letters are complete, not cut off, on every screen shape
+E|1|Titles inside the story look made by people in the story
+E|1|Subtitles are timed to the speech and easy to read
+E|2|A title is part of the joke or the story
+@PST|Finishing and files|Post-production supervisor, assistant editor
+E|1|There is one current version, and its number is in the file name
+E|1|Every source clip, voice, sound and project file is kept in two places
+E|1|After any late change, the whole film was watched again, not only the change
+E|1|Size, frame rate, loudness and length are what the place of showing asks for
+E|1|A version without music and speech, and one without titles, can be made
+EX|1|The finished file was opened from where it was saved, and played to the end
+@REL|Release|Distributor, legal clearance
+SX|1|The title, names and places were searched and don't belong to someone else's film, firm or real person
+CX|1|Nobody looks or sounds like a real person who hasn't agreed
+X|1|The terms of every tool allow this use, read on the day
+EX|1|Every sound, picture, font and piece of music has a licence on file
+X|1|The description says nothing that promises another film or famous name
+X|1|The platform's rule on AI films was read and followed
+X|1|The user has seen the exact file that goes out, and said yes
+X|1|The poster and first picture are true to the film
+X|1|Credits name the people who worked on it, and the tools used
+X|2|The film was checked on a phone, a laptop and a television

@@ -29,7 +29,7 @@ Then ask for something like "I want to make a three-minute fake 1960s spy traile
 | Folder | What it holds |
 |---|---|
 | `SKILL.md` | The ten steps, how approvals work, and the rules on credits, real people and blocked prompts |
-| `references/` | Details for each step, writing, the world layer (place, weather, atmosphere, feeling), casting and lookalikes, outside reviews, picture, Google Flow, a 53-point checklist of director's notes, and what real films taught us |
+| `references/` | Details for each step, writing, the world layer (place, weather, atmosphere, feeling), casting and lookalikes, outside reviews, picture, Google Flow, a checklist of 410 points (488 at the highest level) in 37 film departments, the 53 director's notes behind it, and what real films taught us |
 | `assets/` | Project file and continuity sheet to fill in |
 | `scripts/` | Script checker and PDF maker, face crops for a lookalike search, face check, clean vintage lens look |
 | `borrowed/` | Guides from three other projects, unchanged, with their licences |

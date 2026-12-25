@@ -30,7 +30,7 @@ Start at the step the user is on. Someone with a finished script starts at 5; so
 
 1. **Look back.** Read the project file (below) and everything already approved.
 2. **Make it.** One version you would stand behind. Offer options only at loglines, casting and titles, where choosing is the work.
-3. **Check it yourself** against the step's list and the continuity sheet, and fix what you find. Go through `references/directors-notes.md` too. Tick both off in the project file: the worst mistakes so far came from steps that were written here and skipped.
+3. **Check it yourself** against the step's list and the continuity sheet, and fix what you find. Then make the department checklist for this step, `python3 scripts/checklist.py sheet --step B --out check.md`, look at the work at full size, and mark every line. `checklist.py read check.md` must find no "no" and nothing unmarked before the user sees the work. The worst mistakes so far came from checks that were written here and skipped.
 4. **Get an outside review** for steps 1 to 4, and for the storyboard if it is long. See `references/reviews.md`.
 5. **Show the user** the thing itself, then in a few lines: your view, what the reviewer said, what you changed and what it costs next. Ask one clear question.
 6. **Wait for a yes.** "Looks good" on a storyboard is not a yes to spending: filming needs its own yes, with a number of credits in it.
@@ -88,6 +88,8 @@ These come from real rounds of "it still feels like AI". `references/writing.md`
 ## Tools in this skill
 
 ```
+python3 scripts/checklist.py sheet --step C --level 1 --out cast-check.md    # steps S C L P B F E X, levels 1 to 3
+python3 scripts/checklist.py read cast-check.md    # what failed, what nobody marked
 python3 scripts/script_tools.py check film.fountain    # real length, repeated joke shapes, stock phrases
 python3 scripts/script_tools.py pdf film.fountain film.pdf --title "TITLE" --by "NAME"
 python3 scripts/lookalike_crops.py cast/*.png --out crops    # faces cut for a reverse image search
@@ -103,7 +105,8 @@ They need Python with `opencv-python-headless`, `numpy` and `reportlab`, plus `f
 | When | Read |
 |---|---|
 | Doing any step | `references/steps.md`, that step only |
-| Before showing the user *anything* | `references/directors-notes.md`: mark every line for that step |
+| Before showing the user *anything* | `scripts/checklist.py`: a sheet for that step, every line marked. All of it to read: `references/checklist.md` |
+| Starting a film, or wondering why a line is on the list | `references/directors-notes.md` |
 | Treatment, script, places, costumes, any picture outdoors | `references/world.md` |
 | Writing or fixing story, dialogue, jokes | `references/writing.md` |
 | Getting a second opinion | `references/reviews.md` |

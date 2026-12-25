@@ -81,7 +81,7 @@ Check it in this order:
 6. **Rhythm.** Add up the seconds. Look for the same size of shot three times in a row.
 7. **Expressions.** Lay all the faces next to each other. If two match, change one.
 8. **World.** The five checks at the end of `world.md`, then the "too perfect" and "crowds" lists in `picture.md`.
-9. **Notes.** `directors-notes.md`, line by line.
+9. **Checklist.** `checklist.py sheet --step B`, every line marked.
 
 Send the full board with the total credits and wait. Never film from a still that is nearly right: motion makes its faults worse.
 

@@ -23,8 +23,10 @@ At least two per place, also for invented and very short ones.
 | Place, costume or thing | Photograph and where it is from | Year | What we take from it |
 |---|---|---|---|
 
-## Director's notes
-Copy the tables for this step from `references/directors-notes.md` and mark every line.
+## Checklists
+Level for this film: 1 bare minimum, 2 more real, 3 as real as possible. Make one sheet per step with `scripts/checklist.py` and keep the marked sheets here.
+| Step | Level | Sheet | Yes / no / doesn't apply | Date |
+|---|---|---|---|---|
 
 ## Facts used
 | Fact | Source | How we use it |

@@ -1,0 +1,692 @@
+# The film checklist, by department
+
+Made by `scripts/checklist.py md` from `assets/checklist.txt`. Change that file, not this one.
+
+37 departments. Level 1, the bare minimum: 410 lines. With level 2, more real: 481. With level 3, as real as possible: 488.
+
+## How to use it
+
+1. Agree the level with the user. Everybody starts at level 1. Add level 2 or 3 for faces, close-ups and key scenes first, because that is where people notice.
+2. Make a sheet for the step you are on and mark it while looking at the picture, clip or page at full size. Answer from what is there, not from what you asked the tool for.
+3. `y` yes, `n` no, `-` doesn't apply, with the reason. A line you can't judge is a `n`, with a note on who could judge it.
+4. Fix each `n`, or tell the user before they find it. Then look for the same fault in every other picture.
+5. For a batch, mark one sheet for the batch and name the pictures that fail in the note. Main faces and key frames get a sheet of their own.
+6. A new kind of mistake becomes a new line, in the department whose job it would have been.
+
+The departments follow how real crews are divided (ScreenSkills' job checklists and production family tree, and the British national standards for costume and props work). Transport, catering and set security are left out because nothing they do is seen. Two departments don't exist on a real set: *Anatomy* and *Computer faults*.
+
+Letters after a line are the steps it belongs to: S story and script, C cast, L places, P props and costume, B board and pictures, F filming, E edit, X release.
+
+## Script (SCR)
+
+On a real set: Writer, script editor.
+
+- **SCR01** The story can be told to a friend in five sentences without "wait, who?" `S`
+- **SCR02** We can say in one sentence who we root for and what they want `S`
+- **SCR03** What they want is something we could film: a thing, a person, a place, a time `S`
+- **SCR04** Something specific is lost if they fail, and we have seen it `S`
+- **SCR05** There is a reason it must happen now and not next week `S`
+- **SCR06** The main person makes the choice that decides the ending `S`
+- **SCR07** Every scene ends in a different situation from the one it began in `S`
+- **SCR08** No scene can be removed without another one breaking `S`
+- **SCR09** Each scene starts as late and ends as early as it can `S`
+- **SCR10** No two people could swap lines without anyone noticing `S`
+- **SCR11** Nobody explains something the other person already knows `S`
+- **SCR12** Nobody says what they feel when they could do something instead `S`
+- **SCR13** No two jokes in a row have the same shape `S`
+- **SCR14** Every joke comes from someone who means it seriously `S`
+- **SCR15** Every noticeable object is used at least twice `S`
+- **SCR16** Whatever saves or ruins someone at the end was seen early, doing something ordinary `S`
+- **SCR17** Each question a viewer would ask ("why don't they just leave?") has an answer on screen `S`
+- **SCR18** Something goes slightly wrong in every scene, for an ordinary reason `S`
+- **SCR19** The last scene answers the first `S`
+- **SCR20** Every line has been read aloud `S`
+- **SCR21** Each main person has a subject they keep coming back to `S` *level 2*
+- **SCR22** At least one important thing is never said, only seen `S` *level 2*
+- **SCR23** A person seen once still seems to have come from somewhere `S` *level 2*
+- **SCR24** The funniest and the saddest moments are close together `S` *level 2*
+- **SCR25** Someone who knows this work or place has read it and corrected it `S` *level 3*
+
+## Production (PRD)
+
+On a real set: Producer, line producer, production accountant.
+
+- **PRD01** Each place, crowd and object has a cost, and somebody in the story could have paid it `S`
+- **PRD02** The spending limit is written down with who agreed it and when `SB`
+- **PRD03** The cost of the next batch was told to the user before it was run `BF`
+- **PRD04** What was really spent is logged after every batch `BF`
+- **PRD05** The step before this one has a clear yes from the user `SCLPBFEX`
+- **PRD06** The hardest shot has been tested before the easy ones are made `CB`
+- **PRD07** The number of places, faces and night scenes fits what the tools can hold `SB`
+- **PRD08** One file says what is approved, dropped and still open `SCLPB`
+- **PRD09** Files are named by scene and shot, and the newest version is obvious `BF`
+- **PRD10** There is a cheaper version of every expensive shot `F` *level 2*
+- **PRD11** Today's picture or video model was picked by the user from a side-by-side test `CB`
+- **PRD12** A small sample was shown before the whole batch was made `CLPBF`
+- **PRD13** The user heard the whole script read aloud, with pictures, before saying yes to it `S`
+- **PRD14** An outside review was read, and each point was checked instead of obeyed `S`
+- **PRD15** What this film taught us was written into the skill `EX`
+
+## Research (RES)
+
+On a real set: Researcher, art department assistant, adviser.
+
+- **RES01** The user was asked what they remember of places and people like these `SLP`
+- **RES02** Every place has at least two real photographs behind it, also places seen for seconds `SLP`
+- **RES03** Every main costume has a real photograph of a working person behind it `P`
+- **RES04** Each reference has a source: archive, museum, newspaper, photographer or family album `SLPB`
+- **RES05** No reference is an AI picture passed off as an old photograph `SLPB`
+- **RES06** We know what people there earned, ate, sat on and complained about `SL`
+- **RES07** The way the job in the story is done was checked with someone who did it, or their account `S`
+- **RES08** Facts, guesses and inventions are kept in separate columns `SLP`
+- **RES09** For an invented place, its real parents (region and decade) are written down `SLP`
+- **RES10** References show ordinary days, not festivals, postcards or fashion `LP`
+- **RES11** At least one detail comes from a first-hand account and surprised us `SLP` *level 2*
+- **RES12** References include backs, feet, hands and the insides of things `P` *level 2*
+- **RES13** References show the same place in bad weather and at night `L` *level 2*
+- **RES14** Three independent sources agree on each detail seen in close-up `SLP` *level 3*
+- **RES15** We looked up what was really being made, sold or done there then, by whom and for how much `S`
+
+## Directing (DIR)
+
+On a real set: Director.
+
+- **DIR01** Each scene has one thing the audience must feel, written down `SB`
+- **DIR02** Each shot has one job, and we can say it `B`
+- **DIR03** Without sound, we can still tell who wants what `B`
+- **DIR04** The important person is the first thing the eye finds `B`
+- **DIR05** The reaction is on screen, not only the event `B`
+- **DIR06** Every person in the frame is doing something, also at the edges `BF`
+- **DIR07** The scene has a shape: where it is far, where it is close, and why it changes `B`
+- **DIR08** The most important moment has the simplest shot `B`
+- **DIR09** We know where everybody stands before we go close `BF`
+- **DIR10** Someone in the frame knows less than the audience, or more `B`
+- **DIR11** One shot in each scene is held a little longer than is comfortable `B` *level 2*
+- **DIR12** Something important happens partly out of frame `B` *level 2*
+- **DIR13** A shot from early in the film comes back changed `B` *level 2*
+- **DIR14** Every good supporting part is seen more than once `B`
+
+## Crowd and timing (ADB)
+
+On a real set: Assistant directors, crowd coordinator.
+
+- **ADB01** No two people in a crowd have the same face, clothes or pose `BF`
+- **ADB02** A crowd has different ages and builds, with children and old people where they would be `BF`
+- **ADB03** People in the background have their own errands and don't watch the main action unless they would `BF`
+- **ADB04** The number of people fits the place, hour and weather `BF`
+- **ADB05** The crowd is dressed for the same day and weather as the leads `BF`
+- **ADB06** People stand in uneven groups, not in rows or an even spread `BF`
+- **ADB07** Background people move at real walking speed and arrive somewhere `F`
+- **ADB08** A named number in the script (twelve people, forty seats) is roughly what we see `B`
+- **ADB09** The same extras don't appear in two places that can't be connected `BF`
+- **ADB10** One person in every crowd is bored, one is late, one looks the wrong way `B` *level 2*
+- **ADB11** People who know each other stand closer than people who don't `B` *level 2*
+
+## Casting (CAS)
+
+On a real set: Casting director.
+
+- **CAS01** The user chose each lead from two or three real choices `C`
+- **CAS02** The lead is somebody we want to look at for the whole film `C`
+- **CAS03** The face could play the first scene and the last `C`
+- **CAS04** Each face has a lookalike check with date and result in the project file `C`
+- **CAS05** Small parts and crowd faces near the camera were checked too `C`
+- **CAS06** No face mixes features that belong to one famous role `C`
+- **CAS07** The user was asked whether anyone reminds them of somebody `C`
+- **CAS08** Everyone can be told apart as a black shape: height, build, hair, hat `C`
+- **CAS09** People from one place look as if they come from there, and not all alike `C`
+- **CAS10** Families share something: ears, jaw, colouring, a way of standing `C`
+- **CAS11** Everyone looks their written age, not ten years younger `C`
+- **CAS12** Faces have something uneven: a nose, an eyebrow, a tooth, a scar `C`
+- **CAS13** Nobody is prettier than their life would allow `C`
+- **CAS14** There is a clear front view, side view and full length of each main person `C`
+- **CAS15** Each face shows what the person has done for work `C`
+- **CAS16** The supporting faces are more unusual than the lead `C` *level 2*
+- **CAS17** The face is built from three or more unrelated descriptions, never from "a mix of" actors `C` *level 3*
+
+## Performance (ACT)
+
+On a real set: Actors, movement and intimacy coaches.
+
+- **ACT01** The eyes look at a definite thing `BF`
+- **ACT02** Both eyes look at the same thing `BF`
+- **ACT03** The expression at the end of the shot isn't the one at the start `BF`
+- **ACT04** No expression is used twice by the same person in one scene `BF`
+- **ACT05** Hands are doing something specific, with a real grip and weight `BF`
+- **ACT06** The body agrees with the face: shoulders, feet and breath `BF`
+- **ACT07** Nobody poses or looks at the camera, unless the script says so `BF`
+- **ACT08** People listening are as alive as people talking `BF`
+- **ACT09** People touch their work and their tools like someone who does it every day `BF`
+- **ACT10** Strong feeling is held back until it can't be `BF`
+- **ACT11** People lean, scratch, shift their weight and swallow `BF`
+- **ACT12** Children behave like children, not small wise adults `BF`
+- **ACT13** Each person has one habit nobody mentions `BF` *level 2*
+- **ACT14** People start a movement, change their mind and do something else `BF` *level 2*
+- **ACT15** Tiredness grows during the day of the story `BF` *level 2*
+- **ACT16** Two people in a scene are never at the same energy `BF` *level 2*
+
+## Voice and speech (VOI)
+
+On a real set: Dialect coach, voice cast, dialogue replacement.
+
+- **VOI01** Every voice can be told from the others with eyes closed `SE`
+- **VOI02** Every word can be understood on a phone speaker `E`
+- **VOI03** Accents fit the person and are never the joke `E`
+- **VOI04** People speak at different speeds and don't wait politely for each other `E`
+- **VOI05** Breaths, hesitation and swallowed words are kept `E`
+- **VOI06** Lips match, or the dubbing is clearly on purpose `E`
+- **VOI07** The voice sounds as near as the face looks `E`
+- **VOI08** Someone outdoors in wind or far away speaks up `E`
+- **VOI09** A borrowed or copied voice has its owner's agreement `E`
+- **VOI10** Names of people and places are said the same way every time `E`
+- **VOI11** Voices change with cold, heat, dust, running and crying `E` *level 2*
+- **VOI12** A real person has recorded the lines that matter most `E` *level 2*
+- **VOI13** A narrator, if there is one, was cast like a part, from three voices `SE`
+
+## Locations (LOC)
+
+On a real set: Location manager, scout.
+
+- **LOC01** We know what this place is for when no film is being made `L`
+- **LOC02** We know who built it, from what, and who mends it `L`
+- **LOC03** There is an empty master picture of each place, approved `L`
+- **LOC04** There is a floor plan with doors, windows, sun and left and right `L`
+- **LOC05** Every other angle was made from the master and agrees with the plan `L`
+- **LOC06** The way in and out used by the actors exists `L`
+- **LOC07** What lies beyond the edge of the frame is known and is the same each time `LB`
+- **LOC08** The hills, sea or skyline behind the place never move `L`
+- **LOC09** The size of doors, steps and streets fits real people `L`
+- **LOC10** Something shows the place is used today: a bucket out, washing, a gate left open `L`
+- **LOC11** Nothing in the place contradicts the story `L`
+- **LOC12** The place isn't a postcard: three pretty things were removed `L`
+- **LOC13** A place we return to has changed a little `L` *level 2*
+- **LOC14** There are signs of people who aren't in the story `L` *level 2*
+- **LOC15** The place has a bad side, and we see it once `L` *level 2*
+
+## Weather and atmosphere (WEA)
+
+On a real set: Everybody; on set the first assistant director, special effects, costume and make-up.
+
+- **WEA01** Every scene has weather, temperature and an hour written down `SB`
+- **WEA02** With the background covered, we can still tell the weather from the people `SB`
+- **WEA03** In heat people sweat, squint, slow down and look for shade `BF`
+- **WEA04** Sweat sits where it really comes: lip, hairline, temples, back, under arms, under a hat band `BF`
+- **WEA05** In cold people hunch, redden, hide their hands and show breath `BF`
+- **WEA06** Wind blows hair, cloth, smoke, dust and plants the same way `BF`
+- **WEA07** Wet things stay wet for a believable time `BF`
+- **WEA08** Not everybody is affected equally `BF`
+- **WEA09** Shadows fit the hour in the script `BF`
+- **WEA10** Shadows fall the same way in one scene `BF`
+- **WEA11** The weather changes something in the story at least once `SB`
+- **WEA12** There is something in the air where there would be: dust, flies, smoke, steam, spray `BF`
+- **WEA13** The sky fits the light on the faces `BF`
+- **WEA14** The weather can be heard `SE`
+- **WEA15** The weather today shows what it was yesterday: puddles, cracked mud, burnt necks `B` *level 2*
+- **WEA16** People have prepared for the weather badly `B` *level 2*
+- **WEA17** The feeling of the scene and the weather sometimes disagree `B` *level 2*
+- **WEA18** Temperature is visible in animals, food, paint, metal and glass too `B` *level 3*
+
+## Continuity (CON)
+
+On a real set: Script supervisor.
+
+- **CON01** Each scene has a story day, a time and what happened just before `S`
+- **CON02** The same hand holds the same thing across a cut `B`
+- **CON03** Drinks, food, candles, cigarettes and ice go down, never up `B`
+- **CON04** People look the right way at each other across a cut `B`
+- **CON05** People and vehicles keep their direction across cuts, or we see them turn `B`
+- **CON06** The camera stays on one side of two people talking, or crosses on purpose `B`
+- **CON07** Hats, collars, sleeves, buttons and hair match across a cut `B`
+- **CON08** Dirt, sweat, wounds and tears match across a cut and only get worse with a reason `B`
+- **CON09** Clocks, dials, sun and shadows agree with the story time `B`
+- **CON10** Objects on tables stay where they were put `B`
+- **CON11** Doors, windows and curtains stay open or shut `B`
+- **CON12** Nobody knows something before they learn it `B`
+- **CON13** People who are in the scene are still in the scene, somewhere `B`
+- **CON14** Weather and wind match across a cut `B`
+- **CON15** A person's position in the wide shot is the same in the close shot `B`
+- **CON16** The number of things we can count stays the same `B`
+- **CON17** Numbers said aloud agree with each other and with the picture `SB`
+- **CON18** Every shot has been laid next to the one before and the one after `B`
+- **CON19** The energy and speed of people match across a cut `E`
+- **CON20** Injuries, tiredness and tan last as long as they would `B` *level 2*
+- **CON21** What someone picked up in one scene is still in the pocket in the next `B` *level 2*
+- **CON22** Every shot has a log line: scene, day, people, clothes, props, side, light, lens, file `BF`
+- **CON23** Every line and action in the script was filmed, or its loss was agreed `E`
+
+## Production design and building (DES)
+
+On a real set: Production designer, art director, construction, scenic painters.
+
+- **DES01** Each place has its own small range of colours `L`
+- **DES02** Walls, floors and ceilings are made of something we could name `L`
+- **DES03** Buildings are uneven: roof lines sag, corners aren't square `L`
+- **DES04** Plaster is missing where it would be: at the foot of walls, under windows, by the door `L`
+- **DES05** Repairs are visible and in a colour that nearly matches `L`
+- **DES06** Neighbouring buildings differ in height, age, windows and care `L`
+- **DES07** Paint is worn where hands, feet, carts and rain touch it `L`
+- **DES08** Wires, pipes, gutters, nails and hooks are there, as cheap as they would be `L`
+- **DES09** Walls have thickness, seen at doors and windows `L`
+- **DES10** Nothing repeats: planks, bricks, windows and tiles aren't copies `L`
+- **DES11** Something half finished or broken has been left that way for years `L`
+- **DES12** A film set inside a film looks like planks from behind and good only from the front `L`
+- **DES13** Inside and outside of one building fit each other `L`
+- **DES14** Rooms show what they were before `L` *level 2*
+- **DES15** The poorest thing in the room is near the richest `L` *level 2*
+- **DES16** Dirt has layers: old and dark in corners, new and pale where people walk `L` *level 2*
+- **DES17** Each wall can tell what happened to it over twenty years `L` *level 3*
+- **DES18** Paint and ageing were judged in the picture, at the size it will be seen, not from the prompt `LB`
+
+## Set decoration (DEC)
+
+On a real set: Set decorator, dressers, buyer.
+
+- **DEC01** Furniture was bought at different times by people with little or much money `LB`
+- **DEC02** The things in a room tell us who lives there before they come in `LB`
+- **DEC03** Things are where people would put them, not where they look nice `LB`
+- **DEC04** There is an ordinary mess that belongs to this job or family `LB`
+- **DEC05** Curtains, cloth and carpets are faded on the side of the sun `LB`
+- **DEC06** Lamps that are lit have a cable, oil or gas `LB`
+- **DEC07** Pictures and calendars on walls fit the time, faith and money of the owner `LB`
+- **DEC08** Benches and chairs differ and are worn at the edges `LB`
+- **DEC09** Food is what people there eat, in the amount they can afford `LB`
+- **DEC10** Nothing has been put in only to fill a gap `LB`
+- **DEC11** Something in the room belonged to someone who is gone `LB` *level 2*
+- **DEC12** Tidy people and untidy people share a room, and it shows `LB` *level 2*
+- **DEC13** There is rubbish, and it is the right rubbish for the year `LB` *level 2*
+- **DEC14** There is an approved picture of the finished room without people, used for every shot in it `LB`
+
+## Props (PRO)
+
+On a real set: Props master, standby props.
+
+- **PRO01** Every prop is on the set-up and pay-off table `P`
+- **PRO02** Each prop has an owner and a reason to be there apart from the plot `P`
+- **PRO03** It existed then, in that shape and material `P`
+- **PRO04** This person could afford it, or we know how they got it `P`
+- **PRO05** It is worn where hands hold it `P`
+- **PRO06** It has the right size next to a hand `P`
+- **PRO07** It has weight: arms, wrists and pockets show it `P`
+- **PRO08** It works as we see it work `PB`
+- **PRO09** It is the same object in every shot: size, colour, damage `PB`
+- **PRO10** Its state in each scene is written down: full, wet, broken, missing `PB`
+- **PRO11** People hold it the way someone holds it who owns one `PB`
+- **PRO12** No extra objects were added by the model `PB`
+- **PRO13** Money, papers and coins are right for the place, and not real notes from elsewhere `PB`
+- **PRO14** It has been mended once `P` *level 2*
+- **PRO15** Two people use the same kind of thing differently `P` *level 2*
+- **PRO16** The cheap version is used where the poor person would have the cheap version `P` *level 2*
+- **PRO17** Between two takes or versions of a shot, everything is back where it started `B`
+- **PRO18** Broken, eaten or spilled things have a picture for each state `PB`
+
+## Signs, letters and printed things (GRA)
+
+On a real set: Graphic designer.
+
+- **GRA01** Every readable word is spelled right and in the right language `PB`
+- **GRA02** Signs look painted or printed by the methods of the time `PB`
+- **GRA03** A sign written by hand has uneven letters, planned badly `PB`
+- **GRA04** Posters are stuck over older posters, with torn corners `PB`
+- **GRA05** Handwriting fits the person, and is the same each time `PB`
+- **GRA06** No real brand, logo or company name appears by accident `PB`
+- **GRA07** Letters and forms have folds, stains and the right dates or none `PB`
+- **GRA08** Nonsense lettering made by the model has been painted out `PB`
+- **GRA09** Titles and signs inside the story are drawn in the edit or by hand, not left to the model `PB`
+- **GRA10** Someone has scribbled on something `P` *level 2*
+- **GRA11** Sun and rain have reached the signs that hang outside `P` *level 2*
+
+## Vehicles (VEH)
+
+On a real set: Picture vehicles coordinator.
+
+- **VEH01** Every vehicle existed by that year, in that country `PB`
+- **VEH02** The mix of ages is right: some new, most a few years old, a few ancient `PB`
+- **VEH03** No two vehicles near the camera are the same model and colour `PB`
+- **VEH04** Types are mixed: vans, carts, lorries, motorbikes, bicycles, small and large cars `PB`
+- **VEH05** They are dirty in the right places: sills, wheels, back window `PB`
+- **VEH06** They have dents, odd panels, missing trim, loads and people's things in them `PB`
+- **VEH07** They are parked by people: crooked, too close, doors open `PB`
+- **VEH08** Number plates belong to the place, or can't be read `PB`
+- **VEH09** Wheels, mirrors, lamps and doors are complete and on the right side `PB`
+- **VEH10** Wheels turn at the speed of the car, and dust or spray comes from them `F`
+- **VEH11** The car fits the owner's job, family and vanity `P` *level 2*
+
+## Ground and plants (GRE)
+
+On a real set: Greens department.
+
+- **GRE01** Plants grow in that region and season `LB`
+- **GRE02** The ground has the right colour and grain, the same in every shot `LB`
+- **GRE03** There are footprints, wheel marks and droppings where there would be `LB`
+- **GRE04** Grass and weeds grow where nobody walks, not where everybody does `LB`
+- **GRE05** Dry places look dry and wet places wet, down to the plants `LB`
+- **GRE06** Soil is thrown up on the lowest part of walls, posts and shoes `LB`
+- **GRE07** Stones and tufts aren't copies of each other `LB`
+- **GRE08** The ground tells which way people usually go `LB` *level 2*
+- **GRE09** Something is growing out of a wall `LB` *level 2*
+
+## Animals (ANI)
+
+On a real set: Animal wranglers.
+
+- **ANI01** Every animal has the right number of legs, joints and ears, bending the right way `CPB`
+- **ANI02** The same animal has the same colour, marks and size in every shot `CPB`
+- **ANI03** Harness, saddle, bridle and halter are right, complete and only there when the story says `CPB`
+- **ANI04** Animals do what animals do: shift, flick, chew, ignore people `BF`
+- **ANI05** People handle the animal like someone who knows it, or is afraid of it `BF`
+- **ANI06** The animal reacts to noise, heat and strangers `BF`
+- **ANI07** Working animals look worked: dusty coat, rubbed patches, uneven mane `B`
+- **ANI08** Nobody stands where a real animal would kick them, unless the scene is about that `BF`
+- **ANI09** There are strays, birds and insects that nobody invited `BF` *level 2*
+- **ANI10** The animal has moods across the film `BF` *level 2*
+
+## Weapons (ARM)
+
+On a real set: Armourer.
+
+- **ARM01** The weapon is right for the year, the country and the person's money `P`
+- **ARM02** It is the same weapon, held the same way, in every shot `PB`
+- **ARM03** Grip, trigger finger and stance are what this person would know `PB`
+- **ARM04** A shot has smoke, noise and a push of the hand, in believable amounts `F`
+- **ARM05** People nearby react to the bang at the right moment, and animals too `FE`
+- **ARM06** A toy or stage weapon in the story looks like one `P`
+- **ARM07** Violence is no closer or bloodier than the film needs, and fits where it will be shown `SBX`
+
+## Costume (COS)
+
+On a real set: Costume designer, costume standby.
+
+- **COS01** Each person has one outfit per story day, written down piece by piece `P`
+- **COS02** Each garment has a name, a cloth and a way it closes, from the right years `P`
+- **COS03** Clothes fit the way they did then, and as badly as this person's would `P`
+- **COS04** The clothes suit the work: aprons, rolled sleeves, tied trousers, covered heads `P`
+- **COS05** The poor wear few clothes often, and the rich many `P`
+- **COS06** People of different ages wear clothes from different years `P`
+- **COS07** Shoes are right, worn down, and suitable for the ground `P`
+- **COS08** There is something underneath: vests, braces, slips, and their lines show `P`
+- **COS09** Pockets have things in them `P`
+- **COS10** Hats have been on that head for years `P`
+- **COS11** Colours are what dye, sun and washing would leave `P`
+- **COS12** A costume inside the story looks home-made if somebody made it at home `P`
+- **COS13** Clothes tell people apart at a distance `P`
+- **COS14** What the script says is taken off, put on or wet is so in the picture `PB`
+- **COS15** Nothing modern: zips, elastic, logos, bright white cotton, synthetic shine `PB`
+- **COS16** Something is borrowed, inherited or too big `P` *level 2*
+- **COS17** One person cares about clothes and one doesn't `P` *level 2*
+- **COS18** Each costume could be put on, piece by piece, by a real person `P` *level 3*
+
+## Costume wear and dirt (BRK)
+
+On a real set: Breakdown artist.
+
+- **BRK01** Elbows, knees, seat and cuffs are worn more than the rest `PB`
+- **BRK02** Cloth is faded on shoulders and hat, and darker in seams and under collars `PB`
+- **BRK03** Collars and hat bands are stained by skin `PB`
+- **BRK04** Dust goes from the ground up, thickest at the hem `PB`
+- **BRK05** Creases sit at the elbow, behind the knee and where the person sits `PB`
+- **BRK06** Damage has a cause we could name `PB`
+- **BRK07** Mending is by hand, with the thread they had, and not decorative `PB`
+- **BRK08** At least one button, lace or hem is missing or doesn't match `PB`
+- **BRK09** Wear isn't the same on both sides `PB`
+- **BRK10** Two people's clothes are never worn in the same way `PB`
+- **BRK11** Sweat and wet marks have edges, and dry with a line `PB`
+- **BRK12** The clothes get dirtier through the story, unless someone washes them `PB`
+- **BRK13** You can tell which hand they use from the wear `PB` *level 2*
+- **BRK14** Yesterday's meal, paint or grease is still there `PB` *level 2*
+- **BRK15** Wear seen in a close-up has been worked out in more detail than wear seen in a crowd `PB`
+- **BRK16** Shoes, belts, bags and hats are as worn as the clothes `PB`
+
+## Hair (HAI)
+
+On a real set: Hair designer, barber.
+
+- **HAI01** The haircut existed then, and this person could have got it where they live `CB`
+- **HAI02** Hair looks as if it was cut some weeks ago `CB`
+- **HAI03** Hair has been slept on, sweated in, blown about or worn under a hat `CB`
+- **HAI04** Grey comes at the temples, beard and chin first, and unevenly `CB`
+- **HAI05** Beards have patches, whorls and a rough edge `CB`
+- **HAI06** The hairline is real: thin places, baby hairs, a bald spot `CB`
+- **HAI07** Hair colour, length and parting match in every shot `CB`
+- **HAI08** Hair reacts to water and wind `CB`
+- **HAI09** A wig in the story looks like the wig they could afford `CB`
+- **HAI10** Eyebrows, ears, nostrils and arms have hair too `CB` *level 2*
+- **HAI11** People in one village have been to the same barber `CB` *level 2*
+
+## Skin and make-up (MUA)
+
+On a real set: Make-up artist, prosthetics.
+
+- **MUA01** Skin has pores, seen in every close-up `CB`
+- **MUA02** Skin colour is uneven: nose, ears, neck, eyelids, knuckles `CB`
+- **MUA03** There are moles, veins, spots, small scars, dry lips `CB`
+- **MUA04** The tan stops where the clothes and hat were `CB`
+- **MUA05** Lines follow the way this face moves `CB`
+- **MUA06** Older skin is loose where it would be: eyelids, neck, hands `CB`
+- **MUA07** Hands and neck are the same age and life as the face `CB`
+- **MUA08** Teeth are the teeth of that time and income `CB`
+- **MUA09** Eyes have small veins, wet edges and one clear light in them `CB`
+- **MUA10** Fingernails are used, broken or dirty where the work is `CB`
+- **MUA11** Nobody wears make-up the person wouldn't wear `CB`
+- **MUA12** Shine is sweat or grease in the right places, not plastic all over `CB`
+- **MUA13** Women, children and older people are checked twice for smoothing `CB`
+- **MUA14** You can see how the person slept `CB` *level 2*
+- **MUA15** Skin changes during the story: burn, dirt, dryness `CB` *level 2*
+- **MUA16** Skin still holds when the face is enlarged to fill the screen `CB` *level 3*
+
+## Anatomy (BOD)
+
+On a real set: Nobody on a real set needs this. AI does.
+
+- **BOD01** Each hand has five fingers of the right length, bending the right way `CBF`
+- **BOD02** Ears are round at the top, level with eyes and nose, and match each other `CBF`
+- **BOD03** Pupils are round, equal, and look the same way `CBF`
+- **BOD04** Teeth are separate, in rows, and the right number `CBF`
+- **BOD05** Arms and legs belong to somebody and are the right length `CBF`
+- **BOD06** Necks, shoulders and heads are in proportion `CBF`
+- **BOD07** Nobody appears twice in one picture `CBF`
+- **BOD08** Feet stand on the ground and carry weight `CBF`
+- **BOD09** The same bones in every picture: skull, jaw, nose, eye distance `CBF`
+- **BOD10** The same age in every picture, in every light `CBF`
+- **BOD11** Dressed up or disguised, it is still clearly the same person `CBF`
+- **BOD12** People's sizes compared with each other stay the same `CBF`
+- **BOD13** Things that touch really touch: hand and cup, back and chair `CBF`
+- **BOD14** Nothing melts, merges, appears or disappears while it moves `F`
+
+## Camera (CAM)
+
+On a real set: Director of photography, operator, focus puller.
+
+- **CAM01** The picture shape is the same all through, or changes for a reason `B`
+- **CAM02** Each shot could be taken by a real camera standing somewhere real `B`
+- **CAM03** The lens fits the film's time, and is the same kind through a scene `B`
+- **CAM04** What is sharp is what matters `B`
+- **CAM05** Background blur is believable for the distance, also at hair and hat edges `B`
+- **CAM06** There are wide, middle and close shots, never three of one size in a row `B`
+- **CAM07** Extra-wide shots are there, with people small in the place `B`
+- **CAM08** Close cut-ins of hands and objects are plain and well chosen `B`
+- **CAM09** Heads have the right space above and in front `B`
+- **CAM10** Lines that should be upright are upright, or lean on purpose `B`
+- **CAM11** Something is sometimes in the way, or cut off by the edge `B`
+- **CAM12** Faces are large enough to read on a phone `B`
+- **CAM13** The horizon is where it was in the last shot `B`
+- **CAM14** A few frames are a little wrong, as if caught in time `B` *level 2*
+- **CAM15** There is something close, something middle and something far `B` *level 2*
+- **CAM16** The height of the camera means something `B` *level 2*
+- **CAM17** Camera height, distance and lens are written down, so the reverse shot can match `BF`
+
+## Camera movement (GRI)
+
+On a real set: Grips.
+
+- **GRI01** One movement per shot, or none `F`
+- **GRI02** It starts and stops for a reason in the scene `F`
+- **GRI03** It moves as a thing with weight would `F`
+- **GRI04** Shake is so small nobody mentions it `F`
+- **GRI05** Near and far things move past each other correctly `F`
+- **GRI06** Movement is at real speed `F`
+- **GRI07** Some scenes have no movement at all `F` *level 2*
+
+## Light (LIG)
+
+On a real set: Gaffer, electricians.
+
+- **LIG01** Every light in the picture comes from something real we could point at `B`
+- **LIG02** The light comes from the same side all through a scene `B`
+- **LIG03** Hard sun gives hard shadows, cloud gives soft ones `B`
+- **LIG04** Everything that stands has a shadow that touches it `B`
+- **LIG05** Hats, noses and porches throw shadows on faces, and faces can still be read `B`
+- **LIG06** There is detail in the whitest shirt and the darkest corner `B`
+- **LIG07** Night is dark, with a reason for each bright place `B`
+- **LIG08** Lamps light what is near them and leave the rest `B`
+- **LIG09** No glow around people without a reason `B`
+- **LIG10** Colour of light fits its source: sun, oil lamp, bulb, screen `B`
+- **LIG11** Eyes have one believable reflection `B`
+- **LIG12** Light changes a little during a long scene `B` *level 2*
+- **LIG13** Someone is badly lit, because of where they stand `B` *level 2*
+
+## Physical effects (SPF)
+
+On a real set: Special effects.
+
+- **SPF01** Smoke, steam, dust, water and fire move with the wind and gravity `BF`
+- **SPF02** They leave something behind: wet, ash, a mark `BF`
+- **SPF03** Dust rises where something touched the ground, and settles `BF`
+- **SPF04** Breath, rain and spray are the right size next to people `BF`
+- **SPF05** Things that break do so where they were weak `BF`
+- **SPF06** The effect is a little smaller than expected `BF` *level 2*
+
+## Stunts and safety (STU)
+
+On a real set: Stunt coordinator, safety officer.
+
+- **STU01** Falls, fights and rides could be done by a real person of that age `SBF`
+- **STU02** Bodies fall with weight, and land before they stop `F`
+- **STU03** People get up slowly, dusty and a bit surprised `F`
+- **STU04** Danger is prepared: we see the height, the distance or the speed first `SB`
+- **STU05** Nothing shows a viewer how to hurt themselves or others `SBX`
+- **STU06** Children are never shown in a way that is unsafe or unsuitable `SCBX`
+- **STU07** A stunt inside the story looks rehearsed, and a real fall doesn't `F` *level 2*
+
+## Computer faults (VFX)
+
+On a real set: Visual effects supervisor.
+
+- **VFX01** No text, watermark or sign of the tool is in the picture `BF`
+- **VFX02** Edges of hair, hats, wires and spokes are clean and complete `BF`
+- **VFX03** Patterns on cloth, brick and leaves don't swim or repeat `BF`
+- **VFX04** Reflections and shadows show the same scene `BF`
+- **VFX05** Straight things go on straight behind a person `BF`
+- **VFX06** Far faces and hands are at least people `BF`
+- **VFX07** No part has the smooth, evenly sharp look of a computer picture `BF`
+- **VFX08** Every picture was checked at full size, in quarters, before it was shown `BF`
+- **VFX09** A fault found once was looked for in every other picture `BF`
+- **VFX10** The first and last frame of each clip are clean `F`
+- **VFX11** Added things have the grain, blur and colour of the rest `F` *level 2*
+
+## Editing (EDT)
+
+On a real set: Editor, assistant editor.
+
+- **EDT01** Each cut gives something new: a fact, a face, a place, a feeling `E`
+- **EDT02** We cut on movement or on a look, not at the end of a sentence every time `E`
+- **EDT03** No shot stays after its job is done `E`
+- **EDT04** Extra-wide shots stay about three seconds, long enough to find the person `E`
+- **EDT05** Nothing is slowed down to fill time `E`
+- **EDT06** One frame rate from start to finish `E`
+- **EDT07** The joke gets its pause, and no more `E`
+- **EDT08** There are no flash frames, jumps, black gaps or frozen ends `E`
+- **EDT09** We always know where and when we are within two seconds `E`
+- **EDT10** Every scene in the script is in the film, or was cut on purpose `E`
+- **EDT11** The film was watched once from start to end without stopping `E`
+- **EDT12** Someone who hasn't read the script told us the story back `E`
+- **EDT13** The film was watched once without sound, and once with eyes closed `E` *level 2*
+- **EDT14** The best shot was cut because it slowed the film, or we can say why not `E` *level 2*
+
+## Sound (SND)
+
+On a real set: Sound designer, foley, mixer.
+
+- **SND01** Everything we see touch something makes a sound `E`
+- **SND02** Each place has a constant background of its own `E`
+- **SND03** There is one sound only this place has `E`
+- **SND04** Footsteps fit the shoe, the ground and the person's weight `E`
+- **SND05** Clothes, tools and harness are heard in close-ups `E`
+- **SND06** Distance and room size can be heard `E`
+- **SND07** Sounds from outside the frame make the place bigger `E`
+- **SND08** Loud things are loud and quiet things quiet, but nothing hurts `E`
+- **SND09** Speech is always clearer than what is under it `E`
+- **SND10** The last minute is as clear as the first `E`
+- **SND11** No sound stops dead at a cut unless we mean it `E`
+- **SND12** Old films inside the film sound like old films `E`
+- **SND13** There is real silence once `E` *level 2*
+- **SND14** A sound tells us something before the picture does `E` *level 2*
+- **SND15** Sounds were recorded or chosen for this film, not the usual library ones `E` *level 2*
+- **SND16** Under every line of speech there is the quiet sound of that room or street, without holes `E`
+- **SND17** Clicks, hums, hiss and machine sounds nobody meant are gone `E`
+- **SND18** Sound and picture are in time at the start, in the middle and at the end `E`
+
+## Music (MUS)
+
+On a real set: Composer, music supervisor.
+
+- **MUS01** We can say what the music does in each scene `E`
+- **MUS02** Scenes that work without music have none `E`
+- **MUS03** It fits the time, place and money of the story `E`
+- **MUS04** It doesn't tell us what to feel before the scene does `E`
+- **MUS05** It starts and ends at a moment, not at a scene border `E`
+- **MUS06** It has a tune or sound we could recognise again `E`
+- **MUS07** We have the right to use it, in writing `E`
+- **MUS08** Music heard by the people in the scene comes from something we see `E` *level 2*
+- **MUS09** The theme comes back changed `E` *level 2*
+
+## Colour and finish (COL)
+
+On a real set: Colourist.
+
+- **COL01** Shots in one scene match in brightness and colour `E`
+- **COL02** Skin looks like skin in every shot `E`
+- **COL03** The look is the same strength all through `E`
+- **COL04** The film is clean: no added dirt, scratches or heavy grain `E`
+- **COL05** It isn't redder, yellower or bluer than the user approved `E`
+- **COL06** Dark scenes can be seen on a phone in daylight `E`
+- **COL07** It was compared with a real film or photograph of the time `E`
+- **COL08** Each world or day in the story has its own slight difference `E` *level 2*
+
+## Titles (TIT)
+
+On a real set: Title designer.
+
+- **TIT01** Every title has an idea of its own that belongs to this film `E`
+- **TIT02** It can be read twice in the time it stays `E`
+- **TIT03** Spelling, names and accents are right `E`
+- **TIT04** Letters are complete, not cut off, on every screen shape `E`
+- **TIT05** Titles inside the story look made by people in the story `E`
+- **TIT06** Subtitles are timed to the speech and easy to read `E`
+- **TIT07** A title is part of the joke or the story `E` *level 2*
+
+## Finishing and files (PST)
+
+On a real set: Post-production supervisor, assistant editor.
+
+- **PST01** There is one current version, and its number is in the file name `E`
+- **PST02** Every source clip, voice, sound and project file is kept in two places `E`
+- **PST03** After any late change, the whole film was watched again, not only the change `E`
+- **PST04** Size, frame rate, loudness and length are what the place of showing asks for `E`
+- **PST05** A version without music and speech, and one without titles, can be made `E`
+- **PST06** The finished file was opened from where it was saved, and played to the end `EX`
+
+## Release (REL)
+
+On a real set: Distributor, legal clearance.
+
+- **REL01** The title, names and places were searched and don't belong to someone else's film, firm or real person `SX`
+- **REL02** Nobody looks or sounds like a real person who hasn't agreed `CX`
+- **REL03** The terms of every tool allow this use, read on the day `X`
+- **REL04** Every sound, picture, font and piece of music has a licence on file `EX`
+- **REL05** The description says nothing that promises another film or famous name `X`
+- **REL06** The platform's rule on AI films was read and followed `X`
+- **REL07** The user has seen the exact file that goes out, and said yes `X`
+- **REL08** The poster and first picture are true to the film `X`
+- **REL09** Credits name the people who worked on it, and the tools used `X`
+- **REL10** The film was checked on a phone, a laptop and a television `X` *level 2*
+
