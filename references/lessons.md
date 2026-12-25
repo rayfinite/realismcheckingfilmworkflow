@@ -2,6 +2,17 @@
 
 Newest first. Each line: what went wrong, what we do now, where it lives. When a film teaches something new, add a line here, change the step it belongs to, and offer the user the updated skill. If a lesson is already in the skill and was simply skipped, say so here too: that is a sign the step needs to be harder to skip.
 
+## 25 December 2026: smooth skin, a modern haircut and money
+
+| What happened | Now | Where |
+|---|---|---|
+| Three faces passed the checklist, and the user asked why the skin was so smooth and fake | The meter can't see smoothness. Lay the face beside real ones | `realism.md` |
+| The script said "orange hair", so the hair came out like paint, with eyebrows to match | A colour word becomes real hair of that age: faded, several tones, grey, pale brows | HAI lines |
+| The cut was today's: cropped sides and a tuft. The user saw it at once | Dated pictures for hair, as for clothes, before drawing | HAI lines |
+| Twenty paid pictures went into one supporting part, because drawing came before research | Research and free tools first. One test picture. Say the number and the price before each order | PRD lines |
+| An order that broke off was called "not charged". It had been | Read the service's whole record, not a filtered one | PRD lines |
+| The image search named one actor twice. It was written in the file and not said. The user picked that face, then saw the likeness himself | Any name that comes up twice is told to the user in the message | CAS lines |
+
 ## End of December 2026: the clothes, the matching and the movement
 
 | What happened | Now | Where |

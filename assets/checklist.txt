@@ -42,6 +42,8 @@ CLPBF|1|A small sample was shown before the whole batch was made
 S|1|The user heard the whole script read aloud, with pictures, before saying yes to it
 S|1|An outside review was read, and each point was checked instead of obeyed
 EX|1|What this film taught us was written into the skill
+CLPBF|1|Free tools and free research came first, and before every paid order the user was told how many pictures and what they cost
+CLPBF|1|After an order that broke off, the full record of the service was read before anything was ordered again
 @RES|Research|Researcher, art department assistant, adviser
 SLP|1|The user was asked what they remember of places and people like these
 SLP|1|Every place has at least two real photographs behind it, also places seen for seconds
@@ -105,6 +107,7 @@ C|2|The supporting faces are more unusual than the lead
 C|3|The face is built from three or more unrelated descriptions, never from "a mix of" actors
 CB|1|The script was searched for every line about this person's face, hands, clothes and habits, and the picture agrees
 C|1|The face was seen in at least six ways before it was approved: front, side, full length, laughing, in bad weather, in costume
+CB|1|Every name that came up twice in the image search was told to the user in the message itself, not only in the file
 @ACT|Performance|Actors, movement and intimacy coaches
 BF|1|The eyes look at a definite thing
 BF|1|Both eyes look at the same thing
@@ -390,6 +393,8 @@ CB|1|Hair reacts to water and wind
 CB|1|A wig in the story looks like the wig they could afford
 CB|2|Eyebrows, ears, nostrils and arms have hair too
 CB|2|People in one village have been to the same barber
+CB|1|The way he wears his hair comes from dated pictures of men or women of that age and money, not from today's barber
+CB|1|A colour word in the script was turned into real hair of that age: faded, several tones, grey first at the temples, brows paler
 @MUA|Skin and make-up|Make-up artist, prosthetics
 CB|1|Skin texture fits the distance: pores only on the nose and inner cheeks, and only very near; no tiny wrinkles all over, like leather
 CB|1|Skin colour is uneven: nose, ears, neck, eyelids, knuckles
@@ -407,6 +412,8 @@ CB|1|Women, children and older people are checked twice for smoothing
 CB|2|You can see how the person slept
 CB|2|Skin changes during the story: burn, dirt, dryness
 CB|3|Skin still holds when the face is enlarged to fill the screen
+CB|1|Laid beside a real face of the same age at the same size, cheeks and forehead aren't emptier: there is beard shadow, red, brown and pale in one face, and lines where it folds
+CB|1|No good number was taken as proof of real skin: the meter finds carved faces, but smooth ones pass it
 @EYE|Eyes and ears|Actor, director of photography and make-up artist together
 CB|1|A close-up of this person's eyes and one of the ear were made and approved, and every later picture uses them as a reference
 CBF|1|Both eyes reflect the same thing, in the same place and shape, and it is something that is really there: sky, window, lamp, fire

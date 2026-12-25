@@ -1,4 +1,4 @@
-# Director's notes: 61 things a filmmaker had to say out loud
+# Director's notes: 64 things a filmmaker had to say out loud
 
 A working filmmaker gave these notes while rejecting and approving AI films. Each one was said because something on screen was wrong. Read them before starting a film: they show what a trained eye sees first. The user of this skill may have other tastes. Where they say something different, follow them and write it in the project file.
 
@@ -96,3 +96,6 @@ A working filmmaker gave these notes while rejecting and approving AI films. Eac
 | 59 | The costumes look fake, and I don't see the skill applied to the picture | Clothes from dated photographs, one locked outfit; no picture without a filled-in sheet. `costumes.md` | COS19 to COS24, BRK17, BRK18 |
 | 60 | We have to study how people move, the same way | Weight, order, speed, what settles; strips of frames. `movement.md` | MOV01 to MOV29 |
 | 61 | All pictures must match and not distort from frame to frame | Everything drawn from locked masters, parts laid side by side. `matching.md` | CON24 to CON26, VFX12 to VFX15 |
+| 62 | Even after the checklist the skin is smooth and looks fake | Beside real faces, by eye; the number proves nothing. `realism.md` | MUA17, MUA18 |
+| 63 | Why is the hair that colour? That style wasn't known then | Dated pictures for hair, real colours of that age | HAI12, HAI13 |
+| 64 | Money was wasted on pictures made without proper checks | Free tools and research first, one test, number and price before each order | PRD16, PRD17 |

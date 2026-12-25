@@ -2,7 +2,7 @@
 
 Made by `scripts/checklist.py md` from `assets/checklist.txt`. Change that file, not this one.
 
-40 departments. Level 1, the bare minimum: 493 lines. With level 2, more real: 577. With level 3, as real as possible: 587.
+40 departments. Level 1, the bare minimum: 500 lines. With level 2, more real: 584. With level 3, as real as possible: 594.
 
 ## How to use it
 
@@ -66,6 +66,8 @@ On a real set: Producer, line producer, production accountant.
 - **PRD13** The user heard the whole script read aloud, with pictures, before saying yes to it `S`
 - **PRD14** An outside review was read, and each point was checked instead of obeyed `S`
 - **PRD15** What this film taught us was written into the skill `EX`
+- **PRD16** Free tools and free research came first, and before every paid order the user was told how many pictures and what they cost `CLPBF`
+- **PRD17** After an order that broke off, the full record of the service was read before anything was ordered again `CLPBF`
 
 ## Research (RES)
 
@@ -145,6 +147,7 @@ On a real set: Casting director.
 - **CAS17** The face is built from three or more unrelated descriptions, never from "a mix of" actors `C` *level 3*
 - **CAS18** The script was searched for every line about this person's face, hands, clothes and habits, and the picture agrees `CB`
 - **CAS19** The face was seen in at least six ways before it was approved: front, side, full length, laughing, in bad weather, in costume `C`
+- **CAS20** Every name that came up twice in the image search was told to the user in the message itself, not only in the file `CB`
 
 ## Performance (ACT)
 
@@ -498,6 +501,8 @@ On a real set: Hair designer, barber.
 - **HAI09** A wig in the story looks like the wig they could afford `CB`
 - **HAI10** Eyebrows, ears, nostrils and arms have hair too `CB` *level 2*
 - **HAI11** People in one village have been to the same barber `CB` *level 2*
+- **HAI12** The way he wears his hair comes from dated pictures of men or women of that age and money, not from today's barber `CB`
+- **HAI13** A colour word in the script was turned into real hair of that age: faded, several tones, grey first at the temples, brows paler `CB`
 
 ## Skin and make-up (MUA)
 
@@ -519,6 +524,8 @@ On a real set: Make-up artist, prosthetics.
 - **MUA14** You can see how the person slept `CB` *level 2*
 - **MUA15** Skin changes during the story: burn, dirt, dryness `CB` *level 2*
 - **MUA16** Skin still holds when the face is enlarged to fill the screen `CB` *level 3*
+- **MUA17** Laid beside a real face of the same age at the same size, cheeks and forehead aren't emptier: there is beard shadow, red, brown and pale in one face, and lines where it folds `CB`
+- **MUA18** No good number was taken as proof of real skin: the meter finds carved faces, but smooth ones pass it `CB`
 
 ## Eyes and ears (EYE)
 

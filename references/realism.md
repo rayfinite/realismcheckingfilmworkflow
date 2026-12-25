@@ -48,6 +48,16 @@ Accept about one picture in two. Each redraw costs cents, and a wrong master cos
 
 Use your own real photographs, because lenses, film and age change the numbers. A beard, rain or grain raises the detail; blur lowers it. If a picture only passes after blurring or heavy grain, the picture is wrong: draw it again. Grain goes on last and lightly, more in the shadows than in the highlights.
 
+## What the meter can't see
+
+A user looked at three faces that had passed and asked why the skin was so smooth and fake. He was right, and the meter had said they were fine. We then measured detail in five sizes, with and without film grain, plus shine, beard shadow and colour spread, on 30 real men and our own faces. No number told them apart: a real man in soft light scores as low as a waxy one. So the meter only finds faces that are too carved. Smoothness has to be seen:
+
+- Put the face beside three real ones of the same age, cut to the same size. Look at the cheeks, forehead and jaw first.
+- Real faces have several colours at once: red nose and ears, a paler forehead, brown spots, grey where the beard grows. A single peach tone from ear to ear is the sign.
+- Real light leaves shadows with edges. Even light over the whole face looks like powder.
+
+What fixed it: hard sun from one side, every colour of the face named with its place, beard shadow, a closer frame so the face has more pixels, and the old face given to the model as a **black and white cut without hair**. The model then takes the bones and has to find new skin and hair colours.
+
 ## Traps
 - "Pale-brown spots" came out *lighter* than the skin. Say darker or lighter **than what**.
 - A list of eight signs of tiredness gave an eye infection; three clear brown spots gave a leopard. Name **one or two** signs, softly, and say what he is *not*: "healthy, only worn out".
