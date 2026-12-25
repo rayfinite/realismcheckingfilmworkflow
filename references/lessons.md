@@ -56,7 +56,8 @@ Newest first. Each line: what went wrong, what we do now, where it lives. When a
 | Portraits were drawn before the places, so there was a different town behind every face, in the wrong kind of desert | Empty master per place first, checked against photos of that place and year | step 6 |
 | An expression model was called free for commercial use because of the badge on its page. Its paper says academic research only, and it learned from closed models' pictures | Read the paper and the training data too, not only the licence badge | `models.md` |
 | "Make our own model" could have meant months of work | Say what it is: a small add-on, from about a hundred photographs chosen by hand, tested blind | `training.md` |
-| Our first add-on for real faces made skin waxier and people younger, and the measuring script still passed it | Eyes before numbers. The trial and what to change are written down; the film stays with the approved model | `training.md` |
+| A moment read as angry when it should be puzzled, and as sad when it should be ashamed. Eyes alone couldn't carry it | Step back to the waist. Give the hands and shoulders a job, name the feeling it must *not* be, and say what was just said to him | `eyes.md` |
+| Our first add-on made skin waxy at full strength, and the measuring script still passed it. At half strength the user liked it, though the assistant had already called it failed | Eyes before numbers, and the user's eyes before ours. Test several strengths | `training.md` |
 | Drawn from the side, two buildings had swapped places, and a truck stood where the story says there is no car | Check every angle against the floor plan and the script | step 6 |
 | The face check compared a horse | It now trusts the clearest face, not the biggest box | `face_check.py` |
 | The face check said "drifted" when the person was only hidden or tiny | It now says "not found" | `face_check.py` |

@@ -97,6 +97,8 @@ These signs overlap, and real people differ. They are for telling a story about 
 
 **A thought**: say what he has just heard, what he looks at, what the lids do, what the mouth doesn't know yet. *"He should be watching the film, but his eyes have slipped down to the right to look at her, and he hopes she won't notice."*
 
+**When a feeling is misread**: go wider. Puzzled needs a tilted head, one eyebrow, and a hand looking for something. Ashamed needs drawn-up shoulders, a hat turned in the hands, red ears. Write what it is not: *"no anger, brows not pulled together"*, *"not grief, no tears"*.
+
 **A state**: *"He has lain awake for three nights worrying about money. The upper lids hang lower than usual. Soft bluish shadows under both eyes, the kind anybody gets. The whites are dull, not red. He is healthy, only worn out."*
 
 ## Sources

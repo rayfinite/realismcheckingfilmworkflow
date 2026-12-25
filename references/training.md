@@ -75,13 +75,13 @@ Draw the "off" pictures first: they show which prompts are badly worded ("bare h
 
 If it fails, change the photographs before the settings. If two rounds fail, stop and stay with the approved model.
 
-## First trial, December 2026: failed
+## First trial, December 2026: too strong
 66 photographs, 1,800 steps on a hosted trainer for Z-Image Turbo (it chose rank 16, no setting for resolution), about 4.55 dollars with 57 test pictures.
-- **Full strength:** waxy, painted-looking skin, people ten to twenty years younger, dark circles gone, plainer modern clothes, heavy contrast. **Half strength:** a little more film colour, skin no better.
+- **Full strength:** waxy, painted-looking skin, people ten to twenty years younger, dark circles gone, plainer modern clothes, heavy contrast. **Half strength:** a little more film colour, skin about the same. The assistant called the trial failed; **the user liked half strength**. So show him the pictures at several strengths before giving a verdict, because his eye decides, not ours.
 - It learned the easy thing, the colour and hard light of old slide film, and not the skin.
 - **`realism_check.py measure` passed the waxy pictures.** It counts fine detail, and a painted face has plenty. Look at every picture at full size before believing the number.
 - No caps or uniforms appeared where nobody asked, so the captions did their job. No real person was copied: the one high face match also came up *without* the add-on, on a downward side view.
-- If it is tried again: the full model instead of Turbo, rank 32, 1024 pixels or more, less uniform light in the set, and a saved copy every 250 steps to catch the point where it turns waxy. Otherwise stay with the approved picture model, and use the photographs as references for casting.
+- If it is tried again: the full model instead of Turbo, rank 32, 1024 pixels or more, less uniform light in the set, and a saved copy every 250 steps to catch the point where it turns waxy. The film stays with the approved picture model meanwhile, and the photographs are good references for casting.
 
 ## Moving faces
 Same steps on a video model, later. Collect close shots of 3 to 5 seconds from public-domain films at natural speed and one frame rate, with a blink or a change of look in each (`eye_meter.py` finds them). Check the licence of every film. It costs many times more than pictures, so do it only after the picture add-on has passed.
