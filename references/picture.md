@@ -70,6 +70,7 @@ What the user liked: clean, warm widescreen western. What was rejected: dirt, sc
 - `vintage_look.py` gives soft edges, slight bend, warm tans, blue skies and fine grain.
 - Movement: about a third of a pixel at 1600 wide. If anyone notices the shake, it is too much. Steady the clip first if the AI added its own.
 - Order: match exposure between shots, then look, then titles on top.
+- Night: decide the one thing the shot is exposed for (a screen, a lamp, a window). Everything else sinks, colours go first. Look at real night photographs of the same kind of place before the prompt.
 - Always show a before and after still first.
 
 ## Titles

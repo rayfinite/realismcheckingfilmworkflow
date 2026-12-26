@@ -659,7 +659,7 @@ On a real set: Gaffer, electricians.
 - **LIG04** Everything that stands has a shadow that touches it `B`
 - **LIG05** Hats, noses and porches throw shadows on faces, and faces can still be read `B`
 - **LIG06** There is detail in the whitest shirt and the darkest corner `B`
-- **LIG07** Night is dark, with a reason for each bright place `B`
+- **LIG07** Night is dark, with a reason for each bright place, and exposed for one of them `B`
 - **LIG08** Lamps light what is near them and leave the rest `B`
 - **LIG09** No glow around people without a reason `B`
 - **LIG10** Colour of light fits its source: sun, oil lamp, bulb, screen `B`
