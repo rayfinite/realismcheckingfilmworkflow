@@ -76,6 +76,7 @@ Do this before any picture with people in it. Without a master, the model invent
 ## 7. Props
 Start from the set-up and pay-off table: a prop that is drawn must be on it.
 Run the period check in `casting.md` on props *and* costumes, also on things the model added. Then, only for props that matter to the story or appear in more than one shot: a clean picture, who owns it, where it lives, and its state in every scene (full, broken, wet, missing). Avoid readable words inside generated pictures; add signs, letters and posters in the edit.
+Draw props in groups by owner, not one by one. Order papers, dials and signs blank and letter them yourself (`lessons.md`). Send one sheet with all of them, each state next to the other, and a table: prop, owner, states in story order. An animal is a prop and a cast member: both sides, marks written down, tack for each scene.
 
 ## 8. Storyboard
 One still per shot, made with the approved portraits, places and props. Under each: shot number, script line, size, one action, one camera move, seconds, sound.
