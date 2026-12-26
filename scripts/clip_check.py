@@ -139,7 +139,8 @@ def check(path, a, D, R, refs):
             if fs: s_, f = max(((max(cos(r, f[0]) for r in main), f) for f in fs), key=lambda x: x[0]); track.append((i, s_, f[2], f[0], f[3]))
     if refs:
         t = [x for x in track if x[1] >= .3]; low = [x for x in track if x[1] < LIMIT["face"]]
-        if len(t) < 3: add("face against the portrait", "not found or too small", "LOOK")
+        if len(t) < 3 and len(track) >= 3: add("face against the portrait", f"only other faces, best {max(x[1] for x in track):.2f}: not this person, or turned away all the time", "FAULT")
+        elif len(t) < 3: add("face against the portrait", "no face large enough to read", "LOOK")
         else:
             m = float(np.median([x[1] for x in track])); w = min(track, key=lambda x: x[1])
             add("face against the portrait", f"middle {m:.2f}, lowest {w[1]:.2f} at {T(w[0])}, readable in {len(track)} of {len(seen)} looks", "FAULT" if m < LIMIT["face"] else "LOOK" if low or m < LIMIT["face_ok"] else "ok")
