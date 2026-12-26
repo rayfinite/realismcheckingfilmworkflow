@@ -1,6 +1,6 @@
 ---
 name: realismcheckingfilmworkflow
-description: "Makes an AI film step by step, with an approval at every gate and a realism check of 506 points by film department: logline, story, treatment, screenplay, cast and looks, locations, props, storyboard, filming, edit. Use whenever the user wants to make, plan, write, storyboard, cast, film, fix or recut a short film, trailer, fake or period film, or a film with films inside it, with Google Flow, Veo, Kling or fal.ai. Use it even if they only name one step, such as loglines, casting pictures, a storyboard or a shot retake, and when they say faces drift, a character looks like a real actor, props or costumes look wrong for the year, a face still looks generated, eyes look dead, clothes look fake or change from picture to picture, bodies move wrong, feet slide, skin or places look too perfect, weather has no effect, nobody is worth rooting for, jokes sound like AI or the cut feels slow."
+description: "Makes an AI film step by step, with an approval at every gate and a realism check of 552 points by film department: logline, story, treatment, screenplay, cast and looks, locations, props, storyboard, filming, edit. Use whenever the user wants to make, plan, write, storyboard, cast, film, fix or recut a short film, trailer, fake or period film, or a film with films inside it, with Google Flow, Veo, Kling or fal.ai. Use it even if they only name one step, such as loglines, casting pictures, a storyboard or a shot retake, and when they say faces drift, a character looks like a real actor, props or costumes look wrong for the year, a face still looks generated, eyes look dead, clothes look fake or change from picture to picture, bodies move wrong, feet slide, skin or places look too perfect, weather has no effect, nobody is worth rooting for, jokes sound like AI or the cut feels slow."
 ---
 
 # Realism-checking film workflow
@@ -105,6 +105,7 @@ python3 scripts/eye_meter.py clips/*.mp4    # blinks, glances, frozen eyes
 python3 scripts/emotion_read.py stills/*.webp    # second opinion on what the face says (5 GB download)
 python3 scripts/scan_faces.py --base archive --out faces.csv --sheet best.jpg photos=folder    # large real faces in an archive
 python3 scripts/face_check.py --ref portrait.jpg clips/*.mp4 --sheet faces.jpg
+python3 scripts/clip_check.py take.mp4 --ref portrait.jpg --seconds 8 --move in --sheet take.jpg --log takes.csv    # hidden cuts, repeated frames, flicker, camera path, shake, face from start to end
 python3 scripts/match_sheet.py master.png shots/*.png --out match.jpg    # head, chest, waist and feet side by side
 python3 scripts/motion_sheet.py clip.mp4 sheet.jpg    # the body as a strip, and a trace of the feet
 python3 scripts/vintage_look.py cut.mp4 test.jpg --at 12 --scope 0.4    # before and after
@@ -130,6 +131,7 @@ They need Python with `opencv-python-headless`, `numpy` and `reportlab`, plus `f
 | A face looks generated, or before locking any face | `references/realism.md` |
 | Choosing or testing another model for faces, eyes or expressions | `references/models.md` |
 | Eyes, ears, close-ups, tiredness, hunger, age, drink | `references/eyes.md` |
+| Filming, or judging any clip | `references/shots.md`, and `assets/take-card.md` before each order |
 | Costumes, or clothes that look fake | `references/costumes.md` |
 | Any shot in which somebody moves, or a clip that feels wrong | `references/movement.md` |
 | Pictures that don't match, or things that change inside a clip | `references/matching.md` |

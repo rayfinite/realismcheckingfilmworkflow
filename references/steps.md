@@ -99,9 +99,9 @@ Send the full board with the total credits and wait. Never film from a still tha
 ## 9. Filming
 1. Film three test shots first: the hardest face, a wide, and a hand cut-in. Show them.
 2. After the yes, film in small batches. Save each clip with its shot number.
-3. Before filming, write weight, order, speed and what settles for each moving shot (`movement.md`).
-4. Check each clip five ways: at speed, slowly for faces and hands, once only for the feet, without sound, and as a strip with `motion_sheet.py`. Then `face_check.py`.
-5. Log it: keep, trim or retake, and the credits used.
+3. Before each order fill in `assets/take-card.md`, with weight, order, speed and what settles for moving shots (`movement.md`).
+4. Measure each clip with `clip_check.py`, then watch it once for each kind of fault: the eight passes in `shots.md`. A clean measurement is not a "keep".
+5. Cut it between its neighbours, then give the verdict and log it: keep, keep seconds, retake or back to the board, and the credits used.
 6. On a retake change **one** thing. After three failed tries the shot is wrong, not the prompt: split it, move the camera or cut it.
 
 ## 10. Edit

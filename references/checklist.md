@@ -2,7 +2,7 @@
 
 Made by `scripts/checklist.py md` from `assets/checklist.txt`. Change that file, not this one.
 
-40 departments. Level 1, the bare minimum: 510 lines. With level 2, more real: 596. With level 3, as real as possible: 606.
+41 departments. Level 1, the bare minimum: 552 lines. With level 2, more real: 642. With level 3, as real as possible: 652.
 
 ## How to use it
 
@@ -274,30 +274,30 @@ On a real set: Everybody; on set the first assistant director, special effects, 
 On a real set: Script supervisor.
 
 - **CON01** Each scene has a story day, a time and what happened just before `S`
-- **CON02** The same hand holds the same thing across a cut `B`
-- **CON03** Drinks, food, candles, cigarettes and ice go down, never up `B`
-- **CON04** People look the right way at each other across a cut `B`
-- **CON05** People and vehicles keep their direction across cuts, or we see them turn `B`
-- **CON06** The camera stays on one side of two people talking, or crosses on purpose `B`
-- **CON07** Hats, collars, sleeves, buttons and hair match across a cut `B`
-- **CON08** Dirt, sweat, wounds and tears match across a cut and only get worse with a reason `B`
+- **CON02** The same hand holds the same thing across a cut `BF`
+- **CON03** Drinks, food, candles, cigarettes and ice go down, never up `BF`
+- **CON04** People look the right way at each other across a cut `BF`
+- **CON05** People and vehicles keep their direction across cuts, or we see them turn `BF`
+- **CON06** The camera stays on one side of two people talking, or crosses on purpose `BF`
+- **CON07** Hats, collars, sleeves, buttons and hair match across a cut `BF`
+- **CON08** Dirt, sweat, wounds and tears match across a cut and only get worse with a reason `BF`
 - **CON09** Clocks, dials, sun and shadows agree with the story time `B`
-- **CON10** Objects on tables stay where they were put `B`
-- **CON11** Doors, windows and curtains stay open or shut `B`
+- **CON10** Objects on tables stay where they were put `BF`
+- **CON11** Doors, windows and curtains stay open or shut `BF`
 - **CON12** Nobody knows something before they learn it `B`
-- **CON13** People who are in the scene are still in the scene, somewhere `B`
-- **CON14** Weather and wind match across a cut `B`
-- **CON15** A person's position in the wide shot is the same in the close shot `B`
-- **CON16** The number of things we can count stays the same `B`
+- **CON13** People who are in the scene are still in the scene, somewhere `BF`
+- **CON14** Weather and wind match across a cut `BF`
+- **CON15** A person's position in the wide shot is the same in the close shot `BF`
+- **CON16** The number of things we can count stays the same `BF`
 - **CON17** Numbers said aloud agree with each other and with the picture `SB`
-- **CON18** Every shot has been laid next to the one before and the one after `B`
+- **CON18** Every shot has been laid next to the one before and the one after `BF`
 - **CON19** The energy and speed of people match across a cut `E`
 - **CON20** Injuries, tiredness and tan last as long as they would `B` *level 2*
 - **CON21** What someone picked up in one scene is still in the pocket in the next `B` *level 2*
 - **CON22** Every shot has a log line: scene, day, people, clothes, props, side, light, lens, file `BF`
 - **CON23** Every line and action in the script was filmed, or its loss was agreed `E`
 - **CON24** Face, collar, buttons, waist and feet were laid next to the master, and every difference has a reason `B`
-- **CON25** Houses, doors and big things stand where the plan says, seen from where this camera is `B`
+- **CON25** Houses, doors and big things stand where the plan says, seen from where this camera is `BF`
 - **CON26** Skin, cloth and sky keep their colour between shots taken in the same light `BF`
 
 ## Production design and building (DES)
@@ -715,6 +715,57 @@ On a real set: Visual effects supervisor.
 - **VFX13** What goes behind something, or out of the picture, comes back the same `F`
 - **VFX14** Nothing shimmers, boils or breathes on parts that should be still `F`
 - **VFX15** Fast hands, turns and crossings were watched one frame at a time `F`
+
+## Filmed shots (SHT)
+
+On a real set: Camera operator, focus puller, script supervisor, data wrangler, quality control.
+
+- **SHT01** Each take has a card before it is ordered: what happens second by second, start and end picture, camera path, who is in it, what must not change, price `F`
+- **SHT02** The start and the end picture can be joined by one move of a real camera in that many seconds, and nothing solid is in its way `F`
+- **SHT03** The action and the line were acted out aloud with a watch, and they fit the seconds ordered `F`
+- **SHT04** Model, length, shape, size, sound and number of copies were read off the screen just before the order `F`
+- **SHT05** The movement was tried in the smallest and cheapest version first, if the tool has one `F` *level 2*
+- **SHT06** The clip went through `clip_check.py` before anybody judged it, and each LOOK was watched at its second `F`
+- **SHT07** No cut is hidden inside a moving take: where the camera should travel, it really travels `F`
+- **SHT08** No frame is repeated or frozen, and the clip wasn't slowed down to reach its length `F`
+- **SHT09** Nothing flickers, and the light changes only when something in the scene changes it `F`
+- **SHT10** Second by second, the camera did what the card says `F`
+- **SHT11** There is no jerk or leap in the middle of a move `F`
+- **SHT12** The first and last frame lie on the approved pictures: same size, place, light and colour `F`
+- **SHT13** At each moment the one who matters is sharp, and the sharpness passes on in time `F`
+- **SHT14** In a moving take each size stays long enough to be read before the camera goes on `F`
+- **SHT15** The face was compared with the portrait and with its own first second `F`
+- **SHT16** A face that grows from small to large is still the same: the wide face and the close face were laid side by side `F`
+- **SHT17** A face that was hidden, turned away or out of the picture comes back as the same person `F`
+- **SHT18** Skin, hair and clothes have the same colour in the last second as in the first `F`
+- **SHT19** Everything the script asks for in this shot happens, in the right order, and nothing else happens `F`
+- **SHT20** People were counted at the start, in the middle and at the end: nobody is missing and nobody has joined `F`
+- **SHT21** Things keep their state: what is open stays open, what is eaten stays eaten, what is wet stays wet `F`
+- **SHT22** Every effect has a cause we can see, and every cause has its effect `F`
+- **SHT23** Nothing floats: under each thing there is a hand, a table or the ground `F`
+- **SHT24** Solid things stay solid: they don't bend, stretch, melt together or split `F`
+- **SHT25** What comes into the picture comes from the edge, a pocket or behind something, and leaves the same way `F`
+- **SHT26** Letters and numbers in the picture stay the same letters and numbers the whole time `F`
+- **SHT27** The clip was watched once for each kind of fault, not once for all of them: story, hands, feet, faces, things, background `F`
+- **SHT28** The edges and the far background had a watching of their own `F`
+- **SHT29** A person gave the last word, not a program and not an AI reviewer `F`
+- **SHT30** It was watched once large and once on a phone `F`
+- **SHT31** Somebody saw it at full speed, without a warning, before being told what might be wrong `F` *level 2*
+- **SHT32** Every written word is said, by the right mouth, and no other mouth moves `F`
+- **SHT33** Lips close on p, b and m, and the lower lip meets the teeth on f and v `F`
+- **SHT34** Sound comes no more than 45 thousandths of a second before the picture and no more than 125 after it `F`
+- **SHT35** Each person has the same voice in every clip `F`
+- **SHT36** The tool added no music, no voices and no words that nobody wrote `F`
+- **SHT37** The clip was cut between the shot before and the shot after, and watched with them, before it got a "keep" `FE`
+- **SHT38** There is a quarter of a second to spare before the action starts and after it ends `FE`
+- **SHT39** There is a cut-in or a second size that could save the scene if this take fails `FE` *level 2*
+- **SHT40** Before a retake was paid for, somebody asked if a trim, a cut-in or a patch would do `FE`
+- **SHT41** Every take has a verdict: keep, keep these seconds, retake, or go back to the board `F`
+- **SHT42** The log says in one sentence what was wrong and which one thing was changed for the next try `F`
+- **SHT43** After three failed tries the shot was changed, not the wording `F`
+- **SHT44** Faults are counted by kind after each scene, and the next cards avoid the ones that keep coming back `F`
+- **SHT45** The kept clip was downloaded in the best quality, opened, named and stored twice before the next order `F`
+- **SHT46** Rejected clips are kept with their reason `F` *level 2*
 
 ## Editing (EDT)
 
