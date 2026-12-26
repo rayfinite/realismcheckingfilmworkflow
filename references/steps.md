@@ -62,7 +62,7 @@ A master wide of each place, the reverse angle, and a small floor plan saying wh
 Do this before any picture with people in it. Without a master, the model invents a new town behind every face.
 
 1. **Ask the user what they remember** of places like this (`world.md`). Then **look at the real place.** At least two real photographs for *every* place, also one that is on screen for ten seconds, and also when the place is invented (use its real-life parents). Photos of that place *in that year*, for the ground, rock and plants, the height and shape of houses, wall materials, roofs, wires, boats, vehicles. Note the source of each.
-2. **Draw the master wide, empty**, no people. Say what stands on the left and right, near to far.
+2. **List what each building must do in the script**: a roof somebody stands on, a window something comes through, a door, a way round the back. Then **draw the master wide, empty**, no people. Say what stands on the left and right, near to far.
 3. **Draw the other angles from the master**, not from words. Then walk round it: from the reverse angle left and right swap; from the side, near and far become left and right. Models get this wrong often, so check every building against the floor plan.
 4. **Check against the script.** Nothing may be there that the story says is gone, broken or not affordable.
 5. **Too perfect?** Real places are mended, uneven and used (`world.md`). A place that looks like a postcard fails, however beautiful.

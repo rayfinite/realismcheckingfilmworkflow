@@ -95,6 +95,11 @@ Newest first. Each line: what went wrong, what we do now, where it lives. When a
 | Moustache, round glasses, black suit and an umbrella turned an unknown face into a film star | Props and glasses make a likeness too. Take the props away and change the head, not only the clothes | `casting.md` |
 | The image search answered with hats, dresses and a handkerchief | In casting pictures keep the face free: no hat, nothing held near it, looking at us. Props come in the next picture | `casting.md` |
 | A joke hat was drawn so small that it looked like a mistake | A thing that is wrong on purpose is a real object, one size wrong | `costumes.md` |
+| From the hill, two houses were only thin walls, but the script has somebody on the roof and scenes inside | List what each building must be able to do (roof, back window, door) before drawing the outside | step 6 |
+| The floor plan was drawn mirrored, and a room showed open desert where the next house stands | Draw the plan from the master, stand in each camera point, and say aloud what is left and right. A room can be mirrored if there is no writing in it | step 6 |
+| "A bill on the table" became a banknote, "a count of 61" can't be drawn by a model | Say "shop invoice". Exact counts, writing and signs are added by hand or script afterwards | step 7 |
+| A gown got curtain rings in a story where all the curtains were stolen | Check every new idea against the continuity sheet, also your own good ones | `matching.md` |
+| Ten windows opened at once set off the site's robot check, and downloads failed | Four or five at a time, with pauses. Only the user can allow a robot check | step 6 |
 | The user asked why one character had fangs | When one actor plays several parts, write on the sheet who he is in each picture | step 5 |
 
 ## Earlier in December 2026: two short trailers
