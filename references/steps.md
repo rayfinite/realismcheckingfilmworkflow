@@ -80,6 +80,7 @@ Draw props in groups by owner, not one by one. Order papers, dials and signs bla
 
 ## 8. Storyboard
 One still per shot, made with the approved portraits, places and props. Under each: shot number, script line, size, one action, one camera move, seconds, sound.
+First join neighbouring shots into moving takes where a person can lead the camera (`picture.md`, "Moving takes"). A moving take gets two to four stills: where it starts, what it passes, where it ends.
 **Cheaper first boards.** Six very wide frames on one sheet (two columns, three rows, each described in its own line, with cast and place pictures as references) cost one picture and keep faces and light alike. Cut them apart afterwards. Good for a read-through or a rough board. Redraw the key frames alone for the final one.
 
 Check it in this order:

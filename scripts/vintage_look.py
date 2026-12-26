@@ -5,13 +5,13 @@ tiny film-gate jitter. No dust, scratches, red wash or heavy shake.
   python3 vintage_look.py in.mp4 out.mp4                 # keeps the picture size and the sound
   python3 vintage_look.py in.mp4 out.mp4 --scope 0.5     # also crop to 2.39:1 (0 = keep top, 1 = keep bottom)
   python3 vintage_look.py in.mp4 test.jpg --at 1.5       # before/after still: always check this first
-Options: --amount 0-1 (default 1), --jitter px at 1600 wide (default 0.33, 0 = none).
+Options: --amount 0-1 (default 1), --jitter px at 1600 wide (default 0 = none; 0.33 is a hint of film gate).
 Run it once, on the finished cut without titles. Running it twice doubles everything.
 """
 import argparse, subprocess, sys, os
 import cv2, numpy as np
 class Look:
-    def __init__(s, W, H, amount=1., jitter=.33):
+    def __init__(s, W, H, amount=1., jitter=0.):
         s.W, s.H, s.a = W, H, amount; s.rng = np.random.default_rng(11); k = W/1600
         yy, xx = np.mgrid[0:H, 0:W].astype(np.float32); u = (xx-W/2)/(W/2); v = (yy-H/2)/(W/2); rr = u*u+v*v
         def m(ca):
@@ -38,7 +38,7 @@ class Look:
         jx, jy = s.J[i % 960]; z = 1.004; return cv2.warpAffine(f, np.float32([[z, 0, -(z-1)*W/2+jx], [0, z, -(z-1)*H/2+jy]]), (W, H), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE)
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); p.add_argument("src"); p.add_argument("out")
-    p.add_argument("--scope", type=float); p.add_argument("--amount", type=float, default=1.); p.add_argument("--jitter", type=float, default=.33); p.add_argument("--at", type=float); a = p.parse_args()
+    p.add_argument("--scope", type=float); p.add_argument("--amount", type=float, default=1.); p.add_argument("--jitter", type=float, default=0.); p.add_argument("--at", type=float); a = p.parse_args()
     if os.path.abspath(a.src) == os.path.abspath(a.out): sys.exit("Write to a new file, never over the original")
     V = cv2.VideoCapture(a.src); w, h = int(V.get(3)), int(V.get(4)); fps = V.get(5)
     if not w: sys.exit(f"Cannot read {a.src}")

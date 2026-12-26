@@ -62,13 +62,23 @@ These usually break: walking straight at camera for long, running, hugs, fights,
 - Cut-in: a hand, a lock, a coin. Under 1.5 s.
 Avoid three of the same size in a row, and vary shot length on purpose.
 
+## Moving takes
+One take that goes from wide to middle to close (or back) can replace three or four cuts. It keeps people, light and clothes the same because nothing is cut, and there are fewer pictures to draw. When a user finds many three-second shots choppy, do this before anything else.
+- **Somebody leads the camera.** It follows a person, a look, a bottle going round, a letter handed on. Or it stands still and people come to it. If nobody gives it a reason, it stays put.
+- **Two or three sizes, one direction.** In, out, along, up or down. It ends on what matters.
+- **Turn the script into takes** by looking for neighbours: face, then hands, then what they see. List them as "starts on … goes … ends on …".
+- **Keep hard cuts** for letters, dials, jokes that need a jolt, montage and violence. Films inside the film may have their own rule, such as a camera that never moves.
+- **Faces.** Draw the first and the last picture from the same locked portrait and give the tool both, plus a face sheet (front, half side, side). At most two leads speak. Don't go round behind a head and back. Measure the face twice a second; one bad part and the clip isn't used.
+- **Price.** Read how the tool charges. If it is by the second, the gain is in exact lengths, fewer pictures and fewer retakes, and less than the user may hope. Say so with numbers.
+- **Test first**, with the take that has the most face in it.
+
 ## Light
 From somewhere real: a window, a lamp, the sun at the hour the script says. The same direction across a scene. No glow around people, no blown-out whites; details in both the brightest shirt and the darkest hat.
 
 ## Vintage look
 What the user liked: clean, warm widescreen western. What was rejected: dirt, scratches, heavy red, bright washed-out shots, and shake.
 - `vintage_look.py` gives soft edges, slight bend, warm tans, blue skies and fine grain.
-- Movement: about a third of a pixel at 1600 wide. If anyone notices the shake, it is too much. Steady the clip first if the AI added its own.
+- Movement: none by default (`--jitter 0`). Some users want a hint of film-gate movement, about a third of a pixel at 1600 wide; ask, and ask again for the next film. Steady the clip first if the AI added its own shake.
 - Order: match exposure between shots, then look, then titles on top.
 - Night: decide the one thing the shot is exposed for (a screen, a lamp, a window). Everything else sinks, colours go first. Look at real night photographs of the same kind of place before the prompt.
 - Always show a before and after still first.

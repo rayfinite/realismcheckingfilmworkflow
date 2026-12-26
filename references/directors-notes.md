@@ -53,10 +53,10 @@ A working filmmaker gave these notes while rejecting and approving AI films. Eac
 | # | Note | Test | On the checklist |
 |---|---|---|---|
 | 30 | Too polished is wrong, too dirty is wrong | Clean picture through an old lens. Dirt belongs in the world, not on the film | COL04, BRK12 |
-| 31 | Only the slightest camera jitter | If anyone notices, halve it | GRI04 |
+| 31 | Camera jitter: first "only the slightest", then for the next film "not needed" | None unless asked for | GRI04 |
 | 32 | Natural light, nothing washed out | Detail in the whitest shirt and the darkest hat | LIG01, LIG06 |
 | 33 | Colour a little warm or red, and no more | Compare with an untouched still | COL05 |
-| 34 | Hold extra-wides about three seconds, and have several | Shot list | CAM07, EDT04 |
+| 34 | Hold extra-wides about three seconds, and have several. Later: three seconds isn't a rule for every shot; mix sizes inside one moving take, wide to middle to close | Shot list | CAM07, EDT04, GRI08 |
 | 35 | Plain close cut-ins of hands and objects | At the moment that matters, without music pointing at it | CAM08 |
 | 36 | It looks like slow motion | Real speed, one frame rate throughout | GRI06, EDT05, EDT06 |
 | 37 | It looks like a slide show, it's slow | Cut on the action, start late, leave early | EDT01, EDT03 |

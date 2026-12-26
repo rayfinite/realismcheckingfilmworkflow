@@ -6,6 +6,7 @@ Menus, models and prices change, so read what the page shows today and trust it 
 - One Flow project per film. Put approved portraits, places and props in it first and name them clearly.
 - Write down the credit balance before and after each batch. The difference is the true cost.
 - As an example only: in December 2026 a 4-second 720p clip on Omni 1.2 Flash cost 12 credits.
+- In December 2026 Omni 1.2 Flash was charged by the second: 3 credits at 720p and 1 at 360p up to 10 seconds, double from 11 to 15, clips from 3 seconds. So order the exact length, and stay at 10 or below. It takes a first and a last picture, and reference pictures of people.
 - Pictures have their own daily limit. Plan the storyboard over two days if it is long.
 
 ## Each shot

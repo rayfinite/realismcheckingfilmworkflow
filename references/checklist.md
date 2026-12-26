@@ -2,7 +2,7 @@
 
 Made by `scripts/checklist.py md` from `assets/checklist.txt`. Change that file, not this one.
 
-40 departments. Level 1, the bare minimum: 506 lines. With level 2, more real: 590. With level 3, as real as possible: 600.
+40 departments. Level 1, the bare minimum: 510 lines. With level 2, more real: 596. With level 3, as real as possible: 606.
 
 ## How to use it
 
@@ -644,10 +644,16 @@ On a real set: Grips.
 - **GRI01** One movement per shot, or none `F`
 - **GRI02** It starts and stops for a reason in the scene `F`
 - **GRI03** It moves as a thing with weight would `F`
-- **GRI04** Shake is so small nobody mentions it `F`
+- **GRI04** No shake, unless the user asked for it and approved how much `F`
 - **GRI05** Near and far things move past each other correctly `F`
 - **GRI06** Movement is at real speed `F`
 - **GRI07** Some scenes have no movement at all `F` *level 2*
+- **GRI08** In a moving take the camera moves because a person moves, looks or hands something over `BF`
+- **GRI09** A moving take ends on the thing that matters: a face, a hand or the whole place `BF`
+- **GRI10** The first and last picture of a moving take come from the same locked portrait and were both approved `BF`
+- **GRI11** The face was measured all through a moving take, not only at the start: no part falls below the limit `F`
+- **GRI12** The camera doesn't go round behind a head and back to the face in one take `BF` *level 2*
+- **GRI13** Long moving takes and quick cuts take turns, and each has a reason `BF` *level 2*
 
 ## Light (LIG)
 

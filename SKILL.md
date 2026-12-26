@@ -74,9 +74,9 @@ These come from real rounds of "it still feels like AI". `references/writing.md`
 - **Same person, same clothes, same place, same things.** Lock one approved picture of each and draw every shot from those, never from the last shot. Then lay the parts side by side (`scripts/match_sheet.py`) and measure the face (`scripts/face_check.py`). `references/matching.md`.
 - **Clothes come from dated photographs**, are listed piece by piece, and have as many buttonholes as buttons (`references/costumes.md`).
 - **Bodies have weight.** Feet that stand don't slide, the eyes go first, a hand slows down before it lands. Plan weight, order, speed and what settles for every moving shot (`references/movement.md`).
-- **One action and one camera move per shot**, at real speed. "Slow", "calm" and "gentle" give slow motion.
+- **One camera move per shot**, at real speed. "Slow", "calm" and "gentle" give slow motion. A good move can go from wide to middle to close in one take and replace three shots (`references/picture.md`, "Moving takes").
 - **Pace.** Cut on the action. Mix close cut-ins of hands and objects with extra-wide shots, and hold the wide ones about three seconds.
-- **Period look by lens, not by dirt.** Clean image, old glass, natural light, tiny jitter: `scripts/vintage_look.py`. Test one still before treating a whole film.
+- **Period look by lens, not by dirt.** Clean image, old glass, natural light, no shake unless the user wants it: `scripts/vintage_look.py --jitter 0`. Test one still before treating a whole film.
 
 ## Rules that protect the user
 
