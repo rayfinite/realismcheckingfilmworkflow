@@ -105,6 +105,12 @@ Newest first. Each line: what went wrong, what we do now, where it lives. When a
 | The script said "the only shade", but the tallest house threw a bigger one | When the sun and the script disagree, change the line. It is free | step 6 |
 | Asked to fix a shadow, the model also wiped out tyre marks the story needs | After each edit, look again for every story object in the picture, not only for the thing that was changed | step 6 |
 | Small edits to a crowded picture came back almost unchanged | Real measurements in a fresh prompt (rows twelve metres apart, wheels on a knee-high ridge) worked the first time | `casting.md` |
+| The user said "we have to meet the checklist criteria", and he was right: nine lines were a no and six had not been judged, but the pictures had gone out | A list with an open line is not finished. Close it, or say in the same message exactly what is open and when it will be closed | every step |
+| Two lines were marked yes and were wrong: a stable had double doors outside and one door inside, a window sat near the street outside and near the back inside | Compare inside and outside with both pictures open at full size, one door and one window at a time. Count the steps from the corner | step 6 |
+| Every room had only one side, so nobody could say what was behind the camera | Make the opposite view of each place before the props. It finds more mistakes than any list: swapped chairs, a door on the wrong end, sun through a north wall | step 6 |
+| Opposite views came back mirrored, with a door that belonged behind the camera, or with all the cars parked the wrong way round | Say what is left, right, near and far in *that* view. For things in rows, say which side of each one faces us. When edits don't turn them, crop the part that is right and ask for a new picture from a lower camera | step 6 |
+| Hard sun came in through a door that faces north, and three edits didn't remove it | Two edits, then do it by hand: `relight.py` brings the patch down to the shade next to it | `relight.py` |
+| References had been looked at but not written down, so the list could not be marked | Write down each photograph when you look at it: title, year, photographer, link | `casting.md` |
 | The user asked why one character had fangs | When one actor plays several parts, write on the sheet who he is in each picture | step 5 |
 
 ## Earlier in December 2026: two short trailers

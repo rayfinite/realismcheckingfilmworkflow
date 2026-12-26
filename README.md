@@ -1,6 +1,6 @@
 # realismcheckingfilmworkflow
 
-A skill for Claude that takes an AI-made film from one sentence to a finished cut, checks it against real life, and stops for your approval at every step. The realism check has 505 points, sorted by the departments of a real film crew.
+A skill for Claude that takes an AI-made film from one sentence to a finished cut, checks it against real life, and stops for your approval at every step. The realism check has 506 points, sorted by the departments of a real film crew.
 
 It used to be called `ai-film-workflow`.
 
@@ -33,9 +33,9 @@ Then ask for something like "I want to make a three-minute fake 1960s spy traile
 | Folder | What it holds |
 |---|---|
 | `SKILL.md` | The ten steps, how approvals work, and the rules on credits, real people and blocked prompts |
-| `references/` | Details for each step, writing, the world layer (place, weather, atmosphere, feeling), casting and lookalikes, making faces look photographed, eyes, ears and the signs of how a person lives, face models and studies with their licences, outside reviews, picture, Google Flow, costumes, human movement, matching from picture to picture and frame to frame, a checklist of 505 points (599 at the highest level) in 40 film departments, the 64 director's notes behind it, and what real films taught us |
+| `references/` | Details for each step, writing, the world layer (place, weather, atmosphere, feeling), casting and lookalikes, making faces look photographed, eyes, ears and the signs of how a person lives, face models and studies with their licences, outside reviews, picture, Google Flow, costumes, human movement, matching from picture to picture and frame to frame, a checklist of 506 points (600 at the highest level) in 40 film departments, the 64 director's notes behind it, and what real films taught us |
 | `assets/` | Project file and continuity sheet to fill in |
-| `scripts/` | Checklist sheets per step, script checker and PDF maker, face crops for a lookalike search, face check, side-by-side sheets for clothes, movement strips with a trace of the feet, clean vintage lens look |
+| `scripts/` | Checklist sheets per step, script checker and PDF maker, face crops for a lookalike search, face check, side-by-side sheets for clothes, movement strips with a trace of the feet, clean vintage lens look, where the sun stands, sunlight back to shade |
 | `borrowed/` | Guides from three other projects, unchanged, with their licences |
 
 The scripts need Python with `opencv-python-headless`, `numpy` and `reportlab`, plus `ffmpeg`. The face check downloads two public OpenCV models the first time. Use both face tools on a film's own invented characters, not to identify real people.

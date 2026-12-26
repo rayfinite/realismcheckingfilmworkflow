@@ -69,7 +69,9 @@ Do this before any picture with people in it. Without a master, the model invent
 6. **Period check** (`casting.md`), zoomed in on edges, ground and horizon, where litter, plastic, pipes and modern vehicles hide.
 7. **Work out the sun.** Decide which side of the plan is north, then run `scripts/sun.py` for the hour of every daytime scene and write the arrows on the plan. Check shadows in every view, which walls are lit, who sits in shade, and any line in the script about shade or light.
 8. **Walk every scene through the plan** with the script in hand, before showing anything. Who sits where, and what is behind them? Which wall does the window or the falling man need? What does somebody see from there? Where does the camera stand, so that a rider comes in from the side the script says? What is lying there that only arrives in a later scene?
-9. **Lay all pictures of one place side by side**: same hills, same ground colour, same buildings, same sun.
+9. **Make the opposite view of every place**, rooms too, with its own camera point on the plan. Say in the prompt what is left, right, near and far from there; models like to mirror it. Then compare inside and outside with both pictures open at full size, one door and one window at a time, and count the steps from the corner.
+10. **Lay all pictures of one place side by side**: same hills, same ground colour, same buildings, same sun. Sun where it can't be: after two failed edits, `scripts/relight.py`.
+11. **No open lines.** Go back to the checklist until every line is a yes or honestly doesn't apply, before the props.
 
 ## 7. Props
 Start from the set-up and pay-off table: a prop that is drawn must be on it.
