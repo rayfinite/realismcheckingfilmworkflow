@@ -185,6 +185,9 @@ L|1|The place isn't a postcard: three pretty things were removed
 L|2|A place we return to has changed a little
 L|2|There are signs of people who aren't in the story
 L|2|The place has a bad side, and we see it once
+LBF|1|Every scene was walked through on the plan: who sits where, what is behind them, what comes in through which wall
+LBF|1|The sun was worked out for each daytime scene, and shadows, shade and lit walls agree in every view
+L|1|Each room has its window, door and roof in the same wall inside and outside
 @WEA|Weather and atmosphere|Everybody; on set the first assistant director, special effects, costume and make-up
 SB|1|Every scene has weather, temperature and an hour written down
 SB|1|With the background covered, we can still tell the weather from the people

@@ -2,7 +2,7 @@
 
 Made by `scripts/checklist.py md` from `assets/checklist.txt`. Change that file, not this one.
 
-40 departments. Level 1, the bare minimum: 502 lines. With level 2, more real: 586. With level 3, as real as possible: 596.
+40 departments. Level 1, the bare minimum: 505 lines. With level 2, more real: 589. With level 3, as real as possible: 599.
 
 ## How to use it
 
@@ -241,6 +241,9 @@ On a real set: Location manager, scout.
 - **LOC13** A place we return to has changed a little `L` *level 2*
 - **LOC14** There are signs of people who aren't in the story `L` *level 2*
 - **LOC15** The place has a bad side, and we see it once `L` *level 2*
+- **LOC16** Every scene was walked through on the plan: who sits where, what is behind them, what comes in through which wall `LBF`
+- **LOC17** The sun was worked out for each daytime scene, and shadows, shade and lit walls agree in every view `LBF`
+- **LOC18** Each room has its window, door and roof in the same wall inside and outside `L`
 
 ## Weather and atmosphere (WEA)
 

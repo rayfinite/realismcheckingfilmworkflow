@@ -100,6 +100,11 @@ Newest first. Each line: what went wrong, what we do now, where it lives. When a
 | "A bill on the table" became a banknote, "a count of 61" can't be drawn by a model | Say "shop invoice". Exact counts, writing and signs are added by hand or script afterwards | step 7 |
 | A gown got curtain rings in a story where all the curtains were stolen | Check every new idea against the continuity sheet, also your own good ones | `matching.md` |
 | Ten windows opened at once set off the site's robot check, and downloads failed | Four or five at a time, with pauses. Only the user can allow a robot check | step 6 |
+| The user had said yes to the places and asked for "no logical errors". A walk through the script on the plan found about a dozen, among them: a hill missing from one view, a window in the back wall outside and the side wall inside, a chair with the bar behind it instead of the window, a blanket that only arrives two scenes later, lit tail lights before the moment when lights come on | The checklist asks whether things look right. Walking each scene through the plan asks whether they *work*. Do both, before the first showing | step 6 |
+| Shadows fell left in one view and left again in the opposite view | Work out the sun once, write it on the plan, and say in the prompt where shadows fall in *that* view | step 6, `sun.py` |
+| The script said "the only shade", but the tallest house threw a bigger one | When the sun and the script disagree, change the line. It is free | step 6 |
+| Asked to fix a shadow, the model also wiped out tyre marks the story needs | After each edit, look again for every story object in the picture, not only for the thing that was changed | step 6 |
+| Small edits to a crowded picture came back almost unchanged | Real measurements in a fresh prompt (rows twelve metres apart, wheels on a knee-high ridge) worked the first time | `casting.md` |
 | The user asked why one character had fangs | When one actor plays several parts, write on the sheet who he is in each picture | step 5 |
 
 ## Earlier in December 2026: two short trailers

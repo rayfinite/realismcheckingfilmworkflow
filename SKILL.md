@@ -1,6 +1,6 @@
 ---
 name: realismcheckingfilmworkflow
-description: "Makes an AI film step by step, with an approval at every gate and a realism check of 502 points by film department: logline, story, treatment, screenplay, cast and looks, locations, props, storyboard, filming, edit. Use whenever the user wants to make, plan, write, storyboard, cast, film, fix or recut a short film, trailer, fake or period film, or a film with films inside it, with Google Flow, Veo, Kling or fal.ai. Use it even if they only name one step, such as loglines, casting pictures, a storyboard or a shot retake, and when they say faces drift, a character looks like a real actor, props or costumes look wrong for the year, a face still looks generated, eyes look dead, clothes look fake or change from picture to picture, bodies move wrong, feet slide, skin or places look too perfect, weather has no effect, nobody is worth rooting for, jokes sound like AI or the cut feels slow."
+description: "Makes an AI film step by step, with an approval at every gate and a realism check of 505 points by film department: logline, story, treatment, screenplay, cast and looks, locations, props, storyboard, filming, edit. Use whenever the user wants to make, plan, write, storyboard, cast, film, fix or recut a short film, trailer, fake or period film, or a film with films inside it, with Google Flow, Veo, Kling or fal.ai. Use it even if they only name one step, such as loglines, casting pictures, a storyboard or a shot retake, and when they say faces drift, a character looks like a real actor, props or costumes look wrong for the year, a face still looks generated, eyes look dead, clothes look fake or change from picture to picture, bodies move wrong, feet slide, skin or places look too perfect, weather has no effect, nobody is worth rooting for, jokes sound like AI or the cut feels slow."
 ---
 
 # Realism-checking film workflow
@@ -96,6 +96,7 @@ python3 scripts/checklist.py sheet --step C --level 1 --out cast-check.md    # s
 python3 scripts/checklist.py read cast-check.md    # what failed, what nobody marked
 python3 scripts/script_tools.py check film.fountain    # real length, repeated joke shapes, stock phrases
 python3 scripts/script_tools.py pdf film.fountain film.pdf --title "TITLE" --by "NAME"
+python3 scripts/sun.py --lat 37 --date 08-23 --left north 7:00 13:40    # where the sun stands and shadows fall, per scene
 python3 scripts/lookalike_crops.py cast/*.png --out crops    # faces cut for a reverse image search
 python3 scripts/realism_check.py measure --real archive/*.jpg --new cast/*.webp    # too carved, too smooth, flat light
 python3 scripts/realism_check.py eyes cast/*.webp --out eyes.jpg    # also: ears, sheet, soften
