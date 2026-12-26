@@ -70,6 +70,11 @@ Ask of every mark: what did this, and when? Two people never wear out the same c
 Words such as "baggy" and "worn" gave neat trousers with an ironed crease. A cut-out from a real photograph gave real ones. Cut out the garment alone, without the face, put two or three side by side, and say which one to copy and how that cloth behaves. Then name the wear and its cause: pale thighs, a darn on the knee he kneels on, dust from the ground up.
 The first picture may still have a pressed crease and clean turn-ups. Ask for those two in one correction, then measure that the face hasn't moved.
 
+## What the outfit says from ten steps away
+Broad grey-blue stripes on a thin man in front of a ruined wall were meant as pyjamas and looked like a camp uniform. Before a costume is shown, squint at it and say the first thing it reminds you of. If that isn't the scene, change the cloth, not the description.
+Then ask whether the pattern can say something about this person. A small print, a badge or a colour that touches what they fear or want is worth more than a neutral cloth, as long as nobody on screen remarks on it.
+A garment that opens in the story needs a real way in and out: follow the opening from edge to edge, collar included.
+
 ## Checks
 Departments COS and BRK in the checklist, CON for matching. Fill them in while looking at the zoomed-in clothes, and note the number of buttons.
 

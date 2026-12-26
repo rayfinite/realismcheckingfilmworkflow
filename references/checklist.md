@@ -2,7 +2,7 @@
 
 Made by `scripts/checklist.py md` from `assets/checklist.txt`. Change that file, not this one.
 
-40 departments. Level 1, the bare minimum: 500 lines. With level 2, more real: 584. With level 3, as real as possible: 594.
+40 departments. Level 1, the bare minimum: 502 lines. With level 2, more real: 586. With level 3, as real as possible: 596.
 
 ## How to use it
 
@@ -462,6 +462,8 @@ On a real set: Costume designer, costume standby.
 - **COS22** Each cloth can be told from the others by its weave and how it hangs: cotton, wool, corduroy, felt, leather `PB`
 - **COS23** The pieces aren't all the same brown: each has its own colour and age `PB`
 - **COS24** Every belt, strap, chain and seam can be followed from one end to the other `PB`
+- **COS25** Seen from ten steps away, the outfit doesn't call up something nobody meant: a prison or camp uniform, a real army, a known character `PB`
+- **COS26** Clothes that open, tear or come off in the story would really work: somebody could get in and out of them the way the picture shows `PB`
 
 ## Costume wear and dirt (BRK)
 

@@ -362,6 +362,8 @@ PB|1|Everything that closes could close: as many buttonholes as buttons, on oppo
 PB|1|Each cloth can be told from the others by its weave and how it hangs: cotton, wool, corduroy, felt, leather
 PB|1|The pieces aren't all the same brown: each has its own colour and age
 PB|1|Every belt, strap, chain and seam can be followed from one end to the other
+PB|1|Seen from ten steps away, the outfit doesn't call up something nobody meant: a prison or camp uniform, a real army, a known character
+PB|1|Clothes that open, tear or come off in the story would really work: somebody could get in and out of them the way the picture shows
 @BRK|Costume wear and dirt|Breakdown artist
 PB|1|Elbows, knees, seat and cuffs are worn more than the rest
 PB|1|Cloth is faded on shoulders and hat, and darker in seams and under collars

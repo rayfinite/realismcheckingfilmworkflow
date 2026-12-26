@@ -13,6 +13,8 @@ Newest first. Each line: what went wrong, what we do now, where it lives. When a
 | An order that broke off was called "not charged". It had been | Read the service's whole record, not a filtered one | PRD lines |
 | The image search named one actor twice. It was written in the file and not said. The user picked that face, then saw the likeness himself | Any name that comes up twice is told to the user in the message | CAS lines |
 | Trousers came out clean and ironed, whatever the words said | A cut-out of real trousers from an archive slide goes in as a reference | `costumes.md` |
+| Striped pyjamas looked like a prison uniform | Name what the outfit calls up from a distance, before anybody sees it | COS25, `costumes.md` |
+| A coat that opens at the back still had its collar in one piece | Could somebody really get out of it? | COS26 |
 
 ## End of December 2026: the clothes, the matching and the movement
 
