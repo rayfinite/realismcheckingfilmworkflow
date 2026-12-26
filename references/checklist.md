@@ -2,7 +2,7 @@
 
 Made by `scripts/checklist.py md` from `assets/checklist.txt`. Change that file, not this one.
 
-41 departments. Level 1, the bare minimum: 552 lines. With level 2, more real: 642. With level 3, as real as possible: 652.
+48 departments. Level 1, the bare minimum: 742 lines. With level 2, more real: 837. With level 3, as real as possible: 847.
 
 ## How to use it
 
@@ -69,6 +69,21 @@ On a real set: Producer, line producer, production accountant.
 - **PRD16** Free tools and free research came first, and before every paid order the user was told how many pictures and what they cost `CLPBF`
 - **PRD17** After an order that broke off, the full record of the service was read before anything was ordered again `CLPBF`
 
+## Planning and running the day (SCH)
+
+On a real set: Unit production manager, production coordinator, first and second assistant director, production assistant.
+
+- **SCH01** The script was broken down: each scene lists its people, clothes, props, animals, vehicles, effects, weather and sounds `SB`
+- **SCH02** There is a plan B for each tool, place or person the film can't do without `SB`
+- **SCH03** The order of work is hardest first, then by place and light, never by page number `BF`
+- **SCH04** The day's list says which takes, in which order, with which files, and what they may cost `BF`
+- **SCH05** Everything a take needs is ready before it is ordered: approved pictures, portraits, words, voice, length `BF`
+- **SCH06** The tools' daily limits and reset times are known, and the work is planned round them `BF`
+- **SCH07** No two jobs change the same file at the same time `BF`
+- **SCH08** After each batch there is a short report: made, kept, failed, spent, next `F`
+- **SCH09** A scene is closed only when script, continuity and editor all have what they need `F`
+- **SCH10** The time was counted back from the release day, with room for sound, music and corrections `EX`
+
 ## Research (RES)
 
 On a real set: Researcher, art department assistant, adviser.
@@ -88,6 +103,8 @@ On a real set: Researcher, art department assistant, adviser.
 - **RES13** References show the same place in bad weather and at night `L` *level 2*
 - **RES14** Three independent sources agree on each detail seen in close-up `SLP` *level 3*
 - **RES15** We looked up what was really being made, sold or done there then, by whom and for how much `S`
+- **RES16** Where people, a faith, a language or an illness aren't ours, somebody it concerns has read it, or it is marked as unchecked `SLP`
+- **RES17** Work, police, army, medicine and farming are done in the right order and with the right words `SP`
 
 ## Directing (DIR)
 
@@ -107,6 +124,19 @@ On a real set: Director.
 - **DIR12** Something important happens partly out of frame `B` *level 2*
 - **DIR13** A shot from early in the film comes back changed `B` *level 2*
 - **DIR14** Every good supporting part is seen more than once `B`
+- **DIR15** For each take three questions were answered: do I believe it, is it clear, do I want to see it again `F`
+
+## Storyboard and planning pictures (STB)
+
+On a real set: Storyboard artist, concept artist, previsualisation artist.
+
+- **STB01** Somebody who hasn't read the script can tell the scene from the board alone `B`
+- **STB02** Arrows or notes show who moves and how the camera moves `B`
+- **STB03** Each picture shows the moment that matters, not the one before it `B`
+- **STB04** The joins were planned too: the end of one shot was laid beside the start of the next `B`
+- **STB05** The board was played as a film at real length, with rough voices and sound `B`
+- **STB06** For a difficult move there is a simple plan with heights, distances and lens `B`
+- **STB07** The general picture of a place or person was agreed before anybody worked on details `LPB`
 
 ## Crowd and timing (ADB)
 
@@ -148,6 +178,7 @@ On a real set: Casting director.
 - **CAS18** The script was searched for every line about this person's face, hands, clothes and habits, and the picture agrees `CB`
 - **CAS19** The face was seen in at least six ways before it was approved: front, side, full length, laughing, in bad weather, in costume `C`
 - **CAS20** Every name that came up twice in the image search was told to the user in the message itself, not only in the file `CB`
+- **CAS21** A crowd has a few faces we would know again, each with a small story of its own `C`
 
 ## Performance (ACT)
 
@@ -169,6 +200,30 @@ On a real set: Actors, movement and intimacy coaches.
 - **ACT14** People start a movement, change their mind and do something else `BF` *level 2*
 - **ACT15** Tiredness grows during the day of the story `BF` *level 2*
 - **ACT16** Two people in a scene are never at the same energy `BF` *level 2*
+- **ACT17** In each scene each person wants one thing from somebody there, written as a verb: to get, to hide, to delay, to be forgiven `SB`
+- **ACT18** The scene is cut into beats: a new one starts when a try fails, news arrives or the power changes hands `SB`
+- **ACT19** The prompt says what the person does and sees, not what they feel: looks at the door, starts to speak, puts the cup down `B`
+- **ACT20** Each new beat can be seen: speed, distance, voice or look changes `F`
+- **ACT21** People do something to each other instead of showing a feeling: without sound we would say "he is begging", not "he is sad" `F`
+- **ACT22** A reaction starts at the word that causes it, often before the other has finished `F`
+- **ACT23** News takes a moment to land: it is heard, understood and then answered `F`
+- **ACT24** Nobody knows the end of the scene at its beginning, and it doesn't show in the face `F`
+- **ACT25** A feeling has a cause we saw, grows, and needs time to go away: nobody is fresh again in the next shot `F`
+- **ACT26** Every pause has something in it: a decision, a lie being built, an answer swallowed `F`
+- **ACT27** Gestures don't act out the words: no hand on the heart for love, no shrug for "I don't know" `F`
+- **ACT28** People do a small task while they talk, and it stops at the line that hits them `F`
+- **ACT29** People don't react all at once, all in the same way `F`
+- **ACT30** The size of the acting fits the size of the shot: less in a close-up, clearer in a wide `F`
+- **ACT31** The eyes are awake between the lines: they search, check the other person, go away to think `F`
+- **ACT32** Nobody asks the audience to laugh or to pity them `F`
+- **ACT33** We can see who has the power: who takes space, who waits, who looks away first `F`
+- **ACT34** Under stress it is still the same person: the same way of standing, the same hands `F`
+- **ACT35** Breath comes before a line, stops at a shock and goes out after it `F`
+- **ACT36** Crying, laughing and fear are fought against, and the fight is what we see `F`
+- **ACT37** The first and last half second belong to the scene: nobody starts or stops like a doll being switched on `F`
+- **ACT38** Something small happens between two people that nobody planned: a look held too long, a line half spoken `F` *level 2*
+- **ACT39** An important line was tried with three different wants, and the best was kept `F` *level 2*
+- **ACT40** Somebody who doesn't know the story could say in one sentence what each person wants `F` *level 2*
 
 ## Movement (MOV)
 
@@ -204,6 +259,66 @@ On a real set: Movement coach, choreographer, stunt coordinator.
 - **MOV28** The action was acted out or found in real film, timed, and compared with the clip `F` *level 3*
 - **MOV29** Two people passing something over adjust to each other before the hands meet `F` *level 3*
 
+## Choreography and blocking (CHO)
+
+On a real set: Choreographer, movement director, fight arranger, director with the actors.
+
+- **CHO01** A floor plan shows where each person starts, moves and ends, and on which word `SB`
+- **CHO02** Long or complicated movement is split into phrases the tool can hold, each ending in a pose that can be matched `B`
+- **CHO03** Each move changes something between people: nearer, farther, higher, lower, in the way `BF`
+- **CHO04** Nobody walks somewhere only because the camera needs it `BF`
+- **CHO05** Every important body can be seen; nobody is hidden by accident `BF`
+- **CHO06** The move was planned for this lens: it goes towards, away or across, and isn't lost at the edge `BF`
+- **CHO07** A move has a start, a middle and an end, and the end is still for a moment `F`
+- **CHO08** Weight can be felt: a body leaves the ground by pushing off and comes back by giving way `F`
+- **CHO09** Each person has their own way of moving: heavy or light, straight or wandering, sudden or drawn out, held or loose `F`
+- **CHO10** A dance, a job or a fight has a rhythm with holes in it: not every count is used `F`
+- **CHO11** In a group each body is a little early or late, and tired people are later `F`
+- **CHO12** Partners lean, pull and catch with real force: arms stretch, feet grip, cloth pulls `F`
+- **CHO13** A slap, a handshake or an embrace really reaches the other body, at the right distance `F`
+- **CHO14** A turn starts in the eyes or the feet, and hair and skirts arrive last `F`
+- **CHO15** Steps, marches and work movements are the ones people did in that place and time `F`
+- **CHO16** Over several shots the count goes on: the same foot, arm and turn continue after the cut `F`
+- **CHO17** Movement and music, or movement and the noise of the work, meet at the points that matter `FE`
+- **CHO18** One wrong step, stumble or gasp was kept `F` *level 2*
+
+## Hands (HND)
+
+On a real set: Hand double, movement coach, script supervisor.
+
+- **HND01** A hand is in the picture because the story needs it; others are in pockets, behind things or out of frame, for a reason `B`
+- **HND02** Every hand near the camera was cut out large and counted: four fingers and a thumb, with the joints in the right places `BF`
+- **HND03** A hand is as long as the face from chin to the middle of the forehead, and both are the same size `BF`
+- **HND04** Every clip with hands went through `hand_sheet.py`, and each strip was looked at large `F`
+- **HND05** The number of fingers stays the same, also when they cross, close or go behind something `F`
+- **HND06** Left stays left and right stays right: the thumb is on the right side all the time `F`
+- **HND07** Each hand has an arm and a shoulder at every moment, and no extra hand comes in `F`
+- **HND08** The grip fits the thing: fingers close round it, and fingertips press flat `F`
+- **HND09** The thing moves with the hand, not before it, after it or through it `F`
+- **HND10** When a hand lets go, the thing falls, stays or is taken by another hand `F`
+- **HND11** Fingers don't melt into each other, into hair, cloth or food `F`
+- **HND12** When two people's hands meet, every finger can still be given to its owner `F`
+- **HND13** Nails, rings, scars, dirt and cuffs stay on the same hand `F`
+- **HND14** A resting hand rests: a little curled, not flat, stiff or posed `F`
+- **HND15** Fine work does what it says: the button is through the hole, the word is on the paper, the knot holds `F`
+
+## Feet and ground (FOO)
+
+On a real set: Movement coach, stunt coordinator, foley artist.
+
+- **FOO01** A long walk in full figure is ordered only when the story needs the feet `B`
+- **FOO02** On a normal step the heel lands first, the foot rolls, and the toes push off `F`
+- **FOO03** The body travels as far as the steps carry it, not farther `F`
+- **FOO04** Each foot touches the ground it stands on: no gap, no sinking in, a shadow right under it `F`
+- **FOO05** The hips move over the standing foot before the other one leaves the ground `F`
+- **FOO06** Feet go left, right, left: none is used twice and none changes sides `F`
+- **FOO07** The ground answers: dust, prints, creaking boards, bent grass, a splash `F`
+- **FOO08** Feet go round or over things, and meet each stair at its height `F`
+- **FOO09** When somebody stops, turns or stands up, the feet do it first or at the same time `F`
+- **FOO10** If the feet are out of the picture, the walk can still be read in head, shoulders and hips `F`
+- **FOO11** Riders' feet are in the stirrups, drivers' on the pedals, ladder climbers' on the rungs `F`
+- **FOO12** Every walk was looked at on the ground strip of `motion_sheet.py`: a standing foot draws an upright bar `F`
+
 ## Voice and speech (VOI)
 
 On a real set: Dialect coach, voice cast, dialogue replacement.
@@ -221,6 +336,24 @@ On a real set: Dialect coach, voice cast, dialogue replacement.
 - **VOI11** Voices change with cold, heat, dust, running and crying `E` *level 2*
 - **VOI12** A real person has recorded the lines that matter most `E` *level 2*
 - **VOI13** A narrator, if there is one, was cast like a part, from three voices `SE`
+- **VOI14** Every line can be said in one breath by this person, or breaks where they would breathe `S`
+- **VOI15** Each line is said to somebody, to get something from them `FE`
+- **VOI16** The stressed word is the one with the news in it, and a sentence has only one `FE`
+- **VOI17** No two lines in a row have the same tune, and sentences don't all fall or all rise at the end `FE`
+- **VOI18** Speed changes inside a speech: quick over what is known, slower at what costs something `FE`
+- **VOI19** It sounds as if the words are being found now, not read `FE`
+- **VOI20** The pause is in front of the difficult word, not at the comma `FE`
+- **VOI21** Answers come at the speed of thought: some overlap, some are late, and no two gaps are the same `FE`
+- **VOI22** The voice works as hard as the body: breath after running, strain when lifting, small in bed `FE`
+- **VOI23** Loudness fits the distance to the listener, not to the microphone `FE`
+- **VOI24** The ends of sentences can still be heard `FE`
+- **VOI25** Big feeling isn't only shouting: somewhere the voice gets smaller `FE`
+- **VOI26** A joke is said by someone who doesn't know it is one `FE`
+- **VOI27** Words, order and names are as in the script, checked by ear and with `speech_check.py` `FE`
+- **VOI28** The accent is the same in the first scene and the last, and fits family, place and schooling `FE`
+- **VOI29** Small sounds are there: a sniff, a laugh through the nose, a swallowed word `FE`
+- **VOI30** A new voice on old lips was matched to breath, effort and mouth shape, not only to the start of each word `FE`
+- **VOI31** Each line that matters was tried three ways and chosen with eyes closed `FE` *level 2*
 
 ## Locations (LOC)
 
@@ -396,6 +529,7 @@ On a real set: Picture vehicles coordinator.
 - **VEH09** Wheels, mirrors, lamps and doors are complete and on the right side `PB`
 - **VEH10** Wheels turn at the speed of the car, and dust or spray comes from them `F`
 - **VEH11** The car fits the owner's job, family and vanity `P` *level 2*
+- **VEH12** The driver steers, looks at the road and works the pedals, and the car leans in bends and dips when it brakes `F`
 
 ## Ground and plants (GRE)
 
@@ -425,6 +559,7 @@ On a real set: Animal wranglers.
 - **ANI08** Nobody stands where a real animal would kick them, unless the scene is about that `BF`
 - **ANI09** There are strays, birds and insects that nobody invited `BF` *level 2*
 - **ANI10** The animal has moods across the film `BF` *level 2*
+- **ANI11** Four-legged animals put their feet down in their own order, and no hoof or paw slides `F`
 
 ## Weapons (ARM)
 
@@ -509,6 +644,16 @@ On a real set: Hair designer, barber.
 - **HAI11** People in one village have been to the same barber `CB` *level 2*
 - **HAI12** The way he wears his hair comes from dated pictures of men or women of that age and money, not from today's barber `CB`
 - **HAI13** A colour word in the script was turned into real hair of that age: faded, several tones, grey first at the temples, brows paler `CB`
+- **HAI14** There are front, side and back pictures of the hair for each story day `CB`
+- **HAI15** Hair tells the day: who did it, when it was last washed, who had time for it `CB`
+- **HAI16** Brows, arms, neck and beard belong to the same head: related colour, same age `CB`
+- **HAI17** A wig, hairpiece or false beard has no visible edge, unless the story wants it seen `CB`
+- **HAI18** Parting, strands on the forehead, plaits and ribbons are as they were in the shot before `BF`
+- **HAI19** Wet, sweaty, dusty and windblown hair goes through its stages in the right order `BF`
+- **HAI20** When a hat comes off, the hair shows that it was there `BF`
+- **HAI21** Hair moves as strands with weight and comes to rest: it doesn't float, boil or turn into a cap `F`
+- **HAI22** Hair doesn't grow through a hat, a collar, a hand or an ear `F`
+- **HAI23** Beard and moustache keep their edge, length and gaps when the mouth opens `F`
 
 ## Skin and make-up (MUA)
 
@@ -532,6 +677,18 @@ On a real set: Make-up artist, prosthetics.
 - **MUA16** Skin still holds when the face is enlarged to fill the screen `CB` *level 3*
 - **MUA17** Laid beside a real face of the same age at the same size, cheeks and forehead aren't emptier: there is beard shadow, red, brown and pale in one face, and lines where it folds `CB`
 - **MUA18** No good number was taken as proof of real skin: the meter finds carved faces, but smooth ones pass it `CB`
+- **MUA19** Each person has a face chart for each story day: sweat, dirt, sun, wounds, tiredness, tears `CB`
+- **MUA20** Old-age and character make-up goes on to the neck, ears, hands and hairline `CB`
+- **MUA21** Make-up inside the story looks like make-up: an edge, a crack, a thumb mark `CB`
+- **MUA22** A last look before each shot: shine, sweat, lips, eyes, dirt and wounds were compared with the shot before `BF`
+- **MUA23** Tears start at a corner of the eye and leave a wet track; the nose runs and the eyes stay red for a while `BF`
+- **MUA24** Sweat grows and dries through the scene, and drops run downwards `BF`
+- **MUA25** A wound has a cause, a direction and an age: fresh, dark, scab, yellow bruise `BF`
+- **MUA26** Blood is soaked up by cloth, dries brown and stays on what touched it `BF`
+- **MUA27** Moles, scars and spots stay in their place while the face moves `F`
+- **MUA28** Skin folds and stretches where the face moves, and goes back `F`
+- **MUA29** Colour comes and goes with the body: red after running, pale after a shock, blotched after crying `F`
+- **MUA30** Lips and teeth keep their colour, shape and number while the person speaks `F`
 
 ## Eyes and ears (EYE)
 
@@ -636,6 +793,14 @@ On a real set: Director of photography, operator, focus puller.
 - **CAM15** There is something close, something middle and something far `B` *level 2*
 - **CAM16** The height of the camera means something `B` *level 2*
 - **CAM17** Camera height, distance and lens are written down, so the reverse shot can match `BF`
+- **CAM18** Over a shoulder we see the right shoulder: this person's hair, collar and height `B`
+- **CAM19** Space above the head and in front of the look stays right while people move, and the frame follows a moment late, as a person would `BF`
+- **CAM20** A long lens brings the background near and soft, a short one sends it away and sharp, and that doesn't change inside a take without a reason `BF`
+- **CAM21** High, flying and crane views start or end on somebody `BF`
+- **CAM22** Second-unit shots (hands, skies, roads, animals, crowds) have the lens, light and weather of the main scene `BF`
+- **CAM23** Exposure is set for one thing in each shot and stays there `BF`
+- **CAM24** Focus passes to the next person on a look, a word or a turn, takes about a breath, and doesn't hunt `F`
+- **CAM25** A camera that walks with people floats, and never bounces with the steps `F`
 
 ## Camera movement (GRI)
 
@@ -672,6 +837,9 @@ On a real set: Gaffer, electricians.
 - **LIG11** Eyes have one believable reflection `B`
 - **LIG12** Light changes a little during a long scene `B` *level 2*
 - **LIG13** Someone is badly lit, because of where they stand `B` *level 2*
+- **LIG14** When a person walks, the light on the face changes with each window, door and lamp they pass `BF`
+- **LIG15** The flicker of a fire, a film or a television is uneven, and reaches faces, walls and eyes together `BF`
+- **LIG16** No shadow of a camera, or of a person who isn't there, is in the picture `BF`
 
 ## Physical effects (SPF)
 
@@ -683,6 +851,9 @@ On a real set: Special effects.
 - **SPF04** Breath, rain and spray are the right size next to people `BF`
 - **SPF05** Things that break do so where they were weak `BF`
 - **SPF06** The effect is a little smaller than expected `BF` *level 2*
+- **SPF07** Fire eats something, lights what is near it, and its smoke goes up and away `F`
+- **SPF08** Rain falls at one angle, wets shoulders and hats first, and runs off `F`
+- **SPF09** A bang comes in order: flash, push, smoke; from far away the sound comes later `F`
 
 ## Stunts and safety (STU)
 
@@ -695,6 +866,25 @@ On a real set: Stunt coordinator, safety officer.
 - **STU05** Nothing shows a viewer how to hurt themselves or others `SBX`
 - **STU06** Children are never shown in a way that is unsafe or unsuitable `SCBX`
 - **STU07** A stunt inside the story looks rehearsed, and a real fall doesn't `F` *level 2*
+- **STU08** A stunt is told in three parts: we see the danger, it happens, and it costs something `SB`
+- **STU09** A fight has distance, anger and mistakes: blows miss, cloth tears, people hold on to each other `BF`
+- **STU10** A double has the height, build, hair, clothes and run of the person, and the face is hidden for a reason `BF`
+- **STU11** Crashes and breaks leave damage that is still there later `BF`
+- **STU12** Every blow has an answer: the body gives way to it, at the right moment and in the right direction `F`
+- **STU13** A fall begins with lost balance, then the arms, then the ground `F`
+- **STU14** Rider and horse move together: seat, reins and steps agree `F`
+
+## Care for performers (WEL)
+
+On a real set: Intimacy coordinator, chaperone, set teacher, welfare officer.
+
+- **WEL01** Every kiss, embrace or undressing is in the script for a reason, and its limits are written down before a picture is made `S`
+- **WEL02** Nobody under eighteen, or who could be taken for it, is in a romantic, undressed or suggestive picture: not in a version, a test or a reject either `SCPBFEX`
+- **WEL03** Touch between people is wanted, refused or feared, and we can tell which `BF`
+- **WEL04** A child in a hard scene is shown by what it does and sees, and the worst stays out of the picture `BF`
+- **WEL05** The tool didn't open, shorten or wet anybody's clothes on its own `BF`
+- **WEL06** Nobody is shown helpless, humiliated or undressed only for a laugh `SBX`
+- **WEL07** A scene about suicide, self-harm, abuse or illness shows no method, and somebody who knows the subject has read it `SBX`
 
 ## Computer faults (VFX)
 
@@ -715,6 +905,12 @@ On a real set: Visual effects supervisor.
 - **VFX13** What goes behind something, or out of the picture, comes back the same `F`
 - **VFX14** Nothing shimmers, boils or breathes on parts that should be still `F`
 - **VFX15** Fast hands, turns and crossings were watched one frame at a time `F`
+- **VFX16** What was added sits in the picture: the same blur, haze, side of light and depth of black `FE`
+- **VFX17** It stays exactly in its place when the camera moves `FE`
+- **VFX18** What is in front passes in front of it: hair, smoke, rain, a hand `FE`
+- **VFX19** Painted distance has less contrast and more air the farther away it is `E`
+- **VFX20** Each repair was watched moving, not only on a still `E`
+- **VFX21** Three people who weren't told about it didn't notice the repair `E`
 
 ## Filmed shots (SHT)
 
@@ -767,6 +963,18 @@ On a real set: Camera operator, focus puller, script supervisor, data wrangler, 
 - **SHT45** The kept clip was downloaded in the best quality, opened, named and stored twice before the next order `F`
 - **SHT46** Rejected clips are kept with their reason `F` *level 2*
 
+## Camera files (DAT)
+
+On a real set: Digital imaging technician, camera assistant with the slate, loader.
+
+- **DAT01** Each file has scene, shot and try in its name, the same in the log, on the disk and in the edit `F`
+- **DAT02** After the download the file was played to its last frame, and has the right length and size `F`
+- **DAT03** The original is never changed: every repair is a new file with a new number `F`
+- **DAT04** All clips of a scene have the same frame rate, size and colour kind, or were converted once, on purpose `F`
+- **DAT05** A first colour setting was made on one good clip of the scene and tried on all the others the same day `F`
+- **DAT06** Prompt, pictures, model and settings of each kept take are stored with it `F`
+- **DAT07** There are two copies in two places, and one of them isn't this computer `FE`
+
 ## Editing (EDT)
 
 On a real set: Editor, assistant editor.
@@ -785,6 +993,9 @@ On a real set: Editor, assistant editor.
 - **EDT12** Someone who hasn't read the script told us the story back `E`
 - **EDT13** The film was watched once without sound, and once with eyes closed `E` *level 2*
 - **EDT14** The best shot was cut because it slowed the film, or we can say why not `E` *level 2*
+- **EDT15** We see the listener about as often as the speaker `E`
+- **EDT16** The weak second of each clip lies outside the cut `E`
+- **EDT17** The rough version works without effects and music `E`
 
 ## Sound (SND)
 
@@ -808,6 +1019,13 @@ On a real set: Sound designer, foley, mixer.
 - **SND16** Under every line of speech there is the quiet sound of that room or street, without holes `E`
 - **SND17** Clicks, hums, hiss and machine sounds nobody meant are gone `E`
 - **SND18** Sound and picture are in time at the start, in the middle and at the end `E`
+- **SND19** Steps, cloth and things handled were made for this picture, person by person, in time with it `E`
+- **SND20** The sound goes with the person: left, right, near, far, behind a door `E`
+- **SND21** Everybody in one room is heard in the same room `E`
+- **SND22** A sound from the next scene, or the last, crosses the cut where it helps `E`
+- **SND23** Speech, music and effects are never all loud at once `E`
+- **SND24** There is a list of the lines to be recorded again, each with its reason `E`
+- **SND25** The mix was heard on a phone, a laptop, headphones and a television `E`
 
 ## Music (MUS)
 
@@ -822,6 +1040,9 @@ On a real set: Composer, music supervisor.
 - **MUS07** We have the right to use it, in writing `E`
 - **MUS08** Music heard by the people in the scene comes from something we see `E` *level 2*
 - **MUS09** The theme comes back changed `E` *level 2*
+- **MUS10** Players, room and recording sound like the year and the money of the story `E`
+- **MUS11** Under speech the tune keeps out of the range of the voices `E`
+- **MUS12** The music was fitted to the picture, not the picture to the music, unless that was the plan `E`
 
 ## Colour and finish (COL)
 
@@ -835,6 +1056,8 @@ On a real set: Colourist.
 - **COL06** Dark scenes can be seen on a phone in daylight `E`
 - **COL07** It was compared with a real film or photograph of the time `E`
 - **COL08** Each world or day in the story has its own slight difference `E` *level 2*
+- **COL09** Shots were matched to each other first, and the look was added after that `E`
+- **COL10** Skin was compared with the approved portrait on a plain, neutral screen `E`
 
 ## Titles (TIT)
 
@@ -858,6 +1081,9 @@ On a real set: Post-production supervisor, assistant editor.
 - **PST04** Size, frame rate, loudness and length are what the place of showing asks for `E`
 - **PST05** A version without music and speech, and one without titles, can be made `E`
 - **PST06** The finished file was opened from where it was saved, and played to the end `EX`
+- **PST07** Nothing flashes more than three times in a second `EX`
+- **PST08** Subtitles for people who can't hear name the speaker and the sounds that matter `EX`
+- **PST09** The project could be opened again in a year: files, fonts, versions and notes are together `EX`
 
 ## Release (REL)
 
@@ -873,4 +1099,8 @@ On a real set: Distributor, legal clearance.
 - **REL08** The poster and first picture are true to the film `X`
 - **REL09** Credits name the people who worked on it, and the tools used `X`
 - **REL10** The film was checked on a phone, a laptop and a television `X` *level 2*
+- **REL11** The trailer gives the promise of the film and not its end `X`
+- **REL12** The poster can be read at the size of a thumbnail, and its faces are the faces in the film `X`
+- **REL13** The text about the film is true: who made it, with what, and what is invented `X`
+- **REL14** Music, voices and faces in the trailer and on the poster have their own permission `X`
 

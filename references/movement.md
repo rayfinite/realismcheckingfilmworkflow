@@ -75,7 +75,7 @@ Avoid "gracefully", "smoothly", "slowly", "dynamic motion" and "natural movement
 2. Slowly, once per hand.
 3. As a strip: `python3 scripts/motion_sheet.py clip.mp4 sheet.jpg`. Compare the first and last picture, count, and read the footprints. A standing foot draws an upright bar, a sliding one a slanted bar. If marks on the ground slant too, the camera was guessed wrong.
 4. Faces with `face_check.py`, eyes with `eye_meter.py`.
-5. Checklist departments MOV, ACT, BOD, CON and VFX.
+5. Checklist departments MOV, CHO, HND, FOO, ACT, BOD, CON and VFX. Hands, feet, blocking and weak acting: `acting.md`.
 
 ## What can't be measured
 We tried. Trembling, limb length and joint speed were measured on about 30 pieces of real film from the 1940s and 50s and on about ten generated clips. The real film, small and shaky as it was, scored the same or worse, so those numbers were thrown away. Published measures also agree only partly with people: about 0.6 where people agree with each other at about 0.7. Use tools to *find* the moment and eyes to judge it, the user's above all.

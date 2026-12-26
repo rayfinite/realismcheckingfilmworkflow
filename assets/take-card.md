@@ -10,10 +10,12 @@ One per take, filled in before anything is ordered. Two minutes here are cheaper
 | Start picture, end picture | approved files |
 | Camera | starts on … goes … ends on … / who or what leads it |
 | People | names, portrait and face sheet files |
-| Words | who says what (said aloud with a watch: … s) |
+| Each person | wants (a verb) … / tries … / changes at the word or thing … / listener does … |
+| Hands and feet | which hand does what, where it stops / are the feet in the picture, how many steps |
+| Words | who says what, to whom, to get what (said aloud with a watch: … s) |
 | Must not change | clothes, hair, things in hands, number of people, light side, weather |
 | Likely to break | hands, feet, crossing, turning away, small faces, letters |
 | Order | tool, model, seconds, size, shape, sound, copies, price |
 | Plan B | the cut-in or second size that saves the scene |
 
-After filming: `clip_check.py` line · who watched it · verdict (keep / keep seconds … to … / retake / back to the board) · what was wrong in one sentence · the one thing changed next.
+After filming: `clip_check.py` line · hands counted (`hand_sheet.py`) · words checked (`speech_check.py`) · who watched it · verdict (keep / keep seconds … to … / retake / back to the board) · what was wrong in one sentence · the one thing changed next.

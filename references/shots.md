@@ -28,23 +28,25 @@ It gives **ok**, **LOOK** (go to that second and watch) or **FAULT** (don't use 
 | Colour from start to end | 6 | light may change; colour hardly ever does |
 | First and last frame | 4% moved, 7% size, 5 in light or colour | more than that and the next clip won't join |
 
-It is blind to hands, feet, things that change, wrong actions and bad acting. In a test with 600 clips from strong tools, one of the best AI reviewers found about half as much as people did, and most of its answers were wrong. So a clean measurement means "now watch it", never "keep".
+It is blind to hands, feet, things that change, wrong actions and bad acting (for these: `hand_sheet.py`, `motion_sheet.py`, `speech_check.py` and `acting.md`). In a test with 600 clips from strong tools, one of the best AI reviewers found about half as much as people did, and most of its answers were wrong. So a clean measurement means "now watch it", never "keep".
 
 ## 3. Watch, once for each kind of fault
 A fault usually lasts two or three seconds in one corner. One look for everything misses it.
 
 | Pass | Look only at |
 |---|---|
-| 1. Full speed, with sound, no notes | Do I believe it? What happened? Is that what the script says, in that order, and nothing more? This is the most common fault of all |
+| 1. Full speed, with sound, no notes | Do I believe it? What does each person want? What happened? Is that what the script says, in that order, and nothing more? This is the most common fault of all |
 | 2. Faces | same person from small to large and after each turn; eyes, blinks, skin colour |
-| 3. Each hand, then the feet | fingers, grip, sliding, weight (`movement.md`) |
+| 3. Each hand, then the feet | `hand_sheet.py`: count in every tile. `motion_sheet.py`: upright bars for standing feet (`acting.md`, 4 and 5) |
 | 4. Things | count them; state (open, full, worn); floating, melting, splitting, appearing, passing through |
 | 5. Background and edges | people who join, vanish or walk in step; walls and railings that bend; letters |
 | 6. Camera | the path on the card, soft start and stop, focus on the one who matters, each size long enough to read |
-| 7. Sound only, then lips | every word, right mouth; lips closed on p, b, m; nothing extra. Sound may be 45 ms early or 125 ms late before people notice |
+| 7. Sound only, then lips | every word, right mouth; lips closed on p, b, m; nothing extra. Sound may be 45 ms early or 125 ms late before people notice. `speech_check.py --says "…" --lips lips.jpg` |
 | 8. Between its neighbours | cut it in with the shot before and after: direction, look, hand, light, colour, speed |
 
-For passes 2 to 5 use `motion_sheet.py`, `eye_meter.py` and quarter-size crops. Then the sheet: `checklist.py sheet --dept SHT,CON,MOV,GRI --step F`.
+For passes 2 to 5 use `motion_sheet.py`, `eye_meter.py` and quarter-size crops. Then the sheets. All 324 filming lines for every take is too much, and nobody marks them honestly, so split them:
+- **each take**: `checklist.py sheet --step F --dept SHT,HND,FOO`, plus `ACT` if we see a face, `VOI` if somebody speaks, `CHO` for a dance, fight, crowd or piece of work
+- **each finished scene**, all its takes side by side: `checklist.py sheet --step F` once, department by department, with `crew.md` beside it
 
 ## 4. Decide
 - **Keep**, or **keep these seconds.** Most good shots use part of a clip.

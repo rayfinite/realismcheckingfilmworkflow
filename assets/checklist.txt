@@ -44,6 +44,17 @@ S|1|An outside review was read, and each point was checked instead of obeyed
 EX|1|What this film taught us was written into the skill
 CLPBF|1|Free tools and free research came first, and before every paid order the user was told how many pictures and what they cost
 CLPBF|1|After an order that broke off, the full record of the service was read before anything was ordered again
+@SCH|Planning and running the day|Unit production manager, production coordinator, first and second assistant director, production assistant
+SB|1|The script was broken down: each scene lists its people, clothes, props, animals, vehicles, effects, weather and sounds
+SB|1|There is a plan B for each tool, place or person the film can't do without
+BF|1|The order of work is hardest first, then by place and light, never by page number
+BF|1|The day's list says which takes, in which order, with which files, and what they may cost
+BF|1|Everything a take needs is ready before it is ordered: approved pictures, portraits, words, voice, length
+BF|1|The tools' daily limits and reset times are known, and the work is planned round them
+BF|1|No two jobs change the same file at the same time
+F|1|After each batch there is a short report: made, kept, failed, spent, next
+F|1|A scene is closed only when script, continuity and editor all have what they need
+EX|1|The time was counted back from the release day, with room for sound, music and corrections
 @RES|Research|Researcher, art department assistant, adviser
 SLP|1|The user was asked what they remember of places and people like these
 SLP|1|Every place has at least two real photographs behind it, also places seen for seconds
@@ -60,6 +71,8 @@ P|2|References include backs, feet, hands and the insides of things
 L|2|References show the same place in bad weather and at night
 SLP|3|Three independent sources agree on each detail seen in close-up
 S|1|We looked up what was really being made, sold or done there then, by whom and for how much
+SLP|1|Where people, a faith, a language or an illness aren't ours, somebody it concerns has read it, or it is marked as unchecked
+SP|1|Work, police, army, medicine and farming are done in the right order and with the right words
 @DIR|Directing|Director
 SB|1|Each scene has one thing the audience must feel, written down
 B|1|Each shot has one job, and we can say it
@@ -75,6 +88,15 @@ B|2|One shot in each scene is held a little longer than is comfortable
 B|2|Something important happens partly out of frame
 B|2|A shot from early in the film comes back changed
 B|1|Every good supporting part is seen more than once
+F|1|For each take three questions were answered: do I believe it, is it clear, do I want to see it again
+@STB|Storyboard and planning pictures|Storyboard artist, concept artist, previsualisation artist
+B|1|Somebody who hasn't read the script can tell the scene from the board alone
+B|1|Arrows or notes show who moves and how the camera moves
+B|1|Each picture shows the moment that matters, not the one before it
+B|1|The joins were planned too: the end of one shot was laid beside the start of the next
+B|1|The board was played as a film at real length, with rough voices and sound
+B|1|For a difficult move there is a simple plan with heights, distances and lens
+LPB|1|The general picture of a place or person was agreed before anybody worked on details
 @ADB|Crowd and timing|Assistant directors, crowd coordinator
 BF|1|No two people in a crowd have the same face, clothes or pose
 BF|1|A crowd has different ages and builds, with children and old people where they would be
@@ -108,6 +130,7 @@ C|3|The face is built from three or more unrelated descriptions, never from "a m
 CB|1|The script was searched for every line about this person's face, hands, clothes and habits, and the picture agrees
 C|1|The face was seen in at least six ways before it was approved: front, side, full length, laughing, in bad weather, in costume
 CB|1|Every name that came up twice in the image search was told to the user in the message itself, not only in the file
+C|1|A crowd has a few faces we would know again, each with a small story of its own
 @ACT|Performance|Actors, movement and intimacy coaches
 BF|1|The eyes look at a definite thing
 BF|1|Both eyes look at the same thing
@@ -125,6 +148,30 @@ BF|2|Each person has one habit nobody mentions
 BF|2|People start a movement, change their mind and do something else
 BF|2|Tiredness grows during the day of the story
 BF|2|Two people in a scene are never at the same energy
+SB|1|In each scene each person wants one thing from somebody there, written as a verb: to get, to hide, to delay, to be forgiven
+SB|1|The scene is cut into beats: a new one starts when a try fails, news arrives or the power changes hands
+B|1|The prompt says what the person does and sees, not what they feel: looks at the door, starts to speak, puts the cup down
+F|1|Each new beat can be seen: speed, distance, voice or look changes
+F|1|People do something to each other instead of showing a feeling: without sound we would say "he is begging", not "he is sad"
+F|1|A reaction starts at the word that causes it, often before the other has finished
+F|1|News takes a moment to land: it is heard, understood and then answered
+F|1|Nobody knows the end of the scene at its beginning, and it doesn't show in the face
+F|1|A feeling has a cause we saw, grows, and needs time to go away: nobody is fresh again in the next shot
+F|1|Every pause has something in it: a decision, a lie being built, an answer swallowed
+F|1|Gestures don't act out the words: no hand on the heart for love, no shrug for "I don't know"
+F|1|People do a small task while they talk, and it stops at the line that hits them
+F|1|People don't react all at once, all in the same way
+F|1|The size of the acting fits the size of the shot: less in a close-up, clearer in a wide
+F|1|The eyes are awake between the lines: they search, check the other person, go away to think
+F|1|Nobody asks the audience to laugh or to pity them
+F|1|We can see who has the power: who takes space, who waits, who looks away first
+F|1|Under stress it is still the same person: the same way of standing, the same hands
+F|1|Breath comes before a line, stops at a shock and goes out after it
+F|1|Crying, laughing and fear are fought against, and the fight is what we see
+F|1|The first and last half second belong to the scene: nobody starts or stops like a doll being switched on
+F|2|Something small happens between two people that nobody planned: a look held too long, a line half spoken
+F|2|An important line was tried with three different wants, and the best was kept
+F|2|Somebody who doesn't know the story could say in one sentence what each person wants
 @MOV|Movement|Movement coach, choreographer, stunt coordinator
 BF|1|Every movement has a reason that somebody watching could name
 BF|1|The picture is caught in the middle of a movement: weight on one leg, a hand not there yet
@@ -155,6 +202,54 @@ F|2|Old people keep both feet down longer and turn in several steps
 F|2|The body shows a feeling before the face does
 F|3|The action was acted out or found in real film, timed, and compared with the clip
 F|3|Two people passing something over adjust to each other before the hands meet
+@CHO|Choreography and blocking|Choreographer, movement director, fight arranger, director with the actors
+SB|1|A floor plan shows where each person starts, moves and ends, and on which word
+B|1|Long or complicated movement is split into phrases the tool can hold, each ending in a pose that can be matched
+BF|1|Each move changes something between people: nearer, farther, higher, lower, in the way
+BF|1|Nobody walks somewhere only because the camera needs it
+BF|1|Every important body can be seen; nobody is hidden by accident
+BF|1|The move was planned for this lens: it goes towards, away or across, and isn't lost at the edge
+F|1|A move has a start, a middle and an end, and the end is still for a moment
+F|1|Weight can be felt: a body leaves the ground by pushing off and comes back by giving way
+F|1|Each person has their own way of moving: heavy or light, straight or wandering, sudden or drawn out, held or loose
+F|1|A dance, a job or a fight has a rhythm with holes in it: not every count is used
+F|1|In a group each body is a little early or late, and tired people are later
+F|1|Partners lean, pull and catch with real force: arms stretch, feet grip, cloth pulls
+F|1|A slap, a handshake or an embrace really reaches the other body, at the right distance
+F|1|A turn starts in the eyes or the feet, and hair and skirts arrive last
+F|1|Steps, marches and work movements are the ones people did in that place and time
+F|1|Over several shots the count goes on: the same foot, arm and turn continue after the cut
+FE|1|Movement and music, or movement and the noise of the work, meet at the points that matter
+F|2|One wrong step, stumble or gasp was kept
+@HND|Hands|Hand double, movement coach, script supervisor
+B|1|A hand is in the picture because the story needs it; others are in pockets, behind things or out of frame, for a reason
+BF|1|Every hand near the camera was cut out large and counted: four fingers and a thumb, with the joints in the right places
+BF|1|A hand is as long as the face from chin to the middle of the forehead, and both are the same size
+F|1|Every clip with hands went through `hand_sheet.py`, and each strip was looked at large
+F|1|The number of fingers stays the same, also when they cross, close or go behind something
+F|1|Left stays left and right stays right: the thumb is on the right side all the time
+F|1|Each hand has an arm and a shoulder at every moment, and no extra hand comes in
+F|1|The grip fits the thing: fingers close round it, and fingertips press flat
+F|1|The thing moves with the hand, not before it, after it or through it
+F|1|When a hand lets go, the thing falls, stays or is taken by another hand
+F|1|Fingers don't melt into each other, into hair, cloth or food
+F|1|When two people's hands meet, every finger can still be given to its owner
+F|1|Nails, rings, scars, dirt and cuffs stay on the same hand
+F|1|A resting hand rests: a little curled, not flat, stiff or posed
+F|1|Fine work does what it says: the button is through the hole, the word is on the paper, the knot holds
+@FOO|Feet and ground|Movement coach, stunt coordinator, foley artist
+B|1|A long walk in full figure is ordered only when the story needs the feet
+F|1|On a normal step the heel lands first, the foot rolls, and the toes push off
+F|1|The body travels as far as the steps carry it, not farther
+F|1|Each foot touches the ground it stands on: no gap, no sinking in, a shadow right under it
+F|1|The hips move over the standing foot before the other one leaves the ground
+F|1|Feet go left, right, left: none is used twice and none changes sides
+F|1|The ground answers: dust, prints, creaking boards, bent grass, a splash
+F|1|Feet go round or over things, and meet each stair at its height
+F|1|When somebody stops, turns or stands up, the feet do it first or at the same time
+F|1|If the feet are out of the picture, the walk can still be read in head, shoulders and hips
+F|1|Riders' feet are in the stirrups, drivers' on the pedals, ladder climbers' on the rungs
+F|1|Every walk was looked at on the ground strip of `motion_sheet.py`: a standing foot draws an upright bar
 @VOI|Voice and speech|Dialect coach, voice cast, dialogue replacement
 SE|1|Every voice can be told from the others with eyes closed
 E|1|Every word can be understood on a phone speaker
@@ -169,6 +264,24 @@ E|1|Names of people and places are said the same way every time
 E|2|Voices change with cold, heat, dust, running and crying
 E|2|A real person has recorded the lines that matter most
 SE|1|A narrator, if there is one, was cast like a part, from three voices
+S|1|Every line can be said in one breath by this person, or breaks where they would breathe
+FE|1|Each line is said to somebody, to get something from them
+FE|1|The stressed word is the one with the news in it, and a sentence has only one
+FE|1|No two lines in a row have the same tune, and sentences don't all fall or all rise at the end
+FE|1|Speed changes inside a speech: quick over what is known, slower at what costs something
+FE|1|It sounds as if the words are being found now, not read
+FE|1|The pause is in front of the difficult word, not at the comma
+FE|1|Answers come at the speed of thought: some overlap, some are late, and no two gaps are the same
+FE|1|The voice works as hard as the body: breath after running, strain when lifting, small in bed
+FE|1|Loudness fits the distance to the listener, not to the microphone
+FE|1|The ends of sentences can still be heard
+FE|1|Big feeling isn't only shouting: somewhere the voice gets smaller
+FE|1|A joke is said by someone who doesn't know it is one
+FE|1|Words, order and names are as in the script, checked by ear and with `speech_check.py`
+FE|1|The accent is the same in the first scene and the last, and fits family, place and schooling
+FE|1|Small sounds are there: a sniff, a laugh through the nose, a swallowed word
+FE|1|A new voice on old lips was matched to breath, effort and mouth shape, not only to the start of each word
+FE|2|Each line that matters was tried three ways and chosen with eyes closed
 @LOC|Locations|Location manager, scout
 L|1|We know what this place is for when no film is being made
 L|1|We know who built it, from what, and who mends it
@@ -312,6 +425,7 @@ PB|1|Number plates belong to the place, or can't be read
 PB|1|Wheels, mirrors, lamps and doors are complete and on the right side
 F|1|Wheels turn at the speed of the car, and dust or spray comes from them
 P|2|The car fits the owner's job, family and vanity
+F|1|The driver steers, looks at the road and works the pedals, and the car leans in bends and dips when it brakes
 @GRE|Ground and plants|Greens department
 LB|1|Plants grow in that region and season
 LB|1|The ground has the right colour and grain, the same in every shot
@@ -333,6 +447,7 @@ B|1|Working animals look worked: dusty coat, rubbed patches, uneven mane
 BF|1|Nobody stands where a real animal would kick them, unless the scene is about that
 BF|2|There are strays, birds and insects that nobody invited
 BF|2|The animal has moods across the film
+F|1|Four-legged animals put their feet down in their own order, and no hoof or paw slides
 @ARM|Weapons|Armourer
 P|1|The weapon is right for the year, the country and the person's money
 PB|1|It is the same weapon, held the same way, in every shot
@@ -401,6 +516,16 @@ CB|2|Eyebrows, ears, nostrils and arms have hair too
 CB|2|People in one village have been to the same barber
 CB|1|The way he wears his hair comes from dated pictures of men or women of that age and money, not from today's barber
 CB|1|A colour word in the script was turned into real hair of that age: faded, several tones, grey first at the temples, brows paler
+CB|1|There are front, side and back pictures of the hair for each story day
+CB|1|Hair tells the day: who did it, when it was last washed, who had time for it
+CB|1|Brows, arms, neck and beard belong to the same head: related colour, same age
+CB|1|A wig, hairpiece or false beard has no visible edge, unless the story wants it seen
+BF|1|Parting, strands on the forehead, plaits and ribbons are as they were in the shot before
+BF|1|Wet, sweaty, dusty and windblown hair goes through its stages in the right order
+BF|1|When a hat comes off, the hair shows that it was there
+F|1|Hair moves as strands with weight and comes to rest: it doesn't float, boil or turn into a cap
+F|1|Hair doesn't grow through a hat, a collar, a hand or an ear
+F|1|Beard and moustache keep their edge, length and gaps when the mouth opens
 @MUA|Skin and make-up|Make-up artist, prosthetics
 CB|1|Skin texture fits the distance: pores only on the nose and inner cheeks, and only very near; no tiny wrinkles all over, like leather
 CB|1|Skin colour is uneven: nose, ears, neck, eyelids, knuckles
@@ -420,6 +545,18 @@ CB|2|Skin changes during the story: burn, dirt, dryness
 CB|3|Skin still holds when the face is enlarged to fill the screen
 CB|1|Laid beside a real face of the same age at the same size, cheeks and forehead aren't emptier: there is beard shadow, red, brown and pale in one face, and lines where it folds
 CB|1|No good number was taken as proof of real skin: the meter finds carved faces, but smooth ones pass it
+CB|1|Each person has a face chart for each story day: sweat, dirt, sun, wounds, tiredness, tears
+CB|1|Old-age and character make-up goes on to the neck, ears, hands and hairline
+CB|1|Make-up inside the story looks like make-up: an edge, a crack, a thumb mark
+BF|1|A last look before each shot: shine, sweat, lips, eyes, dirt and wounds were compared with the shot before
+BF|1|Tears start at a corner of the eye and leave a wet track; the nose runs and the eyes stay red for a while
+BF|1|Sweat grows and dries through the scene, and drops run downwards
+BF|1|A wound has a cause, a direction and an age: fresh, dark, scab, yellow bruise
+BF|1|Blood is soaked up by cloth, dries brown and stays on what touched it
+F|1|Moles, scars and spots stay in their place while the face moves
+F|1|Skin folds and stretches where the face moves, and goes back
+F|1|Colour comes and goes with the body: red after running, pale after a shock, blotched after crying
+F|1|Lips and teeth keep their colour, shape and number while the person speaks
 @EYE|Eyes and ears|Actor, director of photography and make-up artist together
 CB|1|A close-up of this person's eyes and one of the ear were made and approved, and every later picture uses them as a reference
 CBF|1|Both eyes reflect the same thing, in the same place and shape, and it is something that is really there: sky, window, lamp, fire
@@ -508,6 +645,14 @@ B|2|A few frames are a little wrong, as if caught in time
 B|2|There is something close, something middle and something far
 B|2|The height of the camera means something
 BF|1|Camera height, distance and lens are written down, so the reverse shot can match
+B|1|Over a shoulder we see the right shoulder: this person's hair, collar and height
+BF|1|Space above the head and in front of the look stays right while people move, and the frame follows a moment late, as a person would
+BF|1|A long lens brings the background near and soft, a short one sends it away and sharp, and that doesn't change inside a take without a reason
+BF|1|High, flying and crane views start or end on somebody
+BF|1|Second-unit shots (hands, skies, roads, animals, crowds) have the lens, light and weather of the main scene
+BF|1|Exposure is set for one thing in each shot and stays there
+F|1|Focus passes to the next person on a look, a word or a turn, takes about a breath, and doesn't hunt
+F|1|A camera that walks with people floats, and never bounces with the steps
 @GRI|Camera movement|Grips
 F|1|One movement per shot, or none
 F|1|It starts and stops for a reason in the scene
@@ -536,6 +681,9 @@ B|1|Colour of light fits its source: sun, oil lamp, bulb, screen
 B|1|Eyes have one believable reflection
 B|2|Light changes a little during a long scene
 B|2|Someone is badly lit, because of where they stand
+BF|1|When a person walks, the light on the face changes with each window, door and lamp they pass
+BF|1|The flicker of a fire, a film or a television is uneven, and reaches faces, walls and eyes together
+BF|1|No shadow of a camera, or of a person who isn't there, is in the picture
 @SPF|Physical effects|Special effects
 BF|1|Smoke, steam, dust, water and fire move with the wind and gravity
 BF|1|They leave something behind: wet, ash, a mark
@@ -543,6 +691,9 @@ BF|1|Dust rises where something touched the ground, and settles
 BF|1|Breath, rain and spray are the right size next to people
 BF|1|Things that break do so where they were weak
 BF|2|The effect is a little smaller than expected
+F|1|Fire eats something, lights what is near it, and its smoke goes up and away
+F|1|Rain falls at one angle, wets shoulders and hats first, and runs off
+F|1|A bang comes in order: flash, push, smoke; from far away the sound comes later
 @STU|Stunts and safety|Stunt coordinator, safety officer
 SBF|1|Falls, fights and rides could be done by a real person of that age
 F|1|Bodies fall with weight, and land before they stop
@@ -551,6 +702,21 @@ SB|1|Danger is prepared: we see the height, the distance or the speed first
 SBX|1|Nothing shows a viewer how to hurt themselves or others
 SCBX|1|Children are never shown in a way that is unsafe or unsuitable
 F|2|A stunt inside the story looks rehearsed, and a real fall doesn't
+SB|1|A stunt is told in three parts: we see the danger, it happens, and it costs something
+BF|1|A fight has distance, anger and mistakes: blows miss, cloth tears, people hold on to each other
+BF|1|A double has the height, build, hair, clothes and run of the person, and the face is hidden for a reason
+BF|1|Crashes and breaks leave damage that is still there later
+F|1|Every blow has an answer: the body gives way to it, at the right moment and in the right direction
+F|1|A fall begins with lost balance, then the arms, then the ground
+F|1|Rider and horse move together: seat, reins and steps agree
+@WEL|Care for performers|Intimacy coordinator, chaperone, set teacher, welfare officer
+S|1|Every kiss, embrace or undressing is in the script for a reason, and its limits are written down before a picture is made
+SCPBFEX|1|Nobody under eighteen, or who could be taken for it, is in a romantic, undressed or suggestive picture: not in a version, a test or a reject either
+BF|1|Touch between people is wanted, refused or feared, and we can tell which
+BF|1|A child in a hard scene is shown by what it does and sees, and the worst stays out of the picture
+BF|1|The tool didn't open, shorten or wet anybody's clothes on its own
+SBX|1|Nobody is shown helpless, humiliated or undressed only for a laugh
+SBX|1|A scene about suicide, self-harm, abuse or illness shows no method, and somebody who knows the subject has read it
 @VFX|Computer faults|Visual effects supervisor
 BF|1|No text, watermark or sign of the tool is in the picture
 BF|1|Edges of hair, hats, wires and spokes are clean and complete
@@ -567,6 +733,12 @@ F|1|First, middle and last frame were laid side by side: same face, hat, buttons
 F|1|What goes behind something, or out of the picture, comes back the same
 F|1|Nothing shimmers, boils or breathes on parts that should be still
 F|1|Fast hands, turns and crossings were watched one frame at a time
+FE|1|What was added sits in the picture: the same blur, haze, side of light and depth of black
+FE|1|It stays exactly in its place when the camera moves
+FE|1|What is in front passes in front of it: hair, smoke, rain, a hand
+E|1|Painted distance has less contrast and more air the farther away it is
+E|1|Each repair was watched moving, not only on a still
+E|1|Three people who weren't told about it didn't notice the repair
 @SHT|Filmed shots|Camera operator, focus puller, script supervisor, data wrangler, quality control
 F|1|Each take has a card before it is ordered: what happens second by second, start and end picture, camera path, who is in it, what must not change, price
 F|1|The start and the end picture can be joined by one move of a real camera in that many seconds, and nothing solid is in its way
@@ -614,6 +786,14 @@ F|1|After three failed tries the shot was changed, not the wording
 F|1|Faults are counted by kind after each scene, and the next cards avoid the ones that keep coming back
 F|1|The kept clip was downloaded in the best quality, opened, named and stored twice before the next order
 F|2|Rejected clips are kept with their reason
+@DAT|Camera files|Digital imaging technician, camera assistant with the slate, loader
+F|1|Each file has scene, shot and try in its name, the same in the log, on the disk and in the edit
+F|1|After the download the file was played to its last frame, and has the right length and size
+F|1|The original is never changed: every repair is a new file with a new number
+F|1|All clips of a scene have the same frame rate, size and colour kind, or were converted once, on purpose
+F|1|A first colour setting was made on one good clip of the scene and tried on all the others the same day
+F|1|Prompt, pictures, model and settings of each kept take are stored with it
+FE|1|There are two copies in two places, and one of them isn't this computer
 @EDT|Editing|Editor, assistant editor
 E|1|Each cut gives something new: a fact, a face, a place, a feeling
 E|1|We cut on movement or on a look, not at the end of a sentence every time
@@ -629,6 +809,9 @@ E|1|The film was watched once from start to end without stopping
 E|1|Someone who hasn't read the script told us the story back
 E|2|The film was watched once without sound, and once with eyes closed
 E|2|The best shot was cut because it slowed the film, or we can say why not
+E|1|We see the listener about as often as the speaker
+E|1|The weak second of each clip lies outside the cut
+E|1|The rough version works without effects and music
 @SND|Sound|Sound designer, foley, mixer
 E|1|Everything we see touch something makes a sound
 E|1|Each place has a constant background of its own
@@ -648,6 +831,13 @@ E|2|Sounds were recorded or chosen for this film, not the usual library ones
 E|1|Under every line of speech there is the quiet sound of that room or street, without holes
 E|1|Clicks, hums, hiss and machine sounds nobody meant are gone
 E|1|Sound and picture are in time at the start, in the middle and at the end
+E|1|Steps, cloth and things handled were made for this picture, person by person, in time with it
+E|1|The sound goes with the person: left, right, near, far, behind a door
+E|1|Everybody in one room is heard in the same room
+E|1|A sound from the next scene, or the last, crosses the cut where it helps
+E|1|Speech, music and effects are never all loud at once
+E|1|There is a list of the lines to be recorded again, each with its reason
+E|1|The mix was heard on a phone, a laptop, headphones and a television
 @MUS|Music|Composer, music supervisor
 E|1|We can say what the music does in each scene
 E|1|Scenes that work without music have none
@@ -658,6 +848,9 @@ E|1|It has a tune or sound we could recognise again
 E|1|We have the right to use it, in writing
 E|2|Music heard by the people in the scene comes from something we see
 E|2|The theme comes back changed
+E|1|Players, room and recording sound like the year and the money of the story
+E|1|Under speech the tune keeps out of the range of the voices
+E|1|The music was fitted to the picture, not the picture to the music, unless that was the plan
 @COL|Colour and finish|Colourist
 E|1|Shots in one scene match in brightness and colour
 E|1|Skin looks like skin in every shot
@@ -667,6 +860,8 @@ E|1|It isn't redder, yellower or bluer than the user approved
 E|1|Dark scenes can be seen on a phone in daylight
 E|1|It was compared with a real film or photograph of the time
 E|2|Each world or day in the story has its own slight difference
+E|1|Shots were matched to each other first, and the look was added after that
+E|1|Skin was compared with the approved portrait on a plain, neutral screen
 @TIT|Titles|Title designer
 E|1|Every title has an idea of its own that belongs to this film
 E|1|It can be read twice in the time it stays
@@ -682,6 +877,9 @@ E|1|After any late change, the whole film was watched again, not only the change
 E|1|Size, frame rate, loudness and length are what the place of showing asks for
 E|1|A version without music and speech, and one without titles, can be made
 EX|1|The finished file was opened from where it was saved, and played to the end
+EX|1|Nothing flashes more than three times in a second
+EX|1|Subtitles for people who can't hear name the speaker and the sounds that matter
+EX|1|The project could be opened again in a year: files, fonts, versions and notes are together
 @REL|Release|Distributor, legal clearance
 SX|1|The title, names and places were searched and don't belong to someone else's film, firm or real person
 CX|1|Nobody looks or sounds like a real person who hasn't agreed
@@ -693,3 +891,7 @@ X|1|The user has seen the exact file that goes out, and said yes
 X|1|The poster and first picture are true to the film
 X|1|Credits name the people who worked on it, and the tools used
 X|2|The film was checked on a phone, a laptop and a television
+X|1|The trailer gives the promise of the film and not its end
+X|1|The poster can be read at the size of a thumbnail, and its faces are the faces in the film
+X|1|The text about the film is true: who made it, with what, and what is invented
+X|1|Music, voices and faces in the trailer and on the poster have their own permission
