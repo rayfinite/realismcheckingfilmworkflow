@@ -75,7 +75,7 @@ Avoid sets of features that belong to one famous role (that hat, that scarf and 
 For every new face, before the user sees it. And again on the finished storyboard, because a face can drift towards somebody known.
 
 1. `python3 scripts/lookalike_crops.py cast/*.png --out crops`
-2. Put each crop through a reverse image search, such as Google Images. It means uploading the picture there, so tell the user once. Cut from the hairline to the chin, without collar or background: with a white shirt in the picture, the search returned white shirts. Many different names mean a type; the same name again and again means a likeness. No face search on children. If the results are necks or jaws, cut again from the brow to just under the lip. A repeated name counts when it comes up in about a third of the first dozen results.
+2. Put each crop through a reverse image search, such as Google Images. It means uploading the picture there, so tell the user once. Cut from the hairline to the chin, without collar or background: with a white shirt in the picture, the search returned white shirts. Many different names mean a type; the same name again and again means a likeness. No face search on children. If the results are necks or jaws, cut again from the brow to just under the lip. If they are hats, glasses or cloth, the test hasn't happened yet: draw a bare face of the same person and search that. A repeated name counts when it comes up in about a third of the first dozen results.
 3. Look at what the search says **and** at the photos under it.
 
 | Result | Meaning | Do |

@@ -91,6 +91,11 @@ Newest first. Each line: what went wrong, what we do now, where it lives. When a
 | Drawn from the side, two buildings had swapped places, and a truck stood where the story says there is no car | Check every angle against the floor plan and the script | step 6 |
 | The face check compared a horse | It now trusts the clearest face, not the biggest box | `face_check.py` |
 | The face check said "drifted" when the person was only hidden or tiny | It now says "not found" | `face_check.py` |
+| One person per round made the user say "we are going very slow" | Once the lead is locked, draw the rest of the cast together and ask for one yes on one sheet. Several windows can draw at the same time | step 5 |
+| Moustache, round glasses, black suit and an umbrella turned an unknown face into a film star | Props and glasses make a likeness too. Take the props away and change the head, not only the clothes | `casting.md` |
+| The image search answered with hats, dresses and a handkerchief | In casting pictures keep the face free: no hat, nothing held near it, looking at us. Props come in the next picture | `casting.md` |
+| A joke hat was drawn so small that it looked like a mistake | A thing that is wrong on purpose is a real object, one size wrong | `costumes.md` |
+| The user asked why one character had fangs | When one actor plays several parts, write on the sheet who he is in each picture | step 5 |
 
 ## Earlier in December 2026: two short trailers
 
